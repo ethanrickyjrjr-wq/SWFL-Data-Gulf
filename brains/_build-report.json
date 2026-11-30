@@ -1,8 +1,8 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-11-29T13:35:27.981Z",
-    "finished": "2026-11-29T13:35:55.276Z"
+    "started": "2026-11-30T04:26:19.923Z",
+    "finished": "2026-11-30T04:26:47.650Z"
   },
   "source": "live",
   "outcomes": [
@@ -30,7 +30,7 @@
       "packId": "cre-swfl",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChXJo5Y3kU9t8VF5DafSG\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYUjGcbyX9LxoSEG3o1Q\"}",
       "lastGoodRefinedAt": "2026-11-17T04:33:20Z",
       "written": false
     },
@@ -38,7 +38,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChXJoEczWLWEsXuRqk4Te\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYUjSRCnvpQc9zZ9yy1h\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -59,211 +59,8 @@
     },
     {
       "packId": "tourism-tdt",
-      "status": "built",
-      "version": 48,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "tourism-tdt",
-        "version": 48,
-        "refined_at": "2026-11-29T13:35:33Z",
-        "expires": "2026-12-06T13:35:33Z",
-        "ttl_seconds": 604800,
-        "direction": "bullish",
-        "magnitude": 0.8,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "SWFL TDT collections (Lee + Collier combined) for 2026-06 (trough season): $7.51M. Year-over-year +12.6% against same month prior year. Trailing 12 months stand at 95% of the strongest pre-Hurricane-Ian annual run. Hospitality / accommodation operators should weight forward decisions against this SWFL seasonal pulse; the cross-vertical read lives downstream in master.",
-        "key_metrics": [
-          {
-            "metric": "latest_monthly_collections_usd",
-            "value": 7512663.09,
-            "direction": "rising",
-            "label": "Latest monthly TDT collections (SWFL combined, 2026-06, trough season)",
-            "variable_type": "extensive",
-            "units": "USD/month",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL combined 2026-06 = $7.51M (FY 2026, post_ian=true)."
-            },
-            "suggestions": [
-              "What's driving latest monthly collections usd?",
-              "How does latest monthly collections usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "yoy_delta_pct",
-            "value": 12.6,
-            "direction": "rising",
-            "label": "Year-over-year delta vs same month prior year (SWFL combined)",
-            "variable_type": "intensive",
-            "units": "percent",
-            "display_format": "percent",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — comparing 2026-06 ($7.51M) against 2025-06 ($6.67M)."
-            },
-            "suggestions": [
-              "What's driving yoy delta pct?",
-              "How does yoy delta pct here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "trailing_12mo_collections_usd",
-            "value": 108809834.46,
-            "direction": "stable",
-            "label": "Trailing 12-month TDT collections total (SWFL combined)",
-            "variable_type": "extensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL combined sum, trailing 12-month window: 2025-07 → 2026-06 (12 months)."
-            },
-            "suggestions": [
-              "What's driving trailing 12mo collections usd?",
-              "How does trailing 12mo collections usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "post_ian_recovery_ratio",
-            "value": 0.95,
-            "direction": "stable",
-            "label": "Post-Hurricane-Ian recovery ratio (SWFL trailing 12mo ÷ best pre-Ian 12mo)",
-            "variable_type": "intensive",
-            "units": "ratio",
-            "display_format": "ratio",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL trailing 12-month total (2025-07 → 2026-06 (12 months)) ÷ best pre-Ian 12-month window ($114.71M; Ian landfall 2022-09-28)."
-            },
-            "suggestions": [
-              "What's driving post ian recovery ratio?",
-              "How does post ian recovery ratio here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "seasonal_position_vs_history",
-            "value": 2.14,
-            "direction": "rising",
-            "label": "Seasonal position vs same-month historical mean (SWFL combined)",
-            "variable_type": "intensive",
-            "units": "ratio",
-            "display_format": "ratio",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL 2026-06 ($7.51M) vs same-calendar-month mean across 28 non-zero years."
-            },
-            "suggestions": [
-              "What's driving seasonal position vs history?",
-              "How does seasonal position vs history here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "lee_latest_monthly_collections_usd",
-            "value": 3893881.72,
-            "direction": "stable",
-            "label": "Lee County latest monthly TDT collections (2026-06)",
-            "variable_type": "extensive",
-            "units": "USD/month",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Lee County 2026-06 = $3.89M."
-            },
-            "suggestions": [
-              "What's driving lee latest monthly collections usd?",
-              "How does lee latest monthly collections usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "lee_trailing_12mo_collections_usd",
-            "value": 54833341.9,
-            "direction": "stable",
-            "label": "Lee County trailing 12-month TDT collections",
-            "variable_type": "extensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Lee County trailing 12 months: 2025-07 → 2026-06 (12 months)."
-            },
-            "suggestions": [
-              "What's driving lee trailing 12mo collections usd?",
-              "How does lee trailing 12mo collections usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "collier_latest_monthly_collections_usd",
-            "value": 3618781.37,
-            "direction": "stable",
-            "label": "Collier County latest monthly TDT collections (2026-06)",
-            "variable_type": "extensive",
-            "units": "USD/month",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Collier County 2026-06 = $3.62M."
-            },
-            "suggestions": [
-              "What's driving collier latest monthly collections usd?",
-              "How does collier latest monthly collections usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "collier_trailing_12mo_collections_usd",
-            "value": 53976492.559999995,
-            "direction": "stable",
-            "label": "Collier County trailing 12-month TDT collections",
-            "variable_type": "extensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
-              "fetched_at": "2026-11-29T13:35:33Z",
-              "tier": 1,
-              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Collier County trailing 12 months: 2025-07 → 2026-06 (12 months)."
-            },
-            "suggestions": [
-              "What's driving collier trailing 12mo collections usd?",
-              "How does collier trailing 12mo collections usd here compare to other SWFL areas?"
-            ]
-          }
-        ],
-        "caveats": [
-          "Florida DOR Form 3 may revise recent months for ~60 days after first publication — treat the latest month as directional, not final.",
-          "Latest month is a trough-season reading (trough). Do not extrapolate to an annual run rate — weight against trailing_12mo_collections_usd."
-        ],
-        "contradicts": [],
-        "confidence": 1,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 1,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-11-29T13:35:33Z"
-        },
-        "exogenous_signals": []
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "env-swfl",
@@ -323,19 +120,19 @@
     {
       "packId": "city-pulse-swfl",
       "status": "built",
-      "version": 206,
+      "version": 207,
       "written": true,
       "brainOutput": {
         "brain_id": "city-pulse-swfl",
-        "version": 206,
-        "refined_at": "2026-11-29T13:35:34Z",
-        "expires": "2026-11-30T13:35:34Z",
+        "version": 207,
+        "refined_at": "2026-11-30T04:26:26Z",
+        "expires": "2026-12-01T04:26:26Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
         "drivers": [],
         "overrides": [],
-        "conclusion": "SWFL city pulse as of 2026-11-29: 66 live current-events signals across 6 cities — Naples (19), Fort Myers (25), Cape Coral (16), Marco Island (1), Fort Myers Beach (3), Estero (2). Most current: Naples — A big Florida hospitality expansion pipeline includes a Hilton hotel project in Naples, reported Nov. 16, 2026. These are current cited facts only; the cross-vertical read and any direction call live downstream in master.",
+        "conclusion": "SWFL city pulse as of 2026-11-30: 66 live current-events signals across 6 cities — Naples (19), Fort Myers (25), Cape Coral (16), Marco Island (1), Fort Myers Beach (3), Estero (2). Most current: Naples — A big Florida hospitality expansion pipeline includes a Hilton hotel project in Naples, reported Nov. 16, 2026. These are current cited facts only; the cross-vertical read and any direction call live downstream in master.",
         "key_metrics": [
           {
             "metric": "signal_development_1",
@@ -345,7 +142,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/big-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel/92730838007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "Big Florida hospitality expansion includes Hilton, Naples and Captiva: \"[](https://www.news-press.com/)\n[Free Fort Myers dog fest celebrates golden retrievers, other breeds](https://www.news-press.com/story/life/2026/11/16/fort-myers-florida-dog-festival-celebrates-golden-retrievers-and-more-goldenfest-dock-diving-free/92688792007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 72°F Sunny\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Florida pipeline projects include hotels, resorts, re-openings and more\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 5:04 a.m. ET\n[Southwest Florida](https://www.news-press.com/story/money/2026/10/26/florida-fighting-over\""
             },
@@ -362,7 +159,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/naples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years/92836594007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "Naples St. Patrick's Day parade may have come to its end after 50 years: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Naples St. Patrick's Day parade tradition may have come to an end\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nUpdated Nov. 18, 2026, 11:38 a.m. ET\nIt appears the Naples St. Patrick's Day Parade has reached the end of its rainbow.\nIn May, the nonprofit foundation that put on the popular event notified the city that it is \"getting out of the parade business and will not be running the parade in Naples anymore.\"\n[](https://www.news-press.com/)\n[Help](https://h\""
             },
@@ -379,7 +176,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/19/new-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history/92830269007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "New game arriving at Florida country clubs. It's not golf or pickleball: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Beyond golf and pickleball. Why Florida country clubs betting on padel\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 19, 2026, 5:06 a.m. ET\nMany country clubs and communities have diversified their offerings in [Southwest Florida](https://www.news-press.com/story/money/2026/10/30/new-florida-costco-does-more-than-groceries-it-changes-neighborhoods-cape-coral-lee-county-swfl-grow/92486627007/). We wrote earlier this decade [about how](https://www.news-press.com/story/money/2024/09/15/na\""
             },
@@ -396,7 +193,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.naplesnews.com/story/money/companies/2026/11/18/best-buy-founder-gifts-40-million-to-lee-health-for-cancer-care/92844499007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "Best Buy founder gifts $40 million to Lee Health for cancer care: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 75°F Mostly Cloudy\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nCOMPANIES\n# Best Buy founder gifts $40 million to Lee Health for cancer care\n[![Portrait of Laura Layden](https://www.naplesnews.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 3:56 p.m. ET\nLee Health has received a historic gift to accelerate the future of cancer care in Southwest Florida.\nThe Fort Myers-based health care system announced the $40 million gift from Richard M. Schulze and the Richard M. Schulze Family Foundation on Nov. 18.\n[](https://www.naplesnews.com/)\n[Help](https://help.naplesnews.com) [Accessibility](https://cm.naplesnews.com/accessibility/) [Sitemap](https://www.naplesnews.com\""
             },
@@ -413,7 +210,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/19/new-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history/92830269007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "New game arriving at Florida country clubs. It's not golf or pickleball: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Beyond golf and pickleball. Why Florida country clubs betting on padel\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 19, 2026, 5:06 a.m. ET\nMany country clubs and communities have diversified their offerings in [Southwest Florida](https://www.news-press.com/story/money/2026/10/30/new-florida-costco-does-more-than-groceries-it-changes-neighborhoods-cape-coral-lee-county-swfl-grow/92486627007/). We wrote earlier this decade [about how](https://www.news-press.com/story/money/2024/09/15/na\""
             },
@@ -430,7 +227,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/naples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years/92836594007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "Naples St. Patrick's Day parade may have come to its end after 50 years: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Naples St. Patrick's Day parade tradition may have come to an end\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nUpdated Nov. 18, 2026, 11:38 a.m. ET\nIt appears the Naples St. Patrick's Day Parade has reached the end of its rainbow.\nIn May, the nonprofit foundation that put on the popular event notified the city that it is \"getting out of the parade business and will not be running the parade in Naples anymore.\"\n[](https://www.news-press.com/)\n[Help](https://h\""
             },
@@ -447,7 +244,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/collier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes/92825278007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "Collier tourism nears 3 million visitors; Lee collects $57M in tourist tax: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Collier County tourism nears 3 million visitor mark\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 5:05 a.m. ET\nCollier County is close to reaching a milestone of 3 million visitors a year.\nIn the fiscal year ending in September, the county saw 2,992,100 visitors, up 6.5% over the year.\nThe numbers were included in a year-end report to the county's Tourist Development Council by the county's\""
             },
@@ -464,7 +261,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/19/new-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history/92830269007/",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "New game arriving at Florida country clubs. It's not golf or pickleball: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Beyond golf and pickleball. Why Florida country clubs betting on padel\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 19, 2026, 5:06 a.m. ET\nMany country clubs and communities have diversified their offerings in [Southwest Florida](https://www.news-press.com/story/money/2026/10/30/new-florida-costco-does-more-than-groceries-it-changes-neighborhoods-cape-coral-lee-county-swfl-grow/92486627007/). We wrote earlier this decade [about how](https://www.news-press.com/story/money/2024/09/15/na\""
             },
@@ -531,7 +328,7 @@
             ],
             "source": {
               "url": "https://www.swfldatagulf.com/r/source/city_pulse",
-              "fetched_at": "2026-11-29T13:35:34Z",
+              "fetched_at": "2026-11-30T04:26:26Z",
               "tier": 2,
               "citation": "Distilled, citation-backed SWFL news signals; each ZIP's items carry per-item source URLs in data_lake.city_pulse."
             },
@@ -552,7 +349,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-11-29T13:35:34Z"
+          "computed_at": "2026-11-30T04:26:26Z"
         },
         "exogenous_signals": []
       }
@@ -569,8 +366,119 @@
     },
     {
       "packId": "freshness-pulse",
-      "status": "skipped-fresh",
-      "written": false
+      "status": "built",
+      "version": 119,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "freshness-pulse",
+        "version": 119,
+        "refined_at": "2026-11-30T04:26:26Z",
+        "expires": "2026-12-01T04:26:26Z",
+        "ttl_seconds": 86400,
+        "direction": "neutral",
+        "magnitude": 0,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "Today's sourced snapshot — Cape Coral median asking price (as of 2026-11-30) $399,200; Fort Myers median asking price (as of 2026-11-30) $325,000; Naples median asking price (as of 2026-11-30) $650,000; SWFL 30-year fixed mortgage rate (as of 2026-11-25) 7.21%. These are cited current facts only; the direction call lives downstream in master.",
+        "key_metrics": [
+          {
+            "metric": "freshness_median_asking_price_cape_coral_usd",
+            "value": 399200,
+            "direction": "stable",
+            "label": "Cape Coral median asking price (as of 2026-11-30)",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/desk",
+              "fetched_at": "2026-11-30T04:23:41.064751+00:00",
+              "tier": 2,
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Cape Coral, sourced 2026-11-30"
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving freshness median asking price cape coral usd?",
+              "How does freshness median asking price cape coral usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "freshness_median_asking_price_fort_myers_usd",
+            "value": 325000,
+            "direction": "stable",
+            "label": "Fort Myers median asking price (as of 2026-11-30)",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/desk",
+              "fetched_at": "2026-11-30T04:23:41.064751+00:00",
+              "tier": 2,
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Fort Myers, sourced 2026-11-30"
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving freshness median asking price fort myers usd?",
+              "How does freshness median asking price fort myers usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "freshness_median_asking_price_naples_usd",
+            "value": 650000,
+            "direction": "stable",
+            "label": "Naples median asking price (as of 2026-11-30)",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/desk",
+              "fetched_at": "2026-11-30T04:23:41.064751+00:00",
+              "tier": 2,
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Naples, sourced 2026-11-30"
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving freshness median asking price naples usd?",
+              "How does freshness median asking price naples usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "freshness_mortgage_30yr_fixed_pct",
+            "value": 7.21,
+            "direction": "stable",
+            "label": "SWFL 30-year fixed mortgage rate (as of 2026-11-25)",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+              "fetched_at": "2026-11-30T04:23:41.064751+00:00",
+              "tier": 2,
+              "citation": "FRED — current 30-year fixed mortgage rate for SWFL, sourced 2026-11-25"
+            },
+            "suggestions": [
+              "What's driving freshness mortgage 30yr fixed pct?",
+              "How does freshness mortgage 30yr fixed pct here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "detail_tables": [],
+        "caveats": [
+          "Each county-grain number is a single grounded source's current figure, provenance-gated to a real source URL; held anomalies and unsourced (model-memory) numbers are excluded by design."
+        ],
+        "contradicts": [],
+        "confidence": 0.8,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 2,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-11-30T04:26:26Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "seller-stress-swfl",
