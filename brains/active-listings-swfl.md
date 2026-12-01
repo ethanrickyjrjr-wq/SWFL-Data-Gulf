@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v62 | Token: SWFL-7421-v62-20261129-51027650 -->
+<!-- FRESHNESS: v63 | Token: SWFL-7421-v63-20261201-dd5a5b12 -->
 ---
 brain_id: active-listings-swfl
-version: 62
-refined_at: 2026-11-29T04:26:19Z
-freshness_token: SWFL-7421-v62-20261129-51027650
+version: 63
+refined_at: 2026-12-01T04:26:43Z
+freshness_token: SWFL-7421-v63-20261201-dd5a5b12
 ttl_seconds: 172800
 pack_hash: 337d690190ea
 context_type: user_saved_reference
@@ -29,25 +29,25 @@ SCOPE: Southwest Florida active residential listing inventory — count, median 
 
 --- CITATION TABLE ---
 id  | source                                      | verified   | expires
-s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
+s01 | SWFL active for-sale listings — realtor.com | 2026-12-01 | 2026-12-03
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"active_listings_swfl_snapshot","fact":"SWFL active residential listing inventory ","value":"22,650 active listings, median asking $412,000, avg 248 days on market. 3 counties, 55 ZIPs covered.","src":"s01","date":"2026-11-29"}
+  {"id":"f001","topic":"active_listings_swfl_snapshot","fact":"SWFL active residential listing inventory ","value":"22,650 active listings, median asking $412,000, avg 250 days on market. 3 counties, 55 ZIPs covered.","src":"s01","date":"2026-12-01"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "active-listings-swfl",
-  "version": 62,
-  "refined_at": "2026-11-29T04:26:19Z",
-  "expires": "2026-12-01T04:26:19Z",
+  "version": 63,
+  "refined_at": "2026-12-01T04:26:43Z",
+  "expires": "2026-12-03T04:26:43Z",
   "ttl_seconds": 172800,
   "direction": "neutral",
   "magnitude": 0,
   "drivers": [],
   "overrides": [],
-  "conclusion": "22,650 active SWFL residential listings, median asking $412,000, avg 248 days on market (active residential listings, as of 2026-08-14). By county: Lee 16,394 (median $369,900), Collier 6,256 (median $649,900), Lee 1 (median $314,900).",
+  "conclusion": "22,650 active SWFL residential listings, median asking $412,000, avg 250 days on market (active residential listings, as of 2026-08-14). By county: Lee 16,394 (median $369,900), Collier 6,256 (median $649,900), Lee 1 (median $314,900).",
   "key_metrics": [
     {
       "metric": "active_listings_count_swfl",
@@ -59,7 +59,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
       "display_format": "count",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-        "fetched_at": "2026-11-29T04:26:19Z",
+        "fetched_at": "2026-12-01T04:26:43Z",
         "tier": 2,
         "citation": "22,650 active SWFL residential listings as of 2026-08-14"
       },
@@ -78,7 +78,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
       "display_format": "currency",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-        "fetched_at": "2026-11-29T04:26:19Z",
+        "fetched_at": "2026-12-01T04:26:43Z",
         "tier": 2,
         "citation": "median asking price across 22,650 active SWFL listings: $412,000"
       },
@@ -97,7 +97,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
       "display_format": "currency",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-        "fetched_at": "2026-11-29T04:26:19Z",
+        "fetched_at": "2026-12-01T04:26:43Z",
         "tier": 2,
         "citation": "Median vendor-reported annual property tax across 16,514 SWFL properties with tax history: $4,008"
       },
@@ -109,16 +109,16 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
     {
       "metric": "avg_days_on_market_swfl",
       "label": "SWFL average days on market (active residential)",
-      "value": 248,
+      "value": 250,
       "direction": "stable",
       "variable_type": "intensive",
       "units": "days",
       "display_format": "count",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-        "fetched_at": "2026-11-29T04:26:19Z",
+        "fetched_at": "2026-12-01T04:26:43Z",
         "tier": 2,
-        "citation": "average days on market across active SWFL listings: 248 days"
+        "citation": "average days on market across active SWFL listings: 250 days"
       },
       "suggestions": [
         "What's driving avg days on market swfl?",
@@ -158,7 +158,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 16394,
             "median_list_price": 369900,
-            "avg_days_on_market": 247
+            "avg_days_on_market": 249
           }
         },
         {
@@ -167,7 +167,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 6256,
             "median_list_price": 649900,
-            "avg_days_on_market": 250
+            "avg_days_on_market": 252
           }
         },
         {
@@ -182,7 +182,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
       ],
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-        "fetched_at": "2026-11-29T04:26:19Z",
+        "fetched_at": "2026-12-01T04:26:43Z",
         "tier": 2,
         "citation": "Active SWFL residential listings, aggregated per grain in SQL (listing_active_stats) as of 2026-08-14"
       }
@@ -218,7 +218,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 1146,
             "median_list_price": 393950,
-            "avg_days_on_market": 236
+            "avg_days_on_market": 238
           }
         },
         {
@@ -227,7 +227,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 1008,
             "median_list_price": 330000,
-            "avg_days_on_market": 272
+            "avg_days_on_market": 274
           }
         },
         {
@@ -236,7 +236,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 867,
             "median_list_price": 525000,
-            "avg_days_on_market": 242
+            "avg_days_on_market": 244
           }
         },
         {
@@ -245,7 +245,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 833,
             "median_list_price": 205900,
-            "avg_days_on_market": 245
+            "avg_days_on_market": 247
           }
         },
         {
@@ -254,7 +254,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 794,
             "median_list_price": 339900,
-            "avg_days_on_market": 222
+            "avg_days_on_market": 224
           }
         },
         {
@@ -263,7 +263,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 771,
             "median_list_price": 458560,
-            "avg_days_on_market": 247
+            "avg_days_on_market": 249
           }
         },
         {
@@ -272,7 +272,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 735,
             "median_list_price": 322000,
-            "avg_days_on_market": 210
+            "avg_days_on_market": 212
           }
         },
         {
@@ -281,7 +281,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 704,
             "median_list_price": 636500,
-            "avg_days_on_market": 223
+            "avg_days_on_market": 225
           }
         },
         {
@@ -290,7 +290,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 665,
             "median_list_price": 420000,
-            "avg_days_on_market": 237
+            "avg_days_on_market": 239
           }
         },
         {
@@ -299,7 +299,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 626,
             "median_list_price": 469000,
-            "avg_days_on_market": 228
+            "avg_days_on_market": 230
           }
         },
         {
@@ -308,7 +308,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 624,
             "median_list_price": 319900,
-            "avg_days_on_market": 227
+            "avg_days_on_market": 229
           }
         },
         {
@@ -317,7 +317,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 610,
             "median_list_price": 549000,
-            "avg_days_on_market": 241
+            "avg_days_on_market": 243
           }
         },
         {
@@ -326,7 +326,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 596,
             "median_list_price": 675000,
-            "avg_days_on_market": 288
+            "avg_days_on_market": 290
           }
         },
         {
@@ -335,7 +335,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 595,
             "median_list_price": 539000,
-            "avg_days_on_market": 225
+            "avg_days_on_market": 227
           }
         },
         {
@@ -344,7 +344,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 563,
             "median_list_price": 148000,
-            "avg_days_on_market": 264
+            "avg_days_on_market": 266
           }
         },
         {
@@ -353,7 +353,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 558,
             "median_list_price": 339999,
-            "avg_days_on_market": 250
+            "avg_days_on_market": 252
           }
         },
         {
@@ -362,7 +362,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 533,
             "median_list_price": 249000,
-            "avg_days_on_market": 246
+            "avg_days_on_market": 248
           }
         },
         {
@@ -371,7 +371,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 519,
             "median_list_price": 354000,
-            "avg_days_on_market": 234
+            "avg_days_on_market": 236
           }
         },
         {
@@ -380,7 +380,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 493,
             "median_list_price": 949000,
-            "avg_days_on_market": 247
+            "avg_days_on_market": 249
           }
         },
         {
@@ -389,7 +389,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 477,
             "median_list_price": 450000,
-            "avg_days_on_market": 233
+            "avg_days_on_market": 235
           }
         },
         {
@@ -398,7 +398,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 466,
             "median_list_price": 355000,
-            "avg_days_on_market": 219
+            "avg_days_on_market": 221
           }
         },
         {
@@ -407,7 +407,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 465,
             "median_list_price": 245000,
-            "avg_days_on_market": 216
+            "avg_days_on_market": 218
           }
         },
         {
@@ -416,7 +416,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 463,
             "median_list_price": 329000,
-            "avg_days_on_market": 234
+            "avg_days_on_market": 236
           }
         },
         {
@@ -425,7 +425,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 439,
             "median_list_price": 799000,
-            "avg_days_on_market": 284
+            "avg_days_on_market": 286
           }
         },
         {
@@ -434,7 +434,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 432,
             "median_list_price": 3200000,
-            "avg_days_on_market": 320
+            "avg_days_on_market": 322
           }
         },
         {
@@ -443,7 +443,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 424,
             "median_list_price": 689000,
-            "avg_days_on_market": 234
+            "avg_days_on_market": 236
           }
         },
         {
@@ -452,7 +452,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 410,
             "median_list_price": 684900,
-            "avg_days_on_market": 253
+            "avg_days_on_market": 255
           }
         },
         {
@@ -461,7 +461,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 406,
             "median_list_price": 1299000,
-            "avg_days_on_market": 265
+            "avg_days_on_market": 267
           }
         },
         {
@@ -470,7 +470,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 402,
             "median_list_price": 522450,
-            "avg_days_on_market": 253
+            "avg_days_on_market": 255
           }
         },
         {
@@ -479,7 +479,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 378,
             "median_list_price": 954500,
-            "avg_days_on_market": 329
+            "avg_days_on_market": 331
           }
         },
         {
@@ -488,7 +488,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 354,
             "median_list_price": 399000,
-            "avg_days_on_market": 222
+            "avg_days_on_market": 224
           }
         },
         {
@@ -497,7 +497,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 332,
             "median_list_price": 1495000,
-            "avg_days_on_market": 267
+            "avg_days_on_market": 269
           }
         },
         {
@@ -506,7 +506,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 326,
             "median_list_price": 435748,
-            "avg_days_on_market": 210
+            "avg_days_on_market": 212
           }
         },
         {
@@ -515,7 +515,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 308,
             "median_list_price": 349900,
-            "avg_days_on_market": 246
+            "avg_days_on_market": 248
           }
         },
         {
@@ -524,7 +524,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 285,
             "median_list_price": 184000,
-            "avg_days_on_market": 248
+            "avg_days_on_market": 250
           }
         },
         {
@@ -533,7 +533,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 281,
             "median_list_price": 745000,
-            "avg_days_on_market": 235
+            "avg_days_on_market": 237
           }
         },
         {
@@ -542,7 +542,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 271,
             "median_list_price": 390000,
-            "avg_days_on_market": 235
+            "avg_days_on_market": 237
           }
         },
         {
@@ -551,7 +551,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 266,
             "median_list_price": 302450,
-            "avg_days_on_market": 460
+            "avg_days_on_market": 462
           }
         },
         {
@@ -560,7 +560,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 264,
             "median_list_price": 315000,
-            "avg_days_on_market": 265
+            "avg_days_on_market": 267
           }
         },
         {
@@ -569,7 +569,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 230,
             "median_list_price": 399000,
-            "avg_days_on_market": 215
+            "avg_days_on_market": 217
           }
         },
         {
@@ -578,7 +578,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 223,
             "median_list_price": 426053,
-            "avg_days_on_market": 222
+            "avg_days_on_market": 224
           }
         },
         {
@@ -587,7 +587,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 211,
             "median_list_price": 472000,
-            "avg_days_on_market": 228
+            "avg_days_on_market": 230
           }
         },
         {
@@ -596,7 +596,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 197,
             "median_list_price": 390000,
-            "avg_days_on_market": 236
+            "avg_days_on_market": 238
           }
         },
         {
@@ -605,7 +605,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 174,
             "median_list_price": 319750,
-            "avg_days_on_market": 222
+            "avg_days_on_market": 224
           }
         },
         {
@@ -614,7 +614,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 170,
             "median_list_price": 772499,
-            "avg_days_on_market": 232
+            "avg_days_on_market": 234
           }
         },
         {
@@ -623,7 +623,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 133,
             "median_list_price": 1499000,
-            "avg_days_on_market": 336
+            "avg_days_on_market": 338
           }
         },
         {
@@ -632,7 +632,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 118,
             "median_list_price": 482450,
-            "avg_days_on_market": 271
+            "avg_days_on_market": 273
           }
         },
         {
@@ -641,7 +641,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 105,
             "median_list_price": 588500,
-            "avg_days_on_market": 284
+            "avg_days_on_market": 286
           }
         },
         {
@@ -650,7 +650,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 91,
             "median_list_price": 589000,
-            "avg_days_on_market": 214
+            "avg_days_on_market": 216
           }
         },
         {
@@ -659,7 +659,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 44,
             "median_list_price": 3985000,
-            "avg_days_on_market": 329
+            "avg_days_on_market": 331
           }
         },
         {
@@ -668,7 +668,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 31,
             "median_list_price": 185000,
-            "avg_days_on_market": 511
+            "avg_days_on_market": 513
           }
         },
         {
@@ -677,7 +677,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 29,
             "median_list_price": 349000,
-            "avg_days_on_market": 333
+            "avg_days_on_market": 335
           }
         },
         {
@@ -686,7 +686,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 16,
             "median_list_price": 525000,
-            "avg_days_on_market": 397
+            "avg_days_on_market": 399
           }
         },
         {
@@ -695,7 +695,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 2,
             "median_list_price": 290000,
-            "avg_days_on_market": 203
+            "avg_days_on_market": 205
           }
         },
         {
@@ -704,13 +704,13 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
           "cells": {
             "listing_count": 2,
             "median_list_price": 269500,
-            "avg_days_on_market": 221
+            "avg_days_on_market": 223
           }
         }
       ],
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-        "fetched_at": "2026-11-29T04:26:19Z",
+        "fetched_at": "2026-12-01T04:26:43Z",
         "tier": 2,
         "citation": "Active SWFL residential listings, aggregated per grain in SQL (listing_active_stats) as of 2026-08-14"
       }
@@ -733,7 +733,7 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-29T04:26:19Z"
+    "computed_at": "2026-12-01T04:26:43Z"
   },
   "exogenous_signals": [],
   "grain_boundary": {
@@ -750,5 +750,5 @@ s01 | SWFL active for-sale listings — realtor.com | 2026-11-29 | 2026-12-01
 - active-listings-swfl: region-wide SWFL active residential inventory (count / median ask / avg DOM) from the realtor.com daily feed, licensed-feed-swap-ready.
 
 --- RECENT NOTES ---
-- 2026-11-29: pack refined by the Refinery — 1 fact(s) from 1 source(s).
+- 2026-12-01: pack refined by the Refinery — 1 fact(s) from 1 source(s).
 ```
