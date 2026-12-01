@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v12 | Token: SWFL-7421-v12-20261101-c1266304 -->
+<!-- FRESHNESS: v13 | Token: SWFL-7421-v13-20261201-6e079fa1 -->
 ---
 brain_id: condo-sirs-swfl
-version: 12
-refined_at: 2026-11-01T11:31:45Z
-freshness_token: SWFL-7421-v12-20261101-c1266304
+version: 13
+refined_at: 2026-12-01T22:52:35Z
+freshness_token: SWFL-7421-v13-20261201-6e079fa1
 ttl_seconds: 2592000
 pack_hash: 996912cb9f3c
 context_type: user_saved_reference
@@ -31,39 +31,39 @@ SCOPE: SWFL condominium and cooperative associations that have confirmed Structu
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                                                        | verified   | expires
-s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app 14f1ed21) + July 2025+ (app d217126f); monthly Qlik QIX-engine pull via https://dbpr-publicrecords.myfloridalicense.com/qpr/single/; data_lake.dbpr_sirs_submissions | 2026-11-01 | 2026-12-01
+s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app 14f1ed21) + July 2025+ (app d217126f); monthly Qlik QIX-engine pull via https://dbpr-publicrecords.myfloridalicense.com/qpr/single/; data_lake.dbpr_sirs_submissions | 2026-12-01 | 2026-12-31
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"dbpr_sirs_snapshot","fact":"DBPR SIRS confirmed filings — Lee + Collier (positive signal only)","value":"Total SWFL confirmed: 1,366 (Lee: 608, Collier: 758). July 2025+ (HB 913 era): 664. Coverage flag: complete. Latest scrape: 2026-10-01T14:02:23.354954+00:00.","src":"s01","date":"2026-11-01"}
+  {"id":"f001","topic":"dbpr_sirs_snapshot","fact":"DBPR SIRS confirmed filings — Lee + Collier (positive signal only)","value":"Total SWFL confirmed: 1,374 (Lee: 611, Collier: 763). July 2025+ (HB 913 era): 672. Coverage flag: complete. Latest scrape: 2026-11-01T13:56:05.637102+00:00.","src":"s01","date":"2026-12-01"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "condo-sirs-swfl",
-  "version": 12,
-  "refined_at": "2026-11-01T11:31:45Z",
-  "expires": "2026-12-01T11:31:45Z",
+  "version": 13,
+  "refined_at": "2026-12-01T22:52:35Z",
+  "expires": "2026-12-31T22:52:35Z",
   "ttl_seconds": 2592000,
   "direction": "neutral",
   "magnitude": 1,
   "drivers": [],
   "overrides": [],
-  "conclusion": "DBPR confirms 1,366 SWFL condominium and cooperative associations have submitted their Structural Integrity Reserve Study as of 2026-10-01. Lee County: 608, Collier County: 758. Of these, 664 filed under the HB 913 compliance push (July 2025+ database). This is a positive-signal-only registry: presence confirms SIRS filing; absence cannot be interpreted without a baseline count of all SWFL 3-story+ condominiums.",
+  "conclusion": "DBPR confirms 1,374 SWFL condominium and cooperative associations have submitted their Structural Integrity Reserve Study as of 2026-11-01. Lee County: 611, Collier County: 763. Of these, 672 filed under the HB 913 compliance push (July 2025+ database). This is a positive-signal-only registry: presence confirms SIRS filing; absence cannot be interpreted without a baseline count of all SWFL 3-story+ condominiums.",
   "key_metrics": [
     {
       "metric": "sirs_confirmed_swfl",
       "label": "SIRS-Confirmed Associations — SWFL (Lee + Collier)",
-      "value": 1366,
+      "value": 1374,
       "direction": "stable",
       "variable_type": "extensive",
       "units": "associations",
       "display_format": "count",
       "source": {
         "url": "https://dbpr-publicrecords.myfloridalicense.com/qpr/single/",
-        "fetched_at": "2026-11-01T11:31:45Z",
+        "fetched_at": "2026-12-01T22:52:34Z",
         "tier": 1,
-        "citation": "DBPR SIRS Reporting Database — pre-July 2025 app (14f1ed21) + July 2025+ app (d217126f); Lee + Collier county_normalized; confirmed SIRS filings: 1,366"
+        "citation": "DBPR SIRS Reporting Database — pre-July 2025 app (14f1ed21) + July 2025+ app (d217126f); Lee + Collier county_normalized; confirmed SIRS filings: 1,374"
       },
       "suggestions": [
         "What's driving sirs confirmed swfl?",
@@ -73,16 +73,16 @@ s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app
     {
       "metric": "sirs_lee_count",
       "label": "SIRS-Confirmed Associations — Lee County",
-      "value": 608,
+      "value": 611,
       "direction": "stable",
       "variable_type": "extensive",
       "units": "associations",
       "display_format": "count",
       "source": {
         "url": "https://dbpr-publicrecords.myfloridalicense.com/qpr/single/",
-        "fetched_at": "2026-11-01T11:31:45Z",
+        "fetched_at": "2026-12-01T22:52:34Z",
         "tier": 1,
-        "citation": "DBPR SIRS Reporting Database — county_normalized=LEE rows: 608"
+        "citation": "DBPR SIRS Reporting Database — county_normalized=LEE rows: 611"
       },
       "suggestions": [
         "What's driving sirs lee count?",
@@ -92,16 +92,16 @@ s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app
     {
       "metric": "sirs_collier_count",
       "label": "SIRS-Confirmed Associations — Collier County",
-      "value": 758,
+      "value": 763,
       "direction": "stable",
       "variable_type": "extensive",
       "units": "associations",
       "display_format": "count",
       "source": {
         "url": "https://dbpr-publicrecords.myfloridalicense.com/qpr/single/",
-        "fetched_at": "2026-11-01T11:31:45Z",
+        "fetched_at": "2026-12-01T22:52:34Z",
         "tier": 1,
-        "citation": "DBPR SIRS Reporting Database — county_normalized=COLLIER rows: 758"
+        "citation": "DBPR SIRS Reporting Database — county_normalized=COLLIER rows: 763"
       },
       "suggestions": [
         "What's driving sirs collier count?",
@@ -111,16 +111,16 @@ s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app
     {
       "metric": "sirs_july2025_plus_count",
       "label": "SIRS Filings — HB 913 Era (July 2025+)",
-      "value": 664,
+      "value": 672,
       "direction": "stable",
       "variable_type": "extensive",
       "units": "associations",
       "display_format": "count",
       "source": {
         "url": "https://dbpr-publicrecords.myfloridalicense.com/qpr/single/",
-        "fetched_at": "2026-11-01T11:31:45Z",
+        "fetched_at": "2026-12-01T22:52:34Z",
         "tier": 1,
-        "citation": "DBPR SIRS Reporting Database — July 2025+ app (d217126f); database_period=july_2025_plus; Lee + Collier: 664. Represents post-HB 913 compliance push."
+        "citation": "DBPR SIRS Reporting Database — July 2025+ app (d217126f); database_period=july_2025_plus; Lee + Collier: 672. Represents post-HB 913 compliance push."
       },
       "suggestions": [
         "What's driving sirs july2025 plus count?",
@@ -135,7 +135,7 @@ s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app
       "variable_type": "categorical",
       "source": {
         "url": "https://dbpr-publicrecords.myfloridalicense.com/qpr/single/",
-        "fetched_at": "2026-11-01T11:31:45Z",
+        "fetched_at": "2026-12-01T22:52:34Z",
         "tier": 1,
         "citation": "DBPR SIRS Qlik apps — coverage flag set when 'Load more' visible at scrape end (Qlik hypercube limit). Current: \"complete\"."
       },
@@ -160,7 +160,7 @@ s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-01T11:31:45Z"
+    "computed_at": "2026-12-01T22:52:35Z"
   },
   "exogenous_signals": []
 }
@@ -169,5 +169,5 @@ s01 | Florida DBPR SIRS Reporting Database — Lee + Collier; pre-July 2025 (app
 - condo-sirs-swfl: track SWFL HOA/condo SIRS filing confirmation counts as a structural-safety transparency signal for the Lee + Collier condo market.
 
 --- RECENT NOTES ---
-- 2026-11-01: pack refined by the Refinery — 1 fact(s) from 1 source(s).
+- 2026-12-01: pack refined by the Refinery — 1 fact(s) from 1 source(s).
 ```
