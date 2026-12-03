@@ -1,8 +1,8 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-12-02T04:27:57.655Z",
-    "finished": "2026-12-02T04:28:24.111Z"
+    "started": "2026-12-03T04:01:25.032Z",
+    "finished": "2026-12-03T04:01:50.310Z"
   },
   "source": "live",
   "outcomes": [
@@ -30,7 +30,7 @@
       "packId": "cre-swfl",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChcGUBeQWXad6tRjT6Jo1\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Che8FggcnAzoYS4tjJGAU\"}",
       "lastGoodRefinedAt": "2026-11-17T04:33:20Z",
       "written": false
     },
@@ -38,7 +38,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChcGURhFqfv5yDC4nGfw4\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Che8FrPGiPYzZ3tXSGg2n\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -120,19 +120,19 @@
     {
       "packId": "city-pulse-swfl",
       "status": "built",
-      "version": 211,
+      "version": 212,
       "written": true,
       "brainOutput": {
         "brain_id": "city-pulse-swfl",
-        "version": 211,
-        "refined_at": "2026-12-02T04:28:02Z",
-        "expires": "2026-12-03T04:28:02Z",
+        "version": 212,
+        "refined_at": "2026-12-03T04:01:29Z",
+        "expires": "2026-12-04T04:01:29Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
         "drivers": [],
         "overrides": [],
-        "conclusion": "SWFL city pulse as of 2026-12-02: 62 live current-events signals across 6 cities — Fort Myers (22), Naples (18), Cape Coral (16), Marco Island (1), Fort Myers Beach (3), Estero (2). Most current: Fort Myers — The nonprofit foundation that organized the Naples St. Patrick's Day Parade notified the city in May 2026 that it is 'getting out of the parade business and will not be running the parade in Naples anymore,' potentially ending a 50-year tradition. These are current cited facts only; the cross-vertical read and any direction call live downstream in master.",
+        "conclusion": "SWFL city pulse as of 2026-12-03: 60 live current-events signals across 6 cities — Fort Myers (20), Naples (18), Cape Coral (16), Marco Island (1), Fort Myers Beach (3), Estero (2). Most current: Fort Myers — The nonprofit foundation that organized the Naples St. Patrick's Day Parade notified the city in May 2026 that it is 'getting out of the parade business and will not be running the parade in Naples anymore,' potentially ending a 50-year tradition. These are current cited facts only; the cross-vertical read and any direction call live downstream in master.",
         "key_metrics": [
           {
             "metric": "signal_business_1",
@@ -142,7 +142,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/naples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years/92836594007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "Naples St. Patrick's Day parade may have come to its end after 50 years: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Naples St. Patrick's Day parade tradition may have come to an end\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nUpdated Nov. 18, 2026, 11:38 a.m. ET\nIt appears the Naples St. Patrick's Day Parade has reached the end of its rainbow.\nIn May, the nonprofit foundation that put on the popular event notified the city that it is \"getting out of the parade business and will not be running the parade in Naples anymore.\"\n[](https://www.news-press.com/)\n[Help](https://h\""
             },
@@ -159,7 +159,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/19/new-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history/92830269007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "New game arriving at Florida country clubs. It's not golf or pickleball: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Beyond golf and pickleball. Why Florida country clubs betting on padel\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 19, 2026, 5:06 a.m. ET\nMany country clubs and communities have diversified their offerings in [Southwest Florida](https://www.news-press.com/story/money/2026/10/30/new-florida-costco-does-more-than-groceries-it-changes-neighborhoods-cape-coral-lee-county-swfl-grow/92486627007/). We wrote earlier this decade [about how](https://www.news-press.com/story/money/2024/09/15/na\""
             },
@@ -176,7 +176,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.naplesnews.com/story/money/companies/2026/11/18/best-buy-founder-gifts-40-million-to-lee-health-for-cancer-care/92844499007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "Best Buy founder gifts $40 million to Lee Health for cancer care: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 75°F Mostly Cloudy\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nCOMPANIES\n# Best Buy founder gifts $40 million to Lee Health for cancer care\n[![Portrait of Laura Layden](https://www.naplesnews.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 3:56 p.m. ET\nLee Health has received a historic gift to accelerate the future of cancer care in Southwest Florida.\nThe Fort Myers-based health care system announced the $40 million gift from Richard M. Schulze and the Richard M. Schulze Family Foundation on Nov. 18.\n[](https://www.naplesnews.com/)\n[Help](https://help.naplesnews.com) [Accessibility](https://cm.naplesnews.com/accessibility/) [Sitemap](https://www.naplesnews.com\""
             },
@@ -193,7 +193,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/19/new-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history/92830269007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "New game arriving at Florida country clubs. It's not golf or pickleball: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Beyond golf and pickleball. Why Florida country clubs betting on padel\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 19, 2026, 5:06 a.m. ET\nMany country clubs and communities have diversified their offerings in [Southwest Florida](https://www.news-press.com/story/money/2026/10/30/new-florida-costco-does-more-than-groceries-it-changes-neighborhoods-cape-coral-lee-county-swfl-grow/92486627007/). We wrote earlier this decade [about how](https://www.news-press.com/story/money/2024/09/15/na\""
             },
@@ -210,7 +210,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/naples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years/92836594007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "Naples St. Patrick's Day parade may have come to its end after 50 years: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fnaples-florida-st-patricks-day-parade-may-have-come-to-its-end-after-50-years%2F92836594007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Naples St. Patrick's Day parade tradition may have come to an end\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nUpdated Nov. 18, 2026, 11:38 a.m. ET\nIt appears the Naples St. Patrick's Day Parade has reached the end of its rainbow.\nIn May, the nonprofit foundation that put on the popular event notified the city that it is \"getting out of the parade business and will not be running the parade in Naples anymore.\"\n[](https://www.news-press.com/)\n[Help](https://h\""
             },
@@ -227,7 +227,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/collier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes/92825278007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "Collier tourism nears 3 million visitors; Lee collects $57M in tourist tax: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Collier County tourism nears 3 million visitor mark\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 5:05 a.m. ET\nCollier County is close to reaching a milestone of 3 million visitors a year.\nIn the fiscal year ending in September, the county saw 2,992,100 visitors, up 6.5% over the year.\nThe numbers were included in a year-end report to the county's Tourist Development Council by the county's\""
             },
@@ -244,7 +244,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/19/new-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history/92830269007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "New game arriving at Florida country clubs. It's not golf or pickleball: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F19%2Fnew-game-arriving-at-florida-country-clubs-not-golf-or-pickleball-padel-naples-swfl-history%2F92830269007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Beyond golf and pickleball. Why Florida country clubs betting on padel\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 19, 2026, 5:06 a.m. ET\nMany country clubs and communities have diversified their offerings in [Southwest Florida](https://www.news-press.com/story/money/2026/10/30/new-florida-costco-does-more-than-groceries-it-changes-neighborhoods-cape-coral-lee-county-swfl-grow/92486627007/). We wrote earlier this decade [about how](https://www.news-press.com/story/money/2024/09/15/na\""
             },
@@ -261,7 +261,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/big-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel/92730838007/",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "Big Florida hospitality expansion includes Hilton, Naples and Captiva: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nMONEY\n# Florida pipeline projects include hotels, resorts, re-openings and more\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nUpdated Nov. 16, 2026, 1:41 p.m. ET\n[Southwest Florida](https://www.news-press.com/story/money/2026/10/26/florida-fighting-over-data-centers-sw-florida-building-them-lee-county-fort-myers-alico-northstar/92370794007/)'s hospitality sector continues to evolve, [with endeavors](https://www.news-press.com/story/money/2026/10/30/new-florida-cos\""
             },
@@ -328,7 +328,7 @@
             ],
             "source": {
               "url": "https://www.swfldatagulf.com/r/source/city_pulse",
-              "fetched_at": "2026-12-02T04:28:02Z",
+              "fetched_at": "2026-12-03T04:01:29Z",
               "tier": 2,
               "citation": "Distilled, citation-backed SWFL news signals; each ZIP's items carry per-item source URLs in data_lake.city_pulse."
             },
@@ -336,7 +336,7 @@
           }
         ],
         "caveats": [
-          "54 additional live signals not surfaced here (cap 8); the full set is in data_lake.city_pulse.",
+          "52 additional live signals not surfaced here (cap 8); the full set is in data_lake.city_pulse.",
           "Each signal is dated current-events context with a per-signal source; freshness is TTL-bounded by topic (breaking 1d → structural 90d)."
         ],
         "contradicts": [],
@@ -349,7 +349,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-12-02T04:28:02Z"
+          "computed_at": "2026-12-03T04:01:29Z"
         },
         "exogenous_signals": []
       }
@@ -367,33 +367,33 @@
     {
       "packId": "freshness-pulse",
       "status": "built",
-      "version": 121,
+      "version": 122,
       "written": true,
       "brainOutput": {
         "brain_id": "freshness-pulse",
-        "version": 121,
-        "refined_at": "2026-12-02T04:28:02Z",
-        "expires": "2026-12-03T04:28:02Z",
+        "version": 122,
+        "refined_at": "2026-12-03T04:01:29Z",
+        "expires": "2026-12-04T04:01:29Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
         "drivers": [],
         "overrides": [],
-        "conclusion": "Today's sourced snapshot — Cape Coral median asking price (as of 2026-12-02) $399,200; Fort Myers median asking price (as of 2026-12-02) $325,000; Naples median asking price (as of 2026-12-02) $650,000; SWFL 30-year fixed mortgage rate (as of 2026-11-25) 7.21%. These are cited current facts only; the direction call lives downstream in master.",
+        "conclusion": "Today's sourced snapshot — Cape Coral median asking price (as of 2026-12-03) $399,200; Fort Myers median asking price (as of 2026-12-03) $325,000; Naples median asking price (as of 2026-12-03) $650,000; SWFL 30-year fixed mortgage rate (as of 2026-11-25) 7.21%. These are cited current facts only; the direction call lives downstream in master.",
         "key_metrics": [
           {
             "metric": "freshness_median_asking_price_cape_coral_usd",
             "value": 399200,
             "direction": "stable",
-            "label": "Cape Coral median asking price (as of 2026-12-02)",
+            "label": "Cape Coral median asking price (as of 2026-12-03)",
             "variable_type": "extensive",
             "units": "USD",
             "display_format": "currency",
             "source": {
               "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-02T04:23:40.85812+00:00",
+              "fetched_at": "2026-12-03T03:58:59.845323+00:00",
               "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Cape Coral, sourced 2026-12-02"
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Cape Coral, sourced 2026-12-03"
             },
             "suggestions": [
               "Chart asking rents across the corridors",
@@ -405,15 +405,15 @@
             "metric": "freshness_median_asking_price_fort_myers_usd",
             "value": 325000,
             "direction": "stable",
-            "label": "Fort Myers median asking price (as of 2026-12-02)",
+            "label": "Fort Myers median asking price (as of 2026-12-03)",
             "variable_type": "extensive",
             "units": "USD",
             "display_format": "currency",
             "source": {
               "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-02T04:23:40.85812+00:00",
+              "fetched_at": "2026-12-03T03:58:59.845323+00:00",
               "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Fort Myers, sourced 2026-12-02"
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Fort Myers, sourced 2026-12-03"
             },
             "suggestions": [
               "Chart asking rents across the corridors",
@@ -425,15 +425,15 @@
             "metric": "freshness_median_asking_price_naples_usd",
             "value": 650000,
             "direction": "stable",
-            "label": "Naples median asking price (as of 2026-12-02)",
+            "label": "Naples median asking price (as of 2026-12-03)",
             "variable_type": "extensive",
             "units": "USD",
             "display_format": "currency",
             "source": {
               "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-02T04:23:40.85812+00:00",
+              "fetched_at": "2026-12-03T03:58:59.845323+00:00",
               "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Naples, sourced 2026-12-02"
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Naples, sourced 2026-12-03"
             },
             "suggestions": [
               "Chart asking rents across the corridors",
@@ -451,7 +451,7 @@
             "display_format": "percent",
             "source": {
               "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-              "fetched_at": "2026-12-02T04:23:40.85812+00:00",
+              "fetched_at": "2026-12-03T03:58:59.845323+00:00",
               "tier": 2,
               "citation": "FRED — current 30-year fixed mortgage rate for SWFL, sourced 2026-11-25"
             },
@@ -475,7 +475,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-12-02T04:28:02Z"
+          "computed_at": "2026-12-03T04:01:29Z"
         },
         "exogenous_signals": []
       }
