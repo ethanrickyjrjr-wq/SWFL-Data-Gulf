@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v12 | Token: SWFL-7421-v12-20261105-fabff2da -->
+<!-- FRESHNESS: v13 | Token: SWFL-7421-v13-20261205-34082a6c -->
 ---
 brain_id: licenses-swfl
-version: 12
-refined_at: 2026-11-05T12:33:28Z
-freshness_token: SWFL-7421-v12-20261105-fabff2da
+version: 13
+refined_at: 2026-12-05T13:31:31Z
+freshness_token: SWFL-7421-v13-20261205-34082a6c
 ttl_seconds: 2592000
 pack_hash: f5e1ea3e059b
 context_type: user_saved_reference
@@ -31,39 +31,39 @@ SCOPE: SWFL contractor licensing health — FL DBPR Construction Board (06) + El
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                                                                                   | verified   | expires
-s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (county_code=21); Construction Board (06) + Electrical Board (08); monthly bulk extract via https://www2.myfloridalicense.com/instant-public-records/; data_lake.fl_dbpr_licenses + fl_dbpr_applicants | 2026-11-05 | 2026-12-05
+s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (county_code=21); Construction Board (06) + Electrical Board (08); monthly bulk extract via https://www2.myfloridalicense.com/instant-public-records/; data_lake.fl_dbpr_licenses + fl_dbpr_applicants | 2026-12-05 | 2027-01-04
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"dbpr_licenses_snapshot","fact":"FL DBPR contractor license corpus — Lee + Collier","value":"Active: Lee 6,643, Collier 3,407. New last 12mo: 919. Lapse rate: 0.5%. Applicants in SWFL: 8,863.","src":"s01","date":"2026-11-05"}
+  {"id":"f001","topic":"dbpr_licenses_snapshot","fact":"FL DBPR contractor license corpus — Lee + Collier","value":"Active: Lee 6,709, Collier 3,439. New last 12mo: 953. Lapse rate: 0.4%. Applicants in SWFL: 8,883.","src":"s01","date":"2026-12-05"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "licenses-swfl",
-  "version": 12,
-  "refined_at": "2026-11-05T12:33:28Z",
-  "expires": "2026-12-05T12:33:28Z",
+  "version": 13,
+  "refined_at": "2026-12-05T13:31:31Z",
+  "expires": "2027-01-04T13:31:31Z",
   "ttl_seconds": 2592000,
   "direction": "bullish",
-  "magnitude": 0.045136186770428015,
+  "magnitude": 0.04465316806528601,
   "drivers": [],
   "overrides": [],
-  "conclusion": "FL DBPR contractor licensing in Lee+Collier is healthy — lapse rate below stress threshold. Active licenses: Lee 6,643, Collier 3,407 (10,050 combined). Lapse rate: 0.5% of all licenses. New in last 12 months: 919. Applicants in pipeline: 8,863.",
+  "conclusion": "FL DBPR contractor licensing in Lee+Collier is healthy — lapse rate below stress threshold. Active licenses: Lee 6,709, Collier 3,439 (10,148 combined). Lapse rate: 0.4% of all licenses. New in last 12 months: 953. Applicants in pipeline: 8,883.",
   "key_metrics": [
     {
       "metric": "licenses_active_lee",
       "label": "Active Licensed Contractors — Lee County",
-      "value": 6643,
+      "value": 6709,
       "direction": "stable",
       "variable_type": "extensive",
       "units": "licenses",
       "display_format": "count",
       "source": {
         "url": "https://www2.myfloridalicense.com/instant-public-records/",
-        "fetched_at": "2026-11-05T12:33:27Z",
+        "fetched_at": "2026-12-05T13:31:30Z",
         "tier": 1,
-        "citation": "FL DBPR boards 06+08 — Lee County (county_code=46) active licenses (primary_status=C, secondary_status=A): 6,643"
+        "citation": "FL DBPR boards 06+08 — Lee County (county_code=46) active licenses (primary_status=C, secondary_status=A): 6,709"
       },
       "suggestions": [
         "What's driving licenses active lee?",
@@ -73,16 +73,16 @@ s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (count
     {
       "metric": "licenses_active_collier",
       "label": "Active Licensed Contractors — Collier County",
-      "value": 3407,
+      "value": 3439,
       "direction": "stable",
       "variable_type": "extensive",
       "units": "licenses",
       "display_format": "count",
       "source": {
         "url": "https://www2.myfloridalicense.com/instant-public-records/",
-        "fetched_at": "2026-11-05T12:33:27Z",
+        "fetched_at": "2026-12-05T13:31:30Z",
         "tier": 1,
-        "citation": "FL DBPR boards 06+08 — Collier County (county_code=21) active licenses (primary_status=C, secondary_status=A): 3,407"
+        "citation": "FL DBPR boards 06+08 — Collier County (county_code=21) active licenses (primary_status=C, secondary_status=A): 3,439"
       },
       "suggestions": [
         "What's driving licenses active collier?",
@@ -92,16 +92,16 @@ s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (count
     {
       "metric": "licenses_new_12m_swfl",
       "label": "New Contractor Licenses — SWFL (Trailing 12 Months)",
-      "value": 919,
+      "value": 953,
       "direction": "rising",
       "variable_type": "extensive",
       "units": "licenses",
       "display_format": "count",
       "source": {
         "url": "https://www2.myfloridalicense.com/instant-public-records/",
-        "fetched_at": "2026-11-05T12:33:27Z",
+        "fetched_at": "2026-12-05T13:31:30Z",
         "tier": 1,
-        "citation": "FL DBPR boards 06+08 — Lee+Collier active licenses with original_licensure_date in trailing 12 months: 919"
+        "citation": "FL DBPR boards 06+08 — Lee+Collier active licenses with original_licensure_date in trailing 12 months: 953"
       },
       "suggestions": [
         "What's driving licenses new 12m swfl?",
@@ -118,9 +118,9 @@ s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (count
       "display_format": "ratio",
       "source": {
         "url": "https://www2.myfloridalicense.com/instant-public-records/",
-        "fetched_at": "2026-11-05T12:33:27Z",
+        "fetched_at": "2026-12-05T13:31:30Z",
         "tier": 1,
-        "citation": "FL DBPR boards 06+08 — Lee+Collier lapse rate: 0.5% (lapsed 58 / total 12,850). Bearish threshold >10%, bullish <5%."
+        "citation": "FL DBPR boards 06+08 — Lee+Collier lapse rate: 0.4% (lapsed 58 / total 12,989). Bearish threshold >10%, bullish <5%."
       },
       "suggestions": [
         "What's driving licenses lapse rate swfl?",
@@ -130,16 +130,16 @@ s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (count
     {
       "metric": "licenses_cbc_share_swfl",
       "label": "Certified Building Contractor Share — SWFL",
-      "value": 0.1789,
+      "value": 0.1793,
       "direction": "stable",
       "variable_type": "intensive",
       "units": "ratio",
       "display_format": "ratio",
       "source": {
         "url": "https://www2.myfloridalicense.com/instant-public-records/",
-        "fetched_at": "2026-11-05T12:33:27Z",
+        "fetched_at": "2026-12-05T13:31:30Z",
         "tier": 1,
-        "citation": "FL DBPR board 06 (CBC occupation_code) active share of all active licenses in Lee+Collier: 0.18 (1,798 CBC / 10,050 total active)"
+        "citation": "FL DBPR board 06 (CBC occupation_code) active share of all active licenses in Lee+Collier: 0.18 (1,820 CBC / 10,148 total active)"
       },
       "suggestions": [
         "What's driving licenses cbc share swfl?",
@@ -149,16 +149,16 @@ s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (count
     {
       "metric": "licenses_applicants_swfl",
       "label": "Contractor License Applicants in Pipeline — SWFL",
-      "value": 8863,
+      "value": 8883,
       "direction": "rising",
       "variable_type": "extensive",
       "units": "applicants",
       "display_format": "count",
       "source": {
         "url": "https://www2.myfloridalicense.com/instant-public-records/",
-        "fetched_at": "2026-11-05T12:33:27Z",
+        "fetched_at": "2026-12-05T13:31:30Z",
         "tier": 1,
-        "citation": "FL DBPR Construction Applicants (constr_app.csv) bulk extract — Lee+Collier county_code rows: 8,863 applicants in pipeline"
+        "citation": "FL DBPR Construction Applicants (constr_app.csv) bulk extract — Lee+Collier county_code rows: 8,883 applicants in pipeline"
       },
       "suggestions": [
         "What's driving licenses applicants swfl?",
@@ -177,7 +177,7 @@ s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (count
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-05T12:33:28Z"
+    "computed_at": "2026-12-05T13:31:31Z"
   },
   "exogenous_signals": []
 }
@@ -186,5 +186,5 @@ s01 | Florida DBPR Contractor Licenses — Lee (county_code=46) + Collier (count
 - licenses-swfl: track SWFL contractor licensing health as a forward indicator of construction capacity and workforce availability.
 
 --- RECENT NOTES ---
-- 2026-11-05: pack refined by the Refinery — 1 fact(s) from 1 source(s).
+- 2026-12-05: pack refined by the Refinery — 1 fact(s) from 1 source(s).
 ```
