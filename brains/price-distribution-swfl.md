@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v17 | Token: SWFL-7421-v17-20261128-1d994fdf -->
+<!-- FRESHNESS: v18 | Token: SWFL-7421-v18-20261206-576783af -->
 ---
 brain_id: price-distribution-swfl
-version: 17
-refined_at: 2026-11-28T13:17:14Z
-freshness_token: SWFL-7421-v17-20261128-1d994fdf
+version: 18
+refined_at: 2026-12-06T13:44:55Z
+freshness_token: SWFL-7421-v18-20261206-576783af
 ttl_seconds: 691200
 pack_hash: d2795ba06114
 context_type: user_saved_reference
@@ -29,19 +29,19 @@ SCOPE: Southwest Florida active for-sale listing distribution by $50k price band
 
 --- CITATION TABLE ---
 id  | source                                                         | verified   | expires
-s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11-28 | 2026-12-06
+s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-12-06 | 2026-12-14
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"price_distribution_swfl_snapshot","fact":"SWFL for-sale listing price distribution ","value":"28,059 active for-sale listings across 2 counties; 44.50% priced under $300k. As of 2026-08-10.","src":"s01","date":"2026-11-28"}
+  {"id":"f001","topic":"price_distribution_swfl_snapshot","fact":"SWFL for-sale listing price distribution ","value":"28,059 active for-sale listings across 2 counties; 44.50% priced under $300k. As of 2026-08-10.","src":"s01","date":"2026-12-06"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "price-distribution-swfl",
-  "version": 17,
-  "refined_at": "2026-11-28T13:17:14Z",
-  "expires": "2026-12-06T13:17:14Z",
+  "version": 18,
+  "refined_at": "2026-12-06T13:44:55Z",
+  "expires": "2026-12-14T13:44:55Z",
   "ttl_seconds": 691200,
   "direction": "neutral",
   "magnitude": 0,
@@ -59,7 +59,7 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_price_histogram_swfl_latest?label=SWFL+for-sale+listing+count+by+price+band+%28aggregated%29&source=realtor.com&brain=price-distribution-swfl&date_col=captured_date",
-        "fetched_at": "2026-11-28T13:17:14Z",
+        "fetched_at": "2026-12-06T13:44:55Z",
         "tier": 2,
         "citation": "Entry-tier (<$300k) share of listings across 28,059 active SWFL for-sale listings, as of 2026-08-10"
       },
@@ -78,7 +78,7 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_price_histogram_swfl_latest?label=SWFL+for-sale+listing+count+by+price+band+%28aggregated%29&source=realtor.com&brain=price-distribution-swfl&date_col=captured_date",
-        "fetched_at": "2026-11-28T13:17:14Z",
+        "fetched_at": "2026-12-06T13:44:55Z",
         "tier": 2,
         "citation": "Mid-tier ($300k–$600k) share of listings across 28,059 active SWFL for-sale listings, as of 2026-08-10"
       },
@@ -97,7 +97,7 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_price_histogram_swfl_latest?label=SWFL+for-sale+listing+count+by+price+band+%28aggregated%29&source=realtor.com&brain=price-distribution-swfl&date_col=captured_date",
-        "fetched_at": "2026-11-28T13:17:14Z",
+        "fetched_at": "2026-12-06T13:44:55Z",
         "tier": 2,
         "citation": "Upper-tier ($600k–$1M) share of listings across 28,059 active SWFL for-sale listings, as of 2026-08-10"
       },
@@ -116,7 +116,7 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_price_histogram_swfl_latest?label=SWFL+for-sale+listing+count+by+price+band+%28aggregated%29&source=realtor.com&brain=price-distribution-swfl&date_col=captured_date",
-        "fetched_at": "2026-11-28T13:17:14Z",
+        "fetched_at": "2026-12-06T13:44:55Z",
         "tier": 2,
         "citation": "Luxury ($1M+) share of listings across 28,059 active SWFL for-sale listings, as of 2026-08-10"
       },
@@ -197,7 +197,7 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
       ],
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_price_histogram_swfl_latest?label=SWFL+for-sale+listing+count+by+price+band+%28aggregated%29&source=realtor.com&brain=price-distribution-swfl&date_col=captured_date",
-        "fetched_at": "2026-11-28T13:17:14Z",
+        "fetched_at": "2026-12-06T13:44:55Z",
         "tier": 2,
         "citation": "SWFL for-sale listing distribution by price tier, per county, as of 2026-08-10"
       }
@@ -264,7 +264,7 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
       ],
       "source": {
         "url": "https://www.swfldatagulf.com/r/source/listing_price_histogram_swfl_latest?label=SWFL+for-sale+listing+count+by+price+band+%28aggregated%29&source=realtor.com&brain=price-distribution-swfl&date_col=captured_date",
-        "fetched_at": "2026-11-28T13:17:14Z",
+        "fetched_at": "2026-12-06T13:44:55Z",
         "tier": 2,
         "citation": "SWFL active $2M+ for-sale listings by price band, per county, as of 2026-08-10"
       }
@@ -286,7 +286,7 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-28T13:17:14Z"
+    "computed_at": "2026-12-06T13:44:55Z"
   },
   "exogenous_signals": [],
   "grain_boundary": {
@@ -303,5 +303,5 @@ s01 | SWFL for-sale listing distribution by price band — realtor.com | 2026-11
 - price-distribution-swfl: SWFL for-sale listing count per $50k price band per county from the realtor.com price-histogram aggregate (one call per county).
 
 --- RECENT NOTES ---
-- 2026-11-28: pack refined by the Refinery — 1 fact(s) from 1 source(s).
+- 2026-12-06: pack refined by the Refinery — 1 fact(s) from 1 source(s).
 ```
