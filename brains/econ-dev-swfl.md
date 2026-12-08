@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v27 | Token: SWFL-7421-v27-20261201-2ada3542 -->
+<!-- FRESHNESS: v28 | Token: SWFL-7421-v28-20261208-e27282bb -->
 ---
 brain_id: econ-dev-swfl
-version: 27
-refined_at: 2026-12-01T04:26:37Z
-freshness_token: SWFL-7421-v27-20261201-2ada3542
+version: 28
+refined_at: 2026-12-08T04:26:20Z
+freshness_token: SWFL-7421-v28-20261208-e27282bb
 ttl_seconds: 604800
 pack_hash: 024e26113e59
 context_type: user_saved_reference
@@ -30,19 +30,19 @@ SCOPE: Southwest Florida economic development project announcements — weekly s
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                             | verified   | expires
-s01 | SWFL Inc. Economic Development Announcements — Lee County EDO (Supabase swfl_inc_announcements: title, announced_date, county, category, investment_usd, jobs; weekly scrape of swflinc.com/blog/) | 2026-12-01 | 2026-12-08
+s01 | SWFL Inc. Economic Development Announcements — Lee County EDO (Supabase swfl_inc_announcements: title, announced_date, county, category, investment_usd, jobs; weekly scrape of swflinc.com/blog/) | 2026-12-08 | 2026-12-15
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"econ_dev_snapshot","fact":"SWFL economic development pulse — latest 90 days","value":"SWFL Inc. announcements (last 90 days): 3 projects. Prior window (90–180 days): 0 projects. ","src":"s01","date":"2026-12-01"}
+  {"id":"f001","topic":"econ_dev_snapshot","fact":"SWFL economic development pulse — latest 90 days","value":"SWFL Inc. announcements (last 90 days): 3 projects. Prior window (90–180 days): 0 projects. ","src":"s01","date":"2026-12-08"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "econ-dev-swfl",
-  "version": 27,
-  "refined_at": "2026-12-01T04:26:37Z",
-  "expires": "2026-12-08T04:26:37Z",
+  "version": 28,
+  "refined_at": "2026-12-08T04:26:20Z",
+  "expires": "2026-12-15T04:26:20Z",
   "ttl_seconds": 604800,
   "direction": "neutral",
   "magnitude": 0.3,
@@ -59,8 +59,8 @@ s01 | SWFL Inc. Economic Development Announcements — Lee County EDO (Supabase 
       "units": "count",
       "display_format": "raw",
       "source": {
-        "url": "https://www.swflinc.com/blog/advocacy-update-november-2026",
-        "fetched_at": "2026-12-01T04:26:37Z",
+        "url": "https://www.swflinc.com/blog/living-and-working-in-southwest-florida",
+        "fetched_at": "2026-12-08T04:26:20Z",
         "tier": 2,
         "citation": "SWFL Inc. Economic Development Announcements — Lee County EDO (3 announcements in last 90 days via swfl_inc_announcements)"
       },
@@ -78,8 +78,8 @@ s01 | SWFL Inc. Economic Development Announcements — Lee County EDO (Supabase 
       "units": "count",
       "display_format": "raw",
       "source": {
-        "url": "https://www.swflinc.com/blog/advocacy-update-november-2026",
-        "fetched_at": "2026-12-01T04:26:37Z",
+        "url": "https://www.swflinc.com/blog/living-and-working-in-southwest-florida",
+        "fetched_at": "2026-12-08T04:26:20Z",
         "tier": 2,
         "citation": "SWFL Inc. Economic Development Announcements — Lee County EDO (0 announcements in 90–180 days prior window)"
       },
@@ -90,7 +90,7 @@ s01 | SWFL Inc. Economic Development Announcements — Lee County EDO (Supabase 
     }
   ],
   "caveats": [
-    "3 of 12 announcements in the last 90 days matched qualifying categories (relocation, expansion, grant, infrastructure); the rest are general chamber/policy posts excluded from the momentum count.",
+    "3 of 11 announcements in the last 90 days matched qualifying categories (relocation, expansion, grant, infrastructure); the rest are general chamber/policy posts excluded from the momentum count.",
     "Investment and job figures reflect disclosures at announcement time; actual outcomes may vary as projects develop.",
     "SWFL Inc. covers primarily Lee County projects; Collier County coverage depends on cross-county partnerships and co-announcements."
   ],
@@ -104,7 +104,7 @@ s01 | SWFL Inc. Economic Development Announcements — Lee County EDO (Supabase 
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-12-01T04:26:37Z"
+    "computed_at": "2026-12-08T04:26:20Z"
   },
   "exogenous_signals": [],
   "grain_boundary": {
@@ -122,5 +122,5 @@ s01 | SWFL Inc. Economic Development Announcements — Lee County EDO (Supabase 
 - econ-dev-swfl: weekly SWFL economic development pulse from SWFL Inc. (swflinc.com/blog/) — announcement count, investment totals, job counts, and 90-day momentum for Lee + Collier counties.
 
 --- RECENT NOTES ---
-- 2026-12-01: pack refined by the Refinery — 1 fact(s) from 1 source(s).
+- 2026-12-08: pack refined by the Refinery — 1 fact(s) from 1 source(s).
 ```
