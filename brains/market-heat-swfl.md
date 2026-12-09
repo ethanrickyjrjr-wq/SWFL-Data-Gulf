@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v7 | Token: SWFL-7421-v7-20261109-dff323b4 -->
+<!-- FRESHNESS: v8 | Token: SWFL-7421-v8-20261209-1b7963f4 -->
 ---
 brain_id: market-heat-swfl
-version: 7
-refined_at: 2026-11-09T04:33:32Z
-freshness_token: SWFL-7421-v7-20261109-dff323b4
+version: 8
+refined_at: 2026-12-09T04:26:15Z
+freshness_token: SWFL-7421-v8-20261209-1b7963f4
 ttl_seconds: 3024000
 pack_hash: a6ef49a3e65a
 context_type: user_saved_reference
@@ -31,38 +31,38 @@ SCOPE: SWFL market-heat directional call per ZIP from realtor.com's free public-
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                | verified   | expires
-s01 | Data provided by Realtor.com — Economic Research Data Library, Core Inventory Metrics (ZIP, monthly). Attribution-only license. https://www.realtor.com/research/data/                                | 2026-11-09 | 2026-12-14
-s02 | Data provided by Realtor.com — Economic Research Data Library, Market Hotness Metrics (ZIP, monthly). Relative cross-sectional rank. Attribution-only license. https://www.realtor.com/research/data/ | 2026-11-09 | 2026-12-14
+s01 | Data provided by Realtor.com — Economic Research Data Library, Core Inventory Metrics (ZIP, monthly). Attribution-only license. https://www.realtor.com/research/data/                                | 2026-12-09 | 2027-01-13
+s02 | Data provided by Realtor.com — Economic Research Data Library, Market Hotness Metrics (ZIP, monthly). Relative cross-sectional rank. Attribution-only license. https://www.realtor.com/research/data/ | 2026-12-09 | 2027-01-13
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"market_heat_summary","fact":"realtor.com SWFL market-heat composite","value":"42 ZIPs scored (14 suppressed), SWFL median tilt = 0.25 (display 62/100), latest month = 202610.","src":"s01","date":"2026-11-09"}
+  {"id":"f001","topic":"market_heat_summary","fact":"realtor.com SWFL market-heat composite","value":"40 ZIPs scored (16 suppressed), SWFL median tilt = 0.14 (display 57/100), latest month = 202611.","src":"s01","date":"2026-12-09"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "market-heat-swfl",
-  "version": 7,
-  "refined_at": "2026-11-09T04:33:32Z",
-  "expires": "2026-12-14T04:33:32Z",
+  "version": 8,
+  "refined_at": "2026-12-09T04:26:15Z",
+  "expires": "2027-01-13T04:26:15Z",
   "ttl_seconds": 3024000,
   "direction": "neutral",
-  "magnitude": 0.25,
+  "magnitude": 0.14,
   "drivers": [],
   "overrides": [],
-  "conclusion": "SWFL market heat is balanced (neutral) at 63/100. Inventory, DOM, and pending ratio are tracking near year-ago levels across 42 ZIPs. [INFERENCE] Forward read anchors on the pending ratio (median 0.21), the leading demand edge: a sustained rise points to firming prices. Falsified if the pending ratio falls for 2+ consecutive months while active inventory rises.",
+  "conclusion": "SWFL market heat is balanced (neutral) at 57/100. Inventory, DOM, and pending ratio are tracking near year-ago levels across 40 ZIPs. [INFERENCE] Forward read anchors on the pending ratio (median 0.18), the leading demand edge: a sustained rise points to firming prices. Falsified if the pending ratio falls for 2+ consecutive months while active inventory rises.",
   "key_metrics": [
     {
       "metric": "market_heat_tilt_swfl",
-      "value": 62.5,
+      "value": 57.2,
       "direction": "rising",
-      "label": "SWFL market-heat tilt (0-100, 50 = balanced; >50 = tightening/seller-favoring) at 202610 — 42 ZIPs scored",
+      "label": "SWFL market-heat tilt (0-100, 50 = balanced; >50 = tightening/seller-favoring) at 202611 — 40 ZIPs scored",
       "variable_type": "intensive",
       "units": "score (0-100)",
       "display_format": "raw",
       "source": {
         "url": "https://www.realtor.com/research/data/",
-        "fetched_at": "2026-11-09T04:33:30Z",
+        "fetched_at": "2026-12-09T04:26:14Z",
         "tier": 3,
         "citation": "Data provided by Realtor.com — Economic Research Data Library (ZIP-grain Core Inventory + Market Hotness, monthly). Attribution-only license. Hotness is a relative cross-sectional rank, not the vote driver."
       },
@@ -73,7 +73,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
     },
     {
       "metric": "market_heat_inventory_yy_swfl",
-      "value": -11,
+      "value": -9.3,
       "direction": "falling",
       "label": "SWFL median active-listing count, year-over-year change — the lead tightening signal (falling = bullish)",
       "variable_type": "intensive",
@@ -81,7 +81,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
       "display_format": "percent",
       "source": {
         "url": "https://www.realtor.com/research/data/",
-        "fetched_at": "2026-11-09T04:33:30Z",
+        "fetched_at": "2026-12-09T04:26:14Z",
         "tier": 3,
         "citation": "Data provided by Realtor.com — Economic Research Data Library (ZIP-grain Core Inventory + Market Hotness, monthly). Attribution-only license. Hotness is a relative cross-sectional rank, not the vote driver."
       },
@@ -92,7 +92,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
     },
     {
       "metric": "market_heat_dom_yy_swfl",
-      "value": -12.2,
+      "value": -1.8,
       "direction": "falling",
       "label": "SWFL median days-on-market, year-over-year change (falling = homes selling faster = bullish)",
       "variable_type": "intensive",
@@ -100,7 +100,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
       "display_format": "percent",
       "source": {
         "url": "https://www.realtor.com/research/data/",
-        "fetched_at": "2026-11-09T04:33:30Z",
+        "fetched_at": "2026-12-09T04:26:14Z",
         "tier": 3,
         "citation": "Data provided by Realtor.com — Economic Research Data Library (ZIP-grain Core Inventory + Market Hotness, monthly). Attribution-only license. Hotness is a relative cross-sectional rank, not the vote driver."
       },
@@ -111,7 +111,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
     },
     {
       "metric": "market_heat_pending_ratio_swfl",
-      "value": 0.209,
+      "value": 0.179,
       "direction": "rising",
       "label": "SWFL median pending ratio (pending ÷ active listings) — the leading demand edge (rising = bullish)",
       "variable_type": "intensive",
@@ -119,7 +119,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
       "display_format": "ratio",
       "source": {
         "url": "https://www.realtor.com/research/data/",
-        "fetched_at": "2026-11-09T04:33:30Z",
+        "fetched_at": "2026-12-09T04:26:14Z",
         "tier": 3,
         "citation": "Data provided by Realtor.com — Economic Research Data Library (ZIP-grain Core Inventory + Market Hotness, monthly). Attribution-only license. Hotness is a relative cross-sectional rank, not the vote driver."
       },
@@ -130,15 +130,15 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
     },
     {
       "metric": "market_heat_price_cut_share_swfl",
-      "value": 16.3,
-      "direction": "falling",
+      "value": 17.6,
+      "direction": "rising",
       "label": "SWFL median share of active listings with a price reduction — coincident context (rising = softening)",
       "variable_type": "intensive",
       "units": "%",
       "display_format": "percent",
       "source": {
         "url": "https://www.realtor.com/research/data/",
-        "fetched_at": "2026-11-09T04:33:30Z",
+        "fetched_at": "2026-12-09T04:26:14Z",
         "tier": 3,
         "citation": "Data provided by Realtor.com — Economic Research Data Library (ZIP-grain Core Inventory + Market Hotness, monthly). Attribution-only license. Hotness is a relative cross-sectional rank, not the vote driver."
       },
@@ -151,7 +151,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
   "detail_tables": [
     {
       "id": "market_heat_by_zip",
-      "title": "SWFL market heat by ZIP — 202610 (realtor.com list-side metrics)",
+      "title": "SWFL market heat by ZIP — 202611 (realtor.com list-side metrics)",
       "grain": "zip",
       "columns": [
         {
@@ -231,306 +231,21 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
       ],
       "rows": [
         {
-          "key": "34145",
-          "label": "34145",
-          "cells": {
-            "market_heat_score": 80,
-            "active_listing_count": 438,
-            "inventory_yy": -20.5,
-            "median_dom": 80,
-            "dom_yy": -30.4,
-            "pending_ratio": 0.153,
-            "pending_ratio_yy": 3.5,
-            "new_listing_count": 104,
-            "price_reduced_share": 11.9,
-            "hotness_score": 35.60191038067144,
-            "hotness_rank": 9825,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
           "key": "33928",
           "label": "33928",
           "cells": {
-            "market_heat_score": 78,
-            "active_listing_count": 348,
-            "inventory_yy": -27.2,
-            "median_dom": 62,
-            "dom_yy": -12.1,
-            "pending_ratio": 0.2931,
-            "pending_ratio_yy": 11,
-            "new_listing_count": 124,
-            "price_reduced_share": 16.2,
-            "hotness_score": 33.07346537435033,
-            "hotness_rank": 10353,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33990",
-          "label": "33990",
-          "cells": {
-            "market_heat_score": 75.9,
-            "active_listing_count": 184,
-            "inventory_yy": -25,
-            "median_dom": 72,
-            "dom_yy": -16,
-            "pending_ratio": 0.3098,
-            "pending_ratio_yy": 5.5,
-            "new_listing_count": 52,
-            "price_reduced_share": 18.2,
-            "hotness_score": 35.95659502739149,
-            "hotness_rank": 9745,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33904",
-          "label": "33904",
-          "cells": {
-            "market_heat_score": 75.6,
-            "active_listing_count": 404,
-            "inventory_yy": -18,
-            "median_dom": 79,
-            "dom_yy": -22.2,
-            "pending_ratio": 0.2203,
-            "pending_ratio_yy": 6,
-            "new_listing_count": 108,
-            "price_reduced_share": 17.9,
-            "hotness_score": 32.29386149740132,
-            "hotness_rank": 10523,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33908",
-          "label": "33908",
-          "cells": {
-            "market_heat_score": 75.3,
-            "active_listing_count": 601,
-            "inventory_yy": -20.8,
-            "median_dom": 95,
-            "dom_yy": -18.4,
-            "pending_ratio": 0.1797,
-            "pending_ratio_yy": 6.2,
-            "new_listing_count": 140,
-            "price_reduced_share": 14.7,
-            "hotness_score": 19.602472257339514,
-            "hotness_rank": 12771,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34119",
-          "label": "34119",
-          "cells": {
-            "market_heat_score": 74,
-            "active_listing_count": 308,
-            "inventory_yy": -25.6,
-            "median_dom": 69,
+            "market_heat_score": 73.9,
+            "active_listing_count": 387,
+            "inventory_yy": -24.1,
+            "median_dom": 52,
             "dom_yy": -12.7,
-            "pending_ratio": 0.263,
-            "pending_ratio_yy": 4.9,
-            "new_listing_count": 104,
-            "price_reduced_share": 16.5,
-            "hotness_score": 23.834105913751934,
-            "hotness_rank": 12122,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34108",
-          "label": "34108",
-          "cells": {
-            "market_heat_score": 73.8,
-            "active_listing_count": 353,
-            "inventory_yy": -19.6,
-            "median_dom": 86,
-            "dom_yy": -17.5,
-            "pending_ratio": 0.1586,
-            "pending_ratio_yy": 5.7,
-            "new_listing_count": 100,
-            "price_reduced_share": 9.2,
-            "hotness_score": 15.037224329259727,
-            "hotness_rank": 13316,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34109",
-          "label": "34109",
-          "cells": {
-            "market_heat_score": 73.2,
-            "active_listing_count": 227,
-            "inventory_yy": -14.5,
-            "median_dom": 71,
-            "dom_yy": -22.8,
-            "pending_ratio": 0.2423,
-            "pending_ratio_yy": 4.5,
-            "new_listing_count": 64,
-            "price_reduced_share": 9.8,
-            "hotness_score": 20.92639415648265,
-            "hotness_rank": 12578,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33914",
-          "label": "33914",
-          "cells": {
-            "market_heat_score": 72.2,
-            "active_listing_count": 529,
-            "inventory_yy": -23.5,
-            "median_dom": 80,
-            "dom_yy": -12.6,
-            "pending_ratio": 0.2193,
-            "pending_ratio_yy": 3.8,
-            "new_listing_count": 156,
-            "price_reduced_share": 16.9,
-            "hotness_score": 31.984829329962075,
-            "hotness_rank": 10580,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33924",
-          "label": "33924",
-          "cells": {
-            "market_heat_score": 71.5,
-            "active_listing_count": 119,
-            "inventory_yy": -16.8,
-            "median_dom": 166,
-            "dom_yy": -20.4,
-            "pending_ratio": 0.0504,
-            "pending_ratio_yy": 1.6,
-            "new_listing_count": 16,
-            "price_reduced_share": 8.5,
-            "hotness_score": 4.449360865290069,
-            "hotness_rank": 14126,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33903",
-          "label": "33903",
-          "cells": {
-            "market_heat_score": 71.1,
-            "active_listing_count": 181,
-            "inventory_yy": -9.5,
-            "median_dom": 95,
-            "dom_yy": -20.6,
-            "pending_ratio": 0.2541,
-            "pending_ratio_yy": 7.9,
-            "new_listing_count": 44,
-            "price_reduced_share": 14.9,
-            "hotness_score": 10.194549796319706,
-            "hotness_rank": 13770,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33991",
-          "label": "33991",
-          "cells": {
-            "market_heat_score": 69.7,
-            "active_listing_count": 291,
-            "inventory_yy": -14,
-            "median_dom": 73,
-            "dom_yy": -15.1,
-            "pending_ratio": 0.2646,
-            "pending_ratio_yy": 6.4,
-            "new_listing_count": 80,
-            "price_reduced_share": 28,
-            "hotness_score": 32.30439668492766,
-            "hotness_rank": 10518,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33917",
-          "label": "33917",
-          "cells": {
-            "market_heat_score": 69.3,
-            "active_listing_count": 269,
-            "inventory_yy": -9.6,
-            "median_dom": 88,
-            "dom_yy": -5.9,
-            "pending_ratio": 0.3903,
-            "pending_ratio_yy": 19.2,
-            "new_listing_count": 76,
-            "price_reduced_share": 13.1,
-            "hotness_score": 17.67102121084422,
-            "hotness_rank": 12994,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34114",
-          "label": "34114",
-          "cells": {
-            "market_heat_score": 67.9,
-            "active_listing_count": 389,
-            "inventory_yy": -16.5,
-            "median_dom": 78,
-            "dom_yy": -17.7,
-            "pending_ratio": 0.1877,
-            "pending_ratio_yy": -1.9,
-            "new_listing_count": 100,
-            "price_reduced_share": 12.7,
-            "hotness_score": 18.640258463267312,
-            "hotness_rank": 12873,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33901",
-          "label": "33901",
-          "cells": {
-            "market_heat_score": 67.8,
-            "active_listing_count": 184,
-            "inventory_yy": -5.9,
-            "median_dom": 85,
-            "dom_yy": -23.2,
-            "pending_ratio": 0.1957,
-            "pending_ratio_yy": 2.9,
-            "new_listing_count": 36,
-            "price_reduced_share": 19.2,
-            "hotness_score": 21.44613007444866,
-            "hotness_rank": 12499,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33920",
-          "label": "33920",
-          "cells": {
-            "market_heat_score": 66.5,
-            "active_listing_count": 139,
-            "inventory_yy": -7.3,
-            "median_dom": 68,
-            "dom_yy": -15.8,
-            "pending_ratio": 0.259,
-            "pending_ratio_yy": 6.6,
-            "new_listing_count": 44,
-            "price_reduced_share": 17.9,
-            "hotness_score": 13.435875825256357,
-            "hotness_rank": 13488,
-            "month": "202610",
+            "pending_ratio": 0.2868,
+            "pending_ratio_yy": 6.1,
+            "new_listing_count": 106,
+            "price_reduced_share": 19.1,
+            "hotness_score": 48.98015626080343,
+            "hotness_rank": 6967,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -538,170 +253,189 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "33957",
           "label": "33957",
           "cells": {
-            "market_heat_score": 66.2,
-            "active_listing_count": 258,
-            "inventory_yy": -14.7,
-            "median_dom": 127,
-            "dom_yy": -13.7,
-            "pending_ratio": 0.1085,
-            "pending_ratio_yy": 0.8,
-            "new_listing_count": 76,
-            "price_reduced_share": 6.7,
-            "hotness_score": 25.252844500632115,
-            "hotness_rank": 11882,
-            "month": "202610",
+            "market_heat_score": 72.9,
+            "active_listing_count": 320,
+            "inventory_yy": -13.6,
+            "median_dom": 57,
+            "dom_yy": -34.3,
+            "pending_ratio": 0.0736,
+            "pending_ratio_yy": -2.4,
+            "new_listing_count": 98,
+            "price_reduced_share": 8.1,
+            "hotness_score": 27.72937841388371,
+            "hotness_rank": 11572,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "33919",
-          "label": "33919",
+          "key": "33904",
+          "label": "33904",
           "cells": {
-            "market_heat_score": 65.9,
-            "active_listing_count": 388,
-            "inventory_yy": -10.7,
-            "median_dom": 82,
-            "dom_yy": -17.6,
-            "pending_ratio": 0.1546,
+            "market_heat_score": 70,
+            "active_listing_count": 446,
+            "inventory_yy": -13.3,
+            "median_dom": 66,
+            "dom_yy": -22.5,
+            "pending_ratio": 0.174,
+            "pending_ratio_yy": 0.1,
+            "new_listing_count": 132,
+            "price_reduced_share": 17.9,
+            "hotness_score": 40.38235497476319,
+            "hotness_rank": 8827,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34145",
+          "label": "34145",
+          "cells": {
+            "market_heat_score": 69.5,
+            "active_listing_count": 478,
+            "inventory_yy": -20,
+            "median_dom": 77,
+            "dom_yy": -12.5,
+            "pending_ratio": 0.1571,
+            "pending_ratio_yy": 2.6,
+            "new_listing_count": 110,
+            "price_reduced_share": 15.1,
+            "hotness_score": 43.80142432413746,
+            "hotness_rank": 8097,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33908",
+          "label": "33908",
+          "cells": {
+            "market_heat_score": 69.3,
+            "active_listing_count": 625,
+            "inventory_yy": -22.9,
+            "median_dom": 79,
+            "dom_yy": -8.7,
+            "pending_ratio": 0.1673,
+            "pending_ratio_yy": 3,
+            "new_listing_count": 148,
+            "price_reduced_share": 15.8,
+            "hotness_score": 21.437461107654013,
+            "hotness_rank": 12649,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33903",
+          "label": "33903",
+          "cells": {
+            "market_heat_score": 68.9,
+            "active_listing_count": 190,
+            "inventory_yy": -9.1,
+            "median_dom": 88,
+            "dom_yy": -17.2,
+            "pending_ratio": 0.2158,
+            "pending_ratio_yy": 7.7,
+            "new_listing_count": 38,
+            "price_reduced_share": 29.3,
+            "hotness_score": 16.832607342874923,
+            "hotness_rank": 13280,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34114",
+          "label": "34114",
+          "cells": {
+            "market_heat_score": 68.5,
+            "active_listing_count": 426,
+            "inventory_yy": -13.3,
+            "median_dom": 65,
+            "dom_yy": -19.7,
+            "pending_ratio": 0.1716,
             "pending_ratio_yy": 0.3,
-            "new_listing_count": 108,
-            "price_reduced_share": 10.9,
-            "hotness_score": 23.072060682680153,
-            "hotness_rank": 12256,
-            "month": "202610",
+            "new_listing_count": 116,
+            "price_reduced_share": 15.8,
+            "hotness_score": 27.480467399571317,
+            "hotness_rank": 11620,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "33974",
-          "label": "33974",
+          "key": "33991",
+          "label": "33991",
           "cells": {
-            "market_heat_score": 65.5,
-            "active_listing_count": 432,
-            "inventory_yy": -12.4,
+            "market_heat_score": 67.7,
+            "active_listing_count": 314,
+            "inventory_yy": -13.2,
             "median_dom": 71,
-            "dom_yy": -10.7,
-            "pending_ratio": 0.2292,
-            "pending_ratio_yy": 4.8,
-            "new_listing_count": 108,
-            "price_reduced_share": 21,
-            "hotness_score": 10.549234443039753,
-            "hotness_rank": 13735,
-            "month": "202610",
+            "dom_yy": -17.4,
+            "pending_ratio": 0.1834,
+            "pending_ratio_yy": 1.2,
+            "new_listing_count": 72,
+            "price_reduced_share": 27.5,
+            "hotness_score": 36.417064232870075,
+            "hotness_rank": 9735,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "33913",
-          "label": "33913",
+          "key": "34119",
+          "label": "34119",
           "cells": {
-            "market_heat_score": 62.9,
-            "active_listing_count": 397,
-            "inventory_yy": -20.5,
-            "median_dom": 70,
-            "dom_yy": 1.1,
-            "pending_ratio": 0.2645,
-            "pending_ratio_yy": 3.8,
-            "new_listing_count": 128,
-            "price_reduced_share": 19.5,
-            "hotness_score": 38.10577328276443,
-            "hotness_rank": 9247,
-            "month": "202610",
+            "market_heat_score": 66.8,
+            "active_listing_count": 329,
+            "inventory_yy": -23.6,
+            "median_dom": 66,
+            "dom_yy": -4.3,
+            "pending_ratio": 0.2527,
+            "pending_ratio_yy": 2.2,
+            "new_listing_count": 98,
+            "price_reduced_share": 15.5,
+            "hotness_score": 39.1550853903063,
+            "hotness_rank": 9115,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "34135",
-          "label": "34135",
+          "key": "34108",
+          "label": "34108",
           "cells": {
-            "market_heat_score": 62.5,
-            "active_listing_count": 464,
-            "inventory_yy": -22.1,
-            "median_dom": 81,
-            "dom_yy": 4.9,
-            "pending_ratio": 0.2478,
-            "pending_ratio_yy": 5.2,
-            "new_listing_count": 152,
-            "price_reduced_share": 14.6,
-            "hotness_score": 25.407360584351736,
-            "hotness_rank": 11867,
-            "month": "202610",
+            "market_heat_score": 64.7,
+            "active_listing_count": 413,
+            "inventory_yy": -15.3,
+            "median_dom": 61,
+            "dom_yy": -9.7,
+            "pending_ratio": 0.1455,
+            "pending_ratio_yy": 1.4,
+            "new_listing_count": 90,
+            "price_reduced_share": 8.8,
+            "hotness_score": 25.347438290811034,
+            "hotness_rank": 12017,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "34102",
-          "label": "34102",
+          "key": "34109",
+          "label": "34109",
           "cells": {
-            "market_heat_score": 62.4,
-            "active_listing_count": 410,
-            "inventory_yy": 2.2,
-            "median_dom": 93,
-            "dom_yy": -24.1,
-            "pending_ratio": 0.1512,
-            "pending_ratio_yy": 0.5,
-            "new_listing_count": 96,
-            "price_reduced_share": 7.5,
-            "hotness_score": 18.787751088636043,
-            "hotness_rank": 12861,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33905",
-          "label": "33905",
-          "cells": {
-            "market_heat_score": 61.8,
-            "active_listing_count": 281,
-            "inventory_yy": -14.7,
-            "median_dom": 81,
-            "dom_yy": -6.4,
-            "pending_ratio": 0.2206,
-            "pending_ratio_yy": 0.2,
-            "new_listing_count": 76,
-            "price_reduced_share": 19.9,
-            "hotness_score": 37.78971765697429,
-            "hotness_rank": 9327,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34104",
-          "label": "34104",
-          "cells": {
-            "market_heat_score": 61,
-            "active_listing_count": 219,
-            "inventory_yy": -11,
-            "median_dom": 80,
-            "dom_yy": -7.5,
-            "pending_ratio": 0.21,
-            "pending_ratio_yy": 1.3,
-            "new_listing_count": 64,
-            "price_reduced_share": 18.9,
-            "hotness_score": 13.246242449782272,
-            "hotness_rank": 13506,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34110",
-          "label": "34110",
-          "cells": {
-            "market_heat_score": 60.8,
-            "active_listing_count": 356,
-            "inventory_yy": -7,
-            "median_dom": 89,
-            "dom_yy": -9.4,
-            "pending_ratio": 0.1685,
-            "pending_ratio_yy": 2.9,
-            "new_listing_count": 104,
+            "market_heat_score": 64.4,
+            "active_listing_count": 239,
+            "inventory_yy": -17.6,
+            "median_dom": 64,
+            "dom_yy": -0.8,
+            "pending_ratio": 0.2552,
+            "pending_ratio_yy": 7.6,
+            "new_listing_count": 68,
             "price_reduced_share": 13.2,
-            "hotness_score": 28.00604017418177,
-            "hotness_rank": 11384,
-            "month": "202610",
+            "hotness_score": 35.113738505151076,
+            "hotness_rank": 10032,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -709,37 +443,75 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "33971",
           "label": "33971",
           "cells": {
-            "market_heat_score": 60.5,
-            "active_listing_count": 377,
-            "inventory_yy": -11.1,
-            "median_dom": 79,
-            "dom_yy": -9.7,
-            "pending_ratio": 0.1804,
-            "pending_ratio_yy": -1.9,
-            "new_listing_count": 96,
-            "price_reduced_share": 28.2,
-            "hotness_score": 9.66779042000281,
-            "hotness_rank": 13811,
-            "month": "202610",
+            "market_heat_score": 62.9,
+            "active_listing_count": 392,
+            "inventory_yy": -10.9,
+            "median_dom": 73,
+            "dom_yy": -14.6,
+            "pending_ratio": 0.1594,
+            "pending_ratio_yy": -2.2,
+            "new_listing_count": 88,
+            "price_reduced_share": 22.5,
+            "hotness_score": 13.842218073705316,
+            "hotness_rank": 13627,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "33993",
-          "label": "33993",
+          "key": "33990",
+          "label": "33990",
           "cells": {
-            "market_heat_score": 60.3,
-            "active_listing_count": 766,
-            "inventory_yy": -1.7,
-            "median_dom": 79,
-            "dom_yy": -20.2,
-            "pending_ratio": 0.188,
-            "pending_ratio_yy": -3.3,
-            "new_listing_count": 200,
-            "price_reduced_share": 24.5,
-            "hotness_score": 24.950835791543756,
-            "hotness_rank": 11937,
-            "month": "202610",
+            "market_heat_score": 60.9,
+            "active_listing_count": 201,
+            "inventory_yy": -15.2,
+            "median_dom": 74,
+            "dom_yy": -11.4,
+            "pending_ratio": 0.2214,
+            "pending_ratio_yy": -7,
+            "new_listing_count": 58,
+            "price_reduced_share": 30,
+            "hotness_score": 36.09555417271659,
+            "hotness_rank": 9796,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33917",
+          "label": "33917",
+          "cells": {
+            "market_heat_score": 60.8,
+            "active_listing_count": 290,
+            "inventory_yy": -7,
+            "median_dom": 85,
+            "dom_yy": 3.4,
+            "pending_ratio": 0.3569,
+            "pending_ratio_yy": 15.8,
+            "new_listing_count": 92,
+            "price_reduced_share": 17.3,
+            "hotness_score": 21.236949457235703,
+            "hotness_rank": 12670,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34135",
+          "label": "34135",
+          "cells": {
+            "market_heat_score": 60.1,
+            "active_listing_count": 494,
+            "inventory_yy": -22.3,
+            "median_dom": 69,
+            "dom_yy": 7.8,
+            "pending_ratio": 0.2439,
+            "pending_ratio_yy": 3.6,
+            "new_listing_count": 142,
+            "price_reduced_share": 19,
+            "hotness_score": 31.435386849201414,
+            "hotness_rank": 10835,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -747,94 +519,18 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "33931",
           "label": "33931",
           "cells": {
-            "market_heat_score": 60.2,
-            "active_listing_count": 393,
-            "inventory_yy": -4.6,
-            "median_dom": 99,
-            "dom_yy": -14.7,
-            "pending_ratio": 0.056,
+            "market_heat_score": 59.6,
+            "active_listing_count": 443,
+            "inventory_yy": -2.6,
+            "median_dom": 81,
+            "dom_yy": -15.4,
+            "pending_ratio": 0.0553,
             "pending_ratio_yy": -0.8,
-            "new_listing_count": 84,
-            "price_reduced_share": 10.1,
-            "hotness_score": 12.157606405394016,
-            "hotness_rank": 13614,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34134",
-          "label": "34134",
-          "cells": {
-            "market_heat_score": 59.7,
-            "active_listing_count": 384,
-            "inventory_yy": -15.6,
-            "median_dom": 77,
-            "dom_yy": -3.5,
-            "pending_ratio": 0.1589,
-            "pending_ratio_yy": -1.6,
-            "new_listing_count": 120,
-            "price_reduced_share": 11.4,
-            "hotness_score": 17.26717235566793,
-            "hotness_rank": 13051,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34113",
-          "label": "34113",
-          "cells": {
-            "market_heat_score": 59.7,
-            "active_listing_count": 357,
-            "inventory_yy": -1.4,
-            "median_dom": 79,
-            "dom_yy": -16,
-            "pending_ratio": 0.1625,
-            "pending_ratio_yy": 0.1,
-            "new_listing_count": 104,
-            "price_reduced_share": 13.7,
-            "hotness_score": 19.12487708947886,
-            "hotness_rank": 12817,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33956",
-          "label": "33956",
-          "cells": {
-            "market_heat_score": 59.4,
-            "active_listing_count": 76,
-            "inventory_yy": -19.1,
-            "median_dom": 121,
-            "dom_yy": -0.4,
-            "pending_ratio": 0.0526,
-            "pending_ratio_yy": -2.7,
-            "new_listing_count": 8,
-            "price_reduced_share": 13.6,
-            "hotness_score": 18.6086529006883,
-            "hotness_rank": 12876,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33909",
-          "label": "33909",
-          "cells": {
-            "market_heat_score": 56.4,
-            "active_listing_count": 429,
-            "inventory_yy": 2.1,
-            "median_dom": 75,
-            "dom_yy": -12.3,
-            "pending_ratio": 0.3077,
-            "pending_ratio_yy": 1.4,
-            "new_listing_count": 128,
-            "price_reduced_share": 29.6,
-            "hotness_score": 36.318303132462425,
-            "hotness_rank": 9663,
-            "month": "202610",
+            "new_listing_count": 80,
+            "price_reduced_share": 14.8,
+            "hotness_score": 16.576782133720528,
+            "hotness_rank": 13314,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -842,75 +538,151 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "33967",
           "label": "33967",
           "cells": {
-            "market_heat_score": 55.9,
-            "active_listing_count": 131,
-            "inventory_yy": -7.4,
-            "median_dom": 61,
-            "dom_yy": -7.6,
-            "pending_ratio": 0.2595,
-            "pending_ratio_yy": -4.4,
-            "new_listing_count": 44,
-            "price_reduced_share": 21.1,
-            "hotness_score": 45.4031465093412,
-            "hotness_rank": 7709,
-            "month": "202610",
+            "market_heat_score": 58.6,
+            "active_listing_count": 128,
+            "inventory_yy": -8.3,
+            "median_dom": 63,
+            "dom_yy": -10.7,
+            "pending_ratio": 0.2745,
+            "pending_ratio_yy": -3.5,
+            "new_listing_count": 36,
+            "price_reduced_share": 20.5,
+            "hotness_score": 49.256724054483854,
+            "hotness_rank": 6915,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "33976",
-          "label": "33976",
+          "key": "33974",
+          "label": "33974",
           "cells": {
-            "market_heat_score": 53,
-            "active_listing_count": 278,
-            "inventory_yy": -1.2,
-            "median_dom": 73,
-            "dom_yy": 3.9,
-            "pending_ratio": 0.2626,
-            "pending_ratio_yy": 8.1,
-            "new_listing_count": 72,
-            "price_reduced_share": 29.4,
-            "hotness_score": 13.530692512993397,
-            "hotness_rank": 13474,
-            "month": "202610",
+            "market_heat_score": 58.3,
+            "active_listing_count": 472,
+            "inventory_yy": -8.9,
+            "median_dom": 71,
+            "dom_yy": -4.7,
+            "pending_ratio": 0.1663,
+            "pending_ratio_yy": 1.4,
+            "new_listing_count": 84,
+            "price_reduced_share": 17.4,
+            "hotness_score": 18.270759870013137,
+            "hotness_rank": 13086,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "33936",
-          "label": "33936",
+          "key": "33956",
+          "label": "33956",
           "cells": {
-            "market_heat_score": 51.5,
-            "active_listing_count": 263,
-            "inventory_yy": 0,
-            "median_dom": 82,
-            "dom_yy": -0.3,
-            "pending_ratio": 0.2243,
-            "pending_ratio_yy": 2.5,
-            "new_listing_count": 44,
-            "price_reduced_share": 19.3,
-            "hotness_score": 22.552324764714147,
-            "hotness_rank": 12342,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "34120",
-          "label": "34120",
-          "cells": {
-            "market_heat_score": 49.8,
-            "active_listing_count": 519,
-            "inventory_yy": -0.5,
-            "median_dom": 75,
-            "dom_yy": 5.6,
-            "pending_ratio": 0.2543,
-            "pending_ratio_yy": 4.8,
-            "new_listing_count": 132,
+            "market_heat_score": 58.2,
+            "active_listing_count": 77,
+            "inventory_yy": -21.1,
+            "median_dom": 122,
+            "dom_yy": 3.6,
+            "pending_ratio": 0.0654,
+            "pending_ratio_yy": -2.7,
+            "new_listing_count": 16,
             "price_reduced_share": 18.9,
-            "hotness_score": 26.6189071498806,
-            "hotness_rank": 11659,
-            "month": "202610",
+            "hotness_score": 13.890617437599392,
+            "hotness_rank": 13619,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34110",
+          "label": "34110",
+          "cells": {
+            "market_heat_score": 58,
+            "active_listing_count": 363,
+            "inventory_yy": -17.3,
+            "median_dom": 77,
+            "dom_yy": 13.2,
+            "pending_ratio": 0.2149,
+            "pending_ratio_yy": 10.3,
+            "new_listing_count": 70,
+            "price_reduced_share": 15.2,
+            "hotness_score": 32.87699647376063,
+            "hotness_rank": 10531,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33905",
+          "label": "33905",
+          "cells": {
+            "market_heat_score": 56.4,
+            "active_listing_count": 309,
+            "inventory_yy": -15,
+            "median_dom": 80,
+            "dom_yy": 4.6,
+            "pending_ratio": 0.2075,
+            "pending_ratio_yy": 1.2,
+            "new_listing_count": 94,
+            "price_reduced_share": 12.6,
+            "hotness_score": 37.89670192906036,
+            "hotness_rank": 9391,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34134",
+          "label": "34134",
+          "cells": {
+            "market_heat_score": 54.6,
+            "active_listing_count": 437,
+            "inventory_yy": -16.3,
+            "median_dom": 66,
+            "dom_yy": 7.8,
+            "pending_ratio": 0.1659,
+            "pending_ratio_yy": -0.3,
+            "new_listing_count": 96,
+            "price_reduced_share": 14.4,
+            "hotness_score": 30.96176450252368,
+            "hotness_rank": 10934,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33966",
+          "label": "33966",
+          "cells": {
+            "market_heat_score": 53.8,
+            "active_listing_count": 130,
+            "inventory_yy": 0.8,
+            "median_dom": 58,
+            "dom_yy": -19.4,
+            "pending_ratio": 0.1769,
+            "pending_ratio_yy": -11.8,
+            "new_listing_count": 30,
+            "price_reduced_share": 22,
+            "hotness_score": 40.800663762704836,
+            "hotness_rank": 8743,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33901",
+          "label": "33901",
+          "cells": {
+            "market_heat_score": 52.3,
+            "active_listing_count": 190,
+            "inventory_yy": -7.3,
+            "median_dom": 96,
+            "dom_yy": 5,
+            "pending_ratio": 0.1789,
+            "pending_ratio_yy": 1.8,
+            "new_listing_count": 32,
+            "price_reduced_share": 18.1,
+            "hotness_score": 27.625665491253542,
+            "hotness_rank": 11597,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -918,56 +690,37 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "33972",
           "label": "33972",
           "cells": {
-            "market_heat_score": 49.5,
-            "active_listing_count": 294,
-            "inventory_yy": -3.8,
-            "median_dom": 87,
-            "dom_yy": 3.6,
-            "pending_ratio": 0.1905,
-            "pending_ratio_yy": -1.1,
-            "new_listing_count": 64,
-            "price_reduced_share": 24.5,
-            "hotness_score": 13.723837617642927,
-            "hotness_rank": 13446,
-            "month": "202610",
+            "market_heat_score": 51.5,
+            "active_listing_count": 303,
+            "inventory_yy": -2.6,
+            "median_dom": 88,
+            "dom_yy": 0.9,
+            "pending_ratio": 0.1733,
+            "pending_ratio_yy": 0.9,
+            "new_listing_count": 56,
+            "price_reduced_share": 22,
+            "hotness_score": 10.703173615432483,
+            "hotness_rank": 13945,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
         {
-          "key": "33916",
-          "label": "33916",
+          "key": "33920",
+          "label": "33920",
           "cells": {
-            "market_heat_score": 45.2,
-            "active_listing_count": 170,
-            "inventory_yy": -3.1,
-            "median_dom": 92,
-            "dom_yy": 15,
-            "pending_ratio": 0.3882,
-            "pending_ratio_yy": 3.2,
-            "new_listing_count": 24,
-            "price_reduced_share": 16.9,
-            "hotness_score": 21.25298496979913,
-            "hotness_rank": 12525,
-            "month": "202610",
-            "suppressed_reason": null
-          }
-        },
-        {
-          "key": "33912",
-          "label": "33912",
-          "cells": {
-            "market_heat_score": 43.7,
-            "active_listing_count": 159,
-            "inventory_yy": -16.3,
-            "median_dom": 100,
-            "dom_yy": 50.4,
-            "pending_ratio": 0.2075,
-            "pending_ratio_yy": 2.3,
-            "new_listing_count": 48,
-            "price_reduced_share": 15.5,
-            "hotness_score": 26.281781149037784,
-            "hotness_rank": 11709,
-            "month": "202610",
+            "market_heat_score": 51.1,
+            "active_listing_count": 158,
+            "inventory_yy": 2.9,
+            "median_dom": 72,
+            "dom_yy": -7.1,
+            "pending_ratio": 0.2063,
+            "pending_ratio_yy": -2.2,
+            "new_listing_count": 34,
+            "price_reduced_share": 21,
+            "hotness_score": 25.7761183710157,
+            "hotness_rank": 11941,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -975,18 +728,227 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "33922",
           "label": "33922",
           "cells": {
-            "market_heat_score": 43,
-            "active_listing_count": 71,
-            "inventory_yy": -10.7,
-            "median_dom": 115,
-            "dom_yy": 16.8,
-            "pending_ratio": 0.0986,
-            "pending_ratio_yy": -6.5,
-            "new_listing_count": 8,
-            "price_reduced_share": 11.8,
-            "hotness_score": 18.956314089057454,
-            "hotness_rank": 12843,
-            "month": "202610",
+            "market_heat_score": 49.9,
+            "active_listing_count": 75,
+            "inventory_yy": -9.6,
+            "median_dom": 118,
+            "dom_yy": 9.3,
+            "pending_ratio": 0.1267,
+            "pending_ratio_yy": -0.6,
+            "new_listing_count": 16,
+            "price_reduced_share": 19,
+            "hotness_score": 16.96051994745212,
+            "hotness_rank": 13252,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33993",
+          "label": "33993",
+          "cells": {
+            "market_heat_score": 48.5,
+            "active_listing_count": 818,
+            "inventory_yy": 2.5,
+            "median_dom": 80,
+            "dom_yy": -2.7,
+            "pending_ratio": 0.1711,
+            "pending_ratio_yy": -2.9,
+            "new_listing_count": 170,
+            "price_reduced_share": 28.3,
+            "hotness_score": 26.53322270621586,
+            "hotness_rank": 11801,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34120",
+          "label": "34120",
+          "cells": {
+            "market_heat_score": 48.2,
+            "active_listing_count": 558,
+            "inventory_yy": -2.2,
+            "median_dom": 71,
+            "dom_yy": 3.7,
+            "pending_ratio": 0.1892,
+            "pending_ratio_yy": -1.8,
+            "new_listing_count": 140,
+            "price_reduced_share": 17.8,
+            "hotness_score": 32.31348959413676,
+            "hotness_rank": 10647,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33921",
+          "label": "33921",
+          "cells": {
+            "market_heat_score": 47.6,
+            "active_listing_count": 65,
+            "inventory_yy": 0,
+            "median_dom": 34,
+            "dom_yy": 8.9,
+            "pending_ratio": 0.1231,
+            "pending_ratio_yy": 4.6,
+            "new_listing_count": 18,
+            "price_reduced_share": 3.7,
+            "hotness_score": 66.7565511996128,
+            "hotness_rank": 3893,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33909",
+          "label": "33909",
+          "cells": {
+            "market_heat_score": 46.9,
+            "active_listing_count": 463,
+            "inventory_yy": 8.8,
+            "median_dom": 70,
+            "dom_yy": -7.3,
+            "pending_ratio": 0.2541,
+            "pending_ratio_yy": -4,
+            "new_listing_count": 126,
+            "price_reduced_share": 33.5,
+            "hotness_score": 30.425914402267857,
+            "hotness_rank": 11042,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33936",
+          "label": "33936",
+          "cells": {
+            "market_heat_score": 45.5,
+            "active_listing_count": 260,
+            "inventory_yy": -9.3,
+            "median_dom": 90,
+            "dom_yy": 12.5,
+            "pending_ratio": 0.2004,
+            "pending_ratio_yy": -4.8,
+            "new_listing_count": 52,
+            "price_reduced_share": 15.8,
+            "hotness_score": 20.04079374956786,
+            "hotness_rank": 12837,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33976",
+          "label": "33976",
+          "cells": {
+            "market_heat_score": 44.7,
+            "active_listing_count": 299,
+            "inventory_yy": 1.2,
+            "median_dom": 72,
+            "dom_yy": 5.9,
+            "pending_ratio": 0.1893,
+            "pending_ratio_yy": -2.4,
+            "new_listing_count": 74,
+            "price_reduced_share": 22.6,
+            "hotness_score": 17.842079789808476,
+            "hotness_rank": 13152,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34102",
+          "label": "34102",
+          "cells": {
+            "market_heat_score": 43.4,
+            "active_listing_count": 455,
+            "inventory_yy": 0,
+            "median_dom": 81,
+            "dom_yy": 13.4,
+            "pending_ratio": 0.1396,
+            "pending_ratio_yy": 1.4,
+            "new_listing_count": 76,
+            "price_reduced_share": 8.4,
+            "hotness_score": 26.311968471271523,
+            "hotness_rank": 11843,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33916",
+          "label": "33916",
+          "cells": {
+            "market_heat_score": 40.3,
+            "active_listing_count": 170,
+            "inventory_yy": -9.4,
+            "median_dom": 96,
+            "dom_yy": 29.7,
+            "pending_ratio": 0.3923,
+            "pending_ratio_yy": 2.9,
+            "new_listing_count": 30,
+            "price_reduced_share": 13.8,
+            "hotness_score": 23.584318606098318,
+            "hotness_rank": 12319,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33973",
+          "label": "33973",
+          "cells": {
+            "market_heat_score": 39.9,
+            "active_listing_count": 22,
+            "inventory_yy": 26.5,
+            "median_dom": 58,
+            "dom_yy": -22.5,
+            "pending_ratio": 0.093,
+            "pending_ratio_yy": -14.2,
+            "new_listing_count": 4,
+            "price_reduced_share": 16.4,
+            "hotness_score": 30.764709949526374,
+            "hotness_rank": 10970,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "33912",
+          "label": "33912",
+          "cells": {
+            "market_heat_score": 39.2,
+            "active_listing_count": 178,
+            "inventory_yy": -17.6,
+            "median_dom": 70,
+            "dom_yy": 34.6,
+            "pending_ratio": 0.1798,
+            "pending_ratio_yy": -7,
+            "new_listing_count": 54,
+            "price_reduced_share": 16,
+            "hotness_score": 28.071631058563227,
+            "hotness_rank": 11508,
+            "month": "202611",
+            "suppressed_reason": null
+          }
+        },
+        {
+          "key": "34104",
+          "label": "34104",
+          "cells": {
+            "market_heat_score": 38.9,
+            "active_listing_count": 244,
+            "inventory_yy": -6.1,
+            "median_dom": 73,
+            "dom_yy": 21.9,
+            "pending_ratio": 0.1885,
+            "pending_ratio_yy": -4.2,
+            "new_listing_count": 50,
+            "price_reduced_share": 19.5,
+            "hotness_score": 21.703657609071424,
+            "hotness_rank": 12605,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -994,18 +956,18 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "34117",
           "label": "34117",
           "cells": {
-            "market_heat_score": 33.4,
-            "active_listing_count": 131,
-            "inventory_yy": -5.8,
-            "median_dom": 108,
-            "dom_yy": 31.3,
-            "pending_ratio": 0.1985,
-            "pending_ratio_yy": -5.7,
-            "new_listing_count": 28,
-            "price_reduced_share": 15.1,
-            "hotness_score": 29.112234864447252,
-            "hotness_rank": 11159,
-            "month": "202610",
+            "market_heat_score": 31.2,
+            "active_listing_count": 144,
+            "inventory_yy": 2.5,
+            "median_dom": 106,
+            "dom_yy": 24.3,
+            "pending_ratio": 0.1359,
+            "pending_ratio_yy": -7.1,
+            "new_listing_count": 32,
+            "price_reduced_share": 14.9,
+            "hotness_score": 24.47624974071769,
+            "hotness_rank": 12158,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -1013,18 +975,18 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "key": "34142",
           "label": "34142",
           "cells": {
-            "market_heat_score": 24,
-            "active_listing_count": 255,
-            "inventory_yy": 18.3,
-            "median_dom": 101,
-            "dom_yy": 27.9,
-            "pending_ratio": 0.1725,
-            "pending_ratio_yy": -0.6,
-            "new_listing_count": 40,
-            "price_reduced_share": 16.6,
-            "hotness_score": 12.614131198201994,
-            "hotness_rank": 13565,
-            "month": "202610",
+            "market_heat_score": 27.6,
+            "active_listing_count": 259,
+            "inventory_yy": 12.9,
+            "median_dom": 102,
+            "dom_yy": 28.8,
+            "pending_ratio": 0.1838,
+            "pending_ratio_yy": 1.3,
+            "new_listing_count": 50,
+            "price_reduced_share": 21.9,
+            "hotness_score": 11.394593099633548,
+            "hotness_rank": 13866,
+            "month": "202611",
             "suppressed_reason": null
           }
         },
@@ -1033,7 +995,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "label": "33907",
           "cells": {
             "market_heat_score": null,
-            "active_listing_count": 193,
+            "active_listing_count": 189,
             "inventory_yy": null,
             "median_dom": null,
             "dom_yy": null,
@@ -1041,18 +1003,18 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "pending_ratio_yy": null,
             "new_listing_count": null,
             "price_reduced_share": null,
-            "hotness_score": 15.834386852085967,
-            "hotness_rank": 13209,
-            "month": "202610",
+            "hotness_score": 21.11249395007951,
+            "hotness_rank": 12682,
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
         {
-          "key": "33921",
-          "label": "33921",
+          "key": "33913",
+          "label": "33913",
           "cells": {
             "market_heat_score": null,
-            "active_listing_count": 41,
+            "active_listing_count": 427,
             "inventory_yy": null,
             "median_dom": null,
             "dom_yy": null,
@@ -1060,9 +1022,66 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "pending_ratio_yy": null,
             "new_listing_count": null,
             "price_reduced_share": null,
-            "hotness_score": 14.064475347661189,
-            "hotness_rank": 13412,
-            "month": "202610",
+            "hotness_score": 44.8627532323861,
+            "hotness_rank": 7857,
+            "month": "202611",
+            "suppressed_reason": "quality_flag"
+          }
+        },
+        {
+          "key": "33914",
+          "label": "33914",
+          "cells": {
+            "market_heat_score": null,
+            "active_listing_count": 574,
+            "inventory_yy": null,
+            "median_dom": null,
+            "dom_yy": null,
+            "pending_ratio": null,
+            "pending_ratio_yy": null,
+            "new_listing_count": null,
+            "price_reduced_share": null,
+            "hotness_score": 34.60554518426329,
+            "hotness_rank": 10153,
+            "month": "202611",
+            "suppressed_reason": "quality_flag"
+          }
+        },
+        {
+          "key": "33919",
+          "label": "33919",
+          "cells": {
+            "market_heat_score": null,
+            "active_listing_count": 428,
+            "inventory_yy": null,
+            "median_dom": null,
+            "dom_yy": null,
+            "pending_ratio": null,
+            "pending_ratio_yy": null,
+            "new_listing_count": null,
+            "price_reduced_share": null,
+            "hotness_score": 32.26509023024269,
+            "hotness_rank": 10661,
+            "month": "202611",
+            "suppressed_reason": "quality_flag"
+          }
+        },
+        {
+          "key": "33924",
+          "label": "33924",
+          "cells": {
+            "market_heat_score": null,
+            "active_listing_count": 135,
+            "inventory_yy": null,
+            "median_dom": null,
+            "dom_yy": null,
+            "pending_ratio": null,
+            "pending_ratio_yy": null,
+            "new_listing_count": null,
+            "price_reduced_share": null,
+            "hotness_score": 5.628154601396668,
+            "hotness_rank": 14291,
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1083,44 +1102,6 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "hotness_rank": null,
             "month": "201708",
             "suppressed_reason": "insufficient_signals"
-          }
-        },
-        {
-          "key": "33966",
-          "label": "33966",
-          "cells": {
-            "market_heat_score": null,
-            "active_listing_count": 108,
-            "inventory_yy": null,
-            "median_dom": null,
-            "dom_yy": null,
-            "pending_ratio": null,
-            "pending_ratio_yy": null,
-            "new_listing_count": null,
-            "price_reduced_share": null,
-            "hotness_score": 22.464531535327996,
-            "hotness_rank": 12357,
-            "month": "202610",
-            "suppressed_reason": "quality_flag"
-          }
-        },
-        {
-          "key": "33973",
-          "label": "33973",
-          "cells": {
-            "market_heat_score": null,
-            "active_listing_count": 17,
-            "inventory_yy": null,
-            "median_dom": null,
-            "dom_yy": null,
-            "pending_ratio": null,
-            "pending_ratio_yy": null,
-            "new_listing_count": null,
-            "price_reduced_share": null,
-            "hotness_score": 62.7756707402725,
-            "hotness_rank": 4477,
-            "month": "202610",
-            "suppressed_reason": "quality_flag"
           }
         },
         {
@@ -1147,7 +1128,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "label": "34103",
           "cells": {
             "market_heat_score": null,
-            "active_listing_count": 306,
+            "active_listing_count": 347,
             "inventory_yy": null,
             "median_dom": null,
             "dom_yy": null,
@@ -1155,9 +1136,9 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "pending_ratio_yy": null,
             "new_listing_count": null,
             "price_reduced_share": null,
-            "hotness_score": 13.281359741536733,
-            "hotness_rank": 13501,
-            "month": "202610",
+            "hotness_score": 17.02620479845122,
+            "hotness_rank": 13238,
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1166,7 +1147,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "label": "34105",
           "cells": {
             "market_heat_score": null,
-            "active_listing_count": 175,
+            "active_listing_count": 189,
             "inventory_yy": null,
             "median_dom": null,
             "dom_yy": null,
@@ -1174,9 +1155,9 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "pending_ratio_yy": null,
             "new_listing_count": null,
             "price_reduced_share": null,
-            "hotness_score": 16.009973310858264,
-            "hotness_rank": 13179,
-            "month": "202610",
+            "hotness_score": 29.78635137938187,
+            "hotness_rank": 11201,
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1185,7 +1166,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "label": "34112",
           "cells": {
             "market_heat_score": null,
-            "active_listing_count": 395,
+            "active_listing_count": 436,
             "inventory_yy": null,
             "median_dom": null,
             "dom_yy": null,
@@ -1193,9 +1174,28 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "pending_ratio_yy": null,
             "new_listing_count": null,
             "price_reduced_share": null,
-            "hotness_score": 16.143419019525215,
-            "hotness_rank": 13169,
-            "month": "202610",
+            "hotness_score": 21.302634308234804,
+            "hotness_rank": 12666,
+            "month": "202611",
+            "suppressed_reason": "quality_flag"
+          }
+        },
+        {
+          "key": "34113",
+          "label": "34113",
+          "cells": {
+            "market_heat_score": null,
+            "active_listing_count": 388,
+            "inventory_yy": null,
+            "median_dom": null,
+            "dom_yy": null,
+            "pending_ratio": null,
+            "pending_ratio_yy": null,
+            "new_listing_count": null,
+            "price_reduced_share": null,
+            "hotness_score": 29.464841319228377,
+            "hotness_rank": 11263,
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1204,7 +1204,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "label": "34116",
           "cells": {
             "market_heat_score": null,
-            "active_listing_count": 84,
+            "active_listing_count": 95,
             "inventory_yy": null,
             "median_dom": null,
             "dom_yy": null,
@@ -1212,9 +1212,9 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "pending_ratio_yy": null,
             "new_listing_count": null,
             "price_reduced_share": null,
-            "hotness_score": 37.22784098890294,
-            "hotness_rank": 9439,
-            "month": "202610",
+            "hotness_score": 48.12971029523612,
+            "hotness_rank": 7147,
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1233,7 +1233,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "price_reduced_share": null,
             "hotness_score": null,
             "hotness_rank": null,
-            "month": "202610",
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1242,7 +1242,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "label": "34139",
           "cells": {
             "market_heat_score": null,
-            "active_listing_count": 17,
+            "active_listing_count": 18,
             "inventory_yy": null,
             "median_dom": null,
             "dom_yy": null,
@@ -1250,9 +1250,9 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "pending_ratio_yy": null,
             "new_listing_count": null,
             "price_reduced_share": null,
-            "hotness_score": 5.1809443030817075,
-            "hotness_rank": 13994,
-            "month": "202610",
+            "hotness_score": 8.082693770310449,
+            "hotness_rank": 14127,
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1271,7 +1271,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "price_reduced_share": null,
             "hotness_score": 7.866273352999017,
             "hotness_rank": 13937,
-            "month": "202610",
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         },
@@ -1290,14 +1290,14 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
             "price_reduced_share": null,
             "hotness_score": null,
             "hotness_rank": null,
-            "month": "202610",
+            "month": "202611",
             "suppressed_reason": "quality_flag"
           }
         }
       ],
       "source": {
         "url": "https://www.realtor.com/research/data/",
-        "fetched_at": "2026-11-09T04:33:30Z",
+        "fetched_at": "2026-12-09T04:26:14Z",
         "tier": 3,
         "citation": "Data provided by Realtor.com — Economic Research Data Library (ZIP-grain Core Inventory + Market Hotness, monthly). Attribution-only license. Hotness is a relative cross-sectional rank, not the vote driver."
       }
@@ -1331,16 +1331,6 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
         }
       ],
       "rows": [
-        {
-          "key": "202311",
-          "label": "202311",
-          "cells": {
-            "month": "202311",
-            "region_median_active_listings": 185,
-            "region_median_dom": 60,
-            "region_median_pending_ratio": 0.28795
-          }
-        },
         {
           "key": "202312",
           "label": "202312",
@@ -1686,15 +1676,25 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
           "label": "202610",
           "cells": {
             "month": "202610",
-            "region_median_active_listings": 273.5,
+            "region_median_active_listings": 273,
             "region_median_dom": 80.5,
             "region_median_pending_ratio": 0.203
+          }
+        },
+        {
+          "key": "202611",
+          "label": "202611",
+          "cells": {
+            "month": "202611",
+            "region_median_active_listings": 301,
+            "region_median_dom": 72.5,
+            "region_median_pending_ratio": 0.1777
           }
         }
       ],
       "source": {
         "url": "https://www.realtor.com/research/data/",
-        "fetched_at": "2026-11-09T04:33:30Z",
+        "fetched_at": "2026-12-09T04:26:14Z",
         "tier": 3,
         "citation": "Data provided by Realtor.com — Economic Research Data Library (ZIP-grain Core Inventory + Market Hotness, monthly). Attribution-only license. Hotness is a relative cross-sectional rank, not the vote driver."
       }
@@ -1706,8 +1706,8 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
     "~50% of SWFL transactions are all-cash (Lee County, ATTOM 2024) — national rate-sensitive thresholds are muted; read the YoY tightening, not absolute DOM cutoffs.",
     "Hurricane Ian (Sept 2022) is a labeled event — inventory/DOM dislocations Oct 2022–Mar 2023 are forced, not organic demand.",
     "Data provided by Realtor.com.",
-    "14 ZIPs suppressed (insufficient signals or realtor quality_flag).",
-    "Falsifier watch: 7 scored ZIPs currently show the bearish pattern (pending ratio falling 2+ months while inventory rises)."
+    "16 ZIPs suppressed (insufficient signals or realtor quality_flag).",
+    "Falsifier watch: 24 scored ZIPs currently show the bearish pattern (pending ratio falling 2+ months while inventory rises)."
   ],
   "contradicts": [],
   "confidence": 0.6,
@@ -1719,7 +1719,7 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-09T04:33:32Z"
+    "computed_at": "2026-12-09T04:26:15Z"
   },
   "exogenous_signals": []
 }
@@ -1728,5 +1728,5 @@ s02 | Data provided by Realtor.com — Economic Research Data Library, Market Ho
 - market-heat-swfl: deterministic ZIP-grain market-tightening call from realtor.com Core + Hotness Tier-1 parquets.
 
 --- RECENT NOTES ---
-- 2026-11-09: pack refined by the Refinery — 1 fact(s) from 2 source(s).
+- 2026-12-09: pack refined by the Refinery — 1 fact(s) from 2 source(s).
 ```
