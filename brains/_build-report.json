@@ -1,8 +1,8 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-12-15T04:26:17.693Z",
-    "finished": "2026-12-15T04:26:47.746Z"
+    "started": "2026-12-16T00:33:58.162Z",
+    "finished": "2026-12-16T00:34:34.824Z"
   },
   "source": "live",
   "outcomes": [
@@ -30,7 +30,7 @@
       "packId": "cre-swfl",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci2srqspRixvvAgefPPFu\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4Tx4ukSDgtftfr3YVeZ\"}",
       "lastGoodRefinedAt": "2026-11-17T04:33:20Z",
       "written": false
     },
@@ -38,7 +38,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci2ss2bVjASR1CpR8jti6\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci4TxDzwwHq4dCatvsN5E\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -69,18 +69,485 @@
     },
     {
       "packId": "logistics-swfl",
-      "status": "skipped-fresh",
-      "written": false
+      "status": "built",
+      "version": 24,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "logistics-swfl",
+        "version": 24,
+        "refined_at": "2026-12-16T00:34:08Z",
+        "expires": "2027-01-15T00:34:08Z",
+        "ttl_seconds": 2592000,
+        "direction": "neutral",
+        "magnitude": 0.5,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "In FAF5 year 2024, SWFL (FAF zone 129) absorbed 1226969.1K tons of inbound domestic freight worth $614894.8M across 12 origin zones and 40 commodity classes. Top origin zones by tonnage: Remainder of Florida (835272.9K tons), Jacksonville (125669.1K tons), Orlando (96882.9K tons) — the freight base loads into SWFL primarily from these corridors. Top commodity classes by tonnage: Natural sands (206809.8K tons), Gravel and crushed stone (155970.1K tons), Natural gas and other fuels (153589.7K tons).",
+        "key_metrics": [
+          {
+            "metric": "inbound_freight_tons_swfl",
+            "value": 1226969.1,
+            "direction": "stable",
+            "label": "Total inbound domestic freight to SWFL, year 2024 (thousand tons)",
+            "variable_type": "extensive",
+            "units": "thousand tons/year",
+            "display_format": "count",
+            "source": {
+              "url": "https://faf.ornl.gov/faf5/",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 1,
+              "citation": "FAF5.7.1 inbound domestic freight flows (ORNL/FHWA Cold Lane Parquet; dms_dest=129 trade_type=1, year 2024). Aggregate: 3430 origin × commodity flow rows summing to 1226969.1K tons ($614894.8M) across 12 origin zones and 40 commodity classes."
+            },
+            "suggestions": [
+              "What's driving inbound freight tons swfl?",
+              "How does inbound freight tons swfl here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "inbound_freight_value_swfl_musd",
+            "value": 614894.8,
+            "direction": "stable",
+            "label": "Total inbound domestic freight value to SWFL, year 2024 (millions USD)",
+            "variable_type": "extensive",
+            "units": "million USD/year",
+            "display_format": "currency",
+            "source": {
+              "url": "https://faf.ornl.gov/faf5/",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 1,
+              "citation": "FAF5.7.1 inbound domestic freight flows (ORNL/FHWA Cold Lane Parquet; dms_dest=129 trade_type=1, year 2024). Aggregate: 3430 origin × commodity flow rows summing to 1226969.1K tons ($614894.8M) across 12 origin zones and 40 commodity classes."
+            },
+            "suggestions": [
+              "What's driving inbound freight value swfl musd?",
+              "How does inbound freight value swfl musd here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "caveats": [
+          "Scope is inbound domestic only (dms_dest=129 AND trade_type=1). Imports (trade_type=2), exports (trade_type=3), and outbound flows (dms_orig=129) are intentionally excluded — separate brains would own those scopes if built.",
+          "Year scope is 2024 (latest historical FAF5 year). FAF5 forecast years are deliberately not consumed here; bump LATEST_HISTORICAL_FAF_YEAR in refinery/sources/faf5-source.mts when ORNL publishes the next vintage.",
+          "v1 emits no direction/magnitude vote — the brain reports a point-in-time snapshot, not a time series. Direction reads require a multi-year retro (planned for v2 once a second FAF5 vintage is ingested)."
+        ],
+        "contradicts": [],
+        "confidence": 1,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 1,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-16T00:34:08Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "logistics-swfl-nowcast",
-      "status": "skipped-fresh",
-      "written": false
+      "status": "built",
+      "version": 21,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "logistics-swfl-nowcast",
+        "version": 21,
+        "refined_at": "2026-12-16T00:34:09Z",
+        "expires": "2027-01-15T00:34:09Z",
+        "ttl_seconds": 2592000,
+        "direction": "neutral",
+        "magnitude": 0.13363062095621217,
+        "drivers": [
+          {
+            "brain_id": "logistics-swfl",
+            "edge_type": "input"
+          }
+        ],
+        "overrides": [],
+        "conclusion": "FAF5 audited annual inbound freight: 1,226,969,100 tons (CY2026). This is a flow metric; the deviation below is an activity metric from FDOT segment counts. Current freight activity (annualized from 615 freight-coded FDOT segments) is 625,226,130,376 tons/year against a 380,666,340,229 tons/year rolling baseline (23-day window, σ = 305,019,648,437) — deviation z = 0.80 (64.2%). Shock-state: normal. Baseline-validity flag: valid. Consecutive breach days: 0.",
+        "key_metrics": [
+          {
+            "metric": "faf5_inbound_flow_tons_year",
+            "value": 1226969100,
+            "direction": "stable",
+            "label": "FAF5 audited annual inbound freight FLOW to SWFL (CONTEXT — not the math anchor; the deviation z below is computed against FDOT's own rolling history)",
+            "variable_type": "extensive",
+            "units": "tons/year",
+            "display_format": "count",
+            "source": {
+              "url": "https://www.swfldatagulf.com/api/b/logistics-swfl",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 1,
+              "citation": "Upstream brain logistics-swfl (confidence 1.00, refined 2026-12-16) — supplies the FAF5 inbound-flow CONTEXT number (not the math anchor under Path B)."
+            },
+            "suggestions": [
+              "What's driving faf5 inbound flow tons year?",
+              "How does faf5 inbound flow tons year here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "current_activity_tons_year",
+            "value": 625226130376,
+            "direction": "rising",
+            "label": "Current-state freight ACTIVITY proxy from FDOT AADT × tfctr × payload × 365 (annualized tons crossing the freight-coded corpus)",
+            "variable_type": "extensive",
+            "units": "tons/year",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving current activity tons year?",
+              "How does current activity tons year here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rolling_mean_activity_tons_year",
+            "value": 380666340229,
+            "direction": "stable",
+            "label": "Rolling-mean baseline (last 23 of up to 24 prior runs) — the actual math anchor for the deviation z below",
+            "variable_type": "extensive",
+            "units": "tons/year",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving rolling mean activity tons year?",
+              "How does rolling mean activity tons year here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rolling_stddev_activity_tons_year",
+            "value": 305019648437,
+            "direction": "stable",
+            "label": "Rolling-stddev baseline (population stddev over the same window) — denominator of the deviation z below",
+            "variable_type": "extensive",
+            "units": "tons/year",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving rolling stddev activity tons year?",
+              "How does rolling stddev activity tons year here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "history_days_observed",
+            "value": 23,
+            "direction": "stable",
+            "label": "Count of prior shock-log rows with non-null activity in the rolling window — must be ≥ 6 for z computation to proceed",
+            "variable_type": "extensive",
+            "units": "days",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving history days observed?",
+              "How does history days observed here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "deviation_z",
+            "value": 0.8,
+            "direction": "rising",
+            "label": "Deviation z-score: (current_activity − rolling_mean) / rolling_stddev",
+            "variable_type": "intensive",
+            "units": "z-score",
+            "display_format": "ratio",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving deviation z?",
+              "How does deviation z here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "deviation_pct",
+            "value": 64.2,
+            "direction": "rising",
+            "label": "Deviation as percent of rolling_mean",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving deviation pct?",
+              "How does deviation pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "shock_state",
+            "value": "normal",
+            "direction": "stable",
+            "label": "Shock-state classifier (normal | anomaly | structural_break | insufficient_history)",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving shock state?",
+              "How does shock state here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "baseline_validity_flag",
+            "value": "valid",
+            "direction": "stable",
+            "label": "Baseline-validity flag (valid | stale-structural, sticky once stale)",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving baseline validity flag?",
+              "How does baseline validity flag here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "consecutive_breach_days",
+            "value": 0,
+            "direction": "stable",
+            "label": "Consecutive prior refines (incl. this one) where |z| > 3 with matching sign — cold-start runs do not progress the counter",
+            "variable_type": "extensive",
+            "units": "days",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving consecutive breach days?",
+              "How does consecutive breach days here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "freight_segment_count",
+            "value": 615,
+            "direction": "stable",
+            "label": "Freight-coded FDOT segments contributing to current_activity",
+            "variable_type": "extensive",
+            "units": "segments",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,tfctr,shape_length&county=in.(LEE,COLLIER)&year_=eq.2025",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 2,
+              "citation": "FDOT AADT freight-coded segments (data_lake.fdot_aadt_fl filtered to I-* + US-* roadways, Lee + Collier, year 2025) — 615 segments contributed to the annualized current-activity tonnage proxy."
+            },
+            "suggestions": [
+              "What's driving freight segment count?",
+              "How does freight segment count here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "avg_payload_tons_per_truck",
+            "value": 16,
+            "direction": "stable",
+            "label": "Assumed combination-truck average payload — FHWA Highway Statistics 2023, Table VM-1",
+            "variable_type": "intensive",
+            "units": "tons/truck",
+            "display_format": "raw",
+            "source": {
+              "url": "https://www.fhwa.dot.gov/policyinformation/statistics/2023/vm1.cfm",
+              "fetched_at": "2026-12-16T00:34:08Z",
+              "tier": 1,
+              "citation": "FHWA Highway Statistics 2023, Table VM-1 — combination-truck average payload assumption (16.0 tons)."
+            },
+            "suggestions": [
+              "What's driving avg payload tons per truck?",
+              "How does avg payload tons per truck here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "caveats": [
+          "Path B (post-commit 297ad23): deviation math compares CURRENT FDOT segment-count activity (Σ AADT × tfctr × payload × 365) against the rolling mean/stddev of the same quantity in the last 24 days of shock-log history. The FAF5 number above is preserved as audited CONTEXT but is no longer the math anchor — the prior v1 design comparing FDOT activity to FAF5 flow had dimensional + population mismatches.",
+          "Daily-cadence shock detection uses a synthetic per-day denominator (annual tons_per_year ÷ 365) because Tier 2 carries only annual FDOT AADT. 30d / 90d escalation thresholds will rarely fire from current Tier 2 data alone — true daily AADT-equivalent (FDOT continuous-count stations) is reserved for v2 ingest.",
+          "Conversion math: activity_tons_per_year_per_segment = AADT × tfctr × 16 × 365. The 16.0 tons/truck payload is FHWA HS 2023 Table VM-1 (combination trucks); commodity-mix shifts (heavy gravel vs light electronics) are not modeled in v1.",
+          "Path B over-counts pass-through traffic (one truck traversing five segments contributes to five segment counts) — the over-count is constant across days and cancels in the z-score, but the headline tons/year number should NOT be compared directly to FAF5 flow.",
+          "Scheduled FDOT construction closures look mathematically identical to genuine slowdowns; v1 has no calendar-aware filter to separate the two."
+        ],
+        "contradicts": [],
+        "confidence": 0.91,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 1,
+        "trust_tier": 2,
+        "upstream_count": 1,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-16T00:34:09Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "traffic-swfl",
-      "status": "skipped-fresh",
-      "written": false
+      "status": "built",
+      "version": 16,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "traffic-swfl",
+        "version": 16,
+        "refined_at": "2026-12-16T00:34:11Z",
+        "expires": "2027-01-15T00:34:11Z",
+        "ttl_seconds": 2592000,
+        "direction": "neutral",
+        "magnitude": 0.0887312834438772,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "SWFL (Lee + Collier) length-weighted AADT in 2025 averaged 21,138 vehicles/day across 749 FDOT segments. Cohort-matched YoY 2024→2025: 0.9% over 684 segments — neutral read on corridor demand. 5-year CAGR 2021→2025: 3.3% per year. Coastal post-Ian recovery (Lee + Collier + Charlotte, 2025/2022): 108.1 — above pre-storm baseline.",
+        "key_metrics": [
+          {
+            "metric": "aadt_swfl_avg",
+            "value": 21138,
+            "direction": "stable",
+            "label": "SWFL length-weighted average AADT, year 2025 (vehicles/day)",
+            "variable_type": "extensive",
+            "units": "vehicles/day",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,aadtflg,tfctr,shape_length&county=in.(LEE,COLLIER,CHARLOTTE)",
+              "fetched_at": "2026-12-16T00:34:10Z",
+              "tier": 2,
+              "citation": "FDOT AADT segments via data_lake.fdot_aadt_fl (dlt-ingested from FDOT FTO_PROD/MapServer/7) — counties Lee + Collier (Charlotte added for the post-Ian recovery exception), years 2021-2025, non-null AADT only. Aggregate: 749 latest-year segments contributing to the length-weighted corridor average."
+            },
+            "suggestions": [
+              "What's driving aadt swfl avg?",
+              "How does aadt swfl avg here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "aadt_yoy_pct",
+            "value": 0.9,
+            "direction": "rising",
+            "label": "SWFL AADT YoY change 2024→2025, cohort-matched (%)",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,aadtflg,tfctr,shape_length&county=in.(LEE,COLLIER,CHARLOTTE)",
+              "fetched_at": "2026-12-16T00:34:10Z",
+              "tier": 2,
+              "citation": "FDOT AADT segments via data_lake.fdot_aadt_fl (dlt-ingested from FDOT FTO_PROD/MapServer/7) — counties Lee + Collier (Charlotte added for the post-Ian recovery exception), years 2021-2025, non-null AADT only. Aggregate: 749 latest-year segments contributing to the length-weighted corridor average."
+            },
+            "suggestions": [
+              "What's driving aadt yoy pct?",
+              "How does aadt yoy pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "aadt_5yr_cagr",
+            "value": 3.3,
+            "direction": "rising",
+            "label": "SWFL AADT 5-year CAGR (2021 → 2025, %)",
+            "variable_type": "intensive",
+            "units": "percent/year",
+            "display_format": "percent",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,aadtflg,tfctr,shape_length&county=in.(LEE,COLLIER,CHARLOTTE)",
+              "fetched_at": "2026-12-16T00:34:10Z",
+              "tier": 2,
+              "citation": "FDOT AADT segments via data_lake.fdot_aadt_fl (dlt-ingested from FDOT FTO_PROD/MapServer/7) — counties Lee + Collier (Charlotte added for the post-Ian recovery exception), years 2021-2025, non-null AADT only. Aggregate: 749 latest-year segments contributing to the length-weighted corridor average."
+            },
+            "suggestions": [
+              "What's driving aadt 5yr cagr?",
+              "How does aadt 5yr cagr here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "truck_share_median",
+            "value": 7.4,
+            "direction": "stable",
+            "label": "SWFL median truck factor (TFCTR × 100), year 2025",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,aadtflg,tfctr,shape_length&county=in.(LEE,COLLIER,CHARLOTTE)",
+              "fetched_at": "2026-12-16T00:34:10Z",
+              "tier": 2,
+              "citation": "FDOT AADT segments via data_lake.fdot_aadt_fl (dlt-ingested from FDOT FTO_PROD/MapServer/7) — counties Lee + Collier (Charlotte added for the post-Ian recovery exception), years 2021-2025, non-null AADT only. Aggregate: 749 latest-year segments contributing to the length-weighted corridor average."
+            },
+            "suggestions": [
+              "What's driving truck share median?",
+              "How does truck share median here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "post_ian_recovery",
+            "value": 108.1,
+            "direction": "rising",
+            "label": "Coastal SWFL (Lee + Collier + Charlotte) post-Ian recovery index, 2025 ÷ 2022 × 100",
+            "variable_type": "intensive",
+            "units": "index (2022=100)",
+            "display_format": "ratio",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/fdot_aadt_fl?select=year_,county,roadway,desc_frm,desc_to,aadt,aadtflg,tfctr,shape_length&county=in.(LEE,COLLIER,CHARLOTTE)",
+              "fetched_at": "2026-12-16T00:34:10Z",
+              "tier": 2,
+              "citation": "FDOT AADT segments via data_lake.fdot_aadt_fl (dlt-ingested from FDOT FTO_PROD/MapServer/7) — counties Lee + Collier (Charlotte added for the post-Ian recovery exception), years 2021-2025, non-null AADT only. Aggregate: 749 latest-year segments contributing to the length-weighted corridor average."
+            },
+            "suggestions": [
+              "What's driving post ian recovery?",
+              "How does post ian recovery here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "caveats": [
+          "Length-weighting uses shape_length (auto-generated geometry length in the layer projection). The shape_leng attribute is not consulted — it may be stale after route realignments.",
+          "Cohort-matched YoY identifies segments by (roadway, desc_frm, desc_to). If FDOT changes any of those three fields between years for the same physical segment, that segment drops from the cohort silently — small cohort sizes (< 100) should be read with skepticism.",
+          "Truck factor metric reports a length-weighted MEAN of per-county MEDIANS rather than a true cross-county median (true median would require raw segment access, defeating the source aggregation). Treat the value as a county-mix-aware estimate, not an exact statistic.",
+          "Year scope is 2021-2025. Bump LATEST_FDOT_YEAR in refinery/sources/fdot-source.mts when FDOT publishes the next vintage.",
+          "Post-Ian recovery index DELIBERATELY uses a wider 3-county set (Lee + Collier + Charlotte) than the brain's standard 2-county scope — Charlotte sat in Ian's eye-wall path and must be included for the storm signal to be honest. The other 4 metrics stay 2-county.",
+          "Direction thresholds: bullish ≥ +3% YoY; bearish ≤ -3% YoY; neutral otherwise."
+        ],
+        "contradicts": [],
+        "confidence": 0.8,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 2,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-16T00:34:11Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "properties-lee-value",
@@ -114,105 +581,25 @@
     },
     {
       "packId": "econ-dev-swfl",
-      "status": "built",
-      "version": 29,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "econ-dev-swfl",
-        "version": 29,
-        "refined_at": "2026-12-15T04:26:24Z",
-        "expires": "2026-12-22T04:26:24Z",
-        "ttl_seconds": 604800,
-        "direction": "neutral",
-        "magnitude": 0.3,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "SWFL Inc. logged 3 economic development announcements in the last 90 days. Source: SWFL Inc. (swflinc.com/blog/), the official Lee County economic development organization.",
-        "key_metrics": [
-          {
-            "metric": "econ_dev_announcements_90d",
-            "label": "Economic development announcements (last 90 days)",
-            "value": 3,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www.swflinc.com/blog/leadership-swfl-class-of-2026-graduation",
-              "fetched_at": "2026-12-15T04:26:24Z",
-              "tier": 2,
-              "citation": "SWFL Inc. Economic Development Announcements — Lee County EDO (3 announcements in last 90 days via swfl_inc_announcements)"
-            },
-            "suggestions": [
-              "What's driving econ dev announcements 90d?",
-              "How does econ dev announcements 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "econ_dev_announcements_prior_90d",
-            "label": "Economic development announcements (prior 90-day window)",
-            "value": 0,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www.swflinc.com/blog/leadership-swfl-class-of-2026-graduation",
-              "fetched_at": "2026-12-15T04:26:24Z",
-              "tier": 2,
-              "citation": "SWFL Inc. Economic Development Announcements — Lee County EDO (0 announcements in 90–180 days prior window)"
-            },
-            "suggestions": [
-              "What's driving econ dev announcements prior 90d?",
-              "How does econ dev announcements prior 90d here compare to other SWFL areas?"
-            ]
-          }
-        ],
-        "caveats": [
-          "3 of 12 announcements in the last 90 days matched qualifying categories (relocation, expansion, grant, infrastructure); the rest are general chamber/policy posts excluded from the momentum count.",
-          "Investment and job figures reflect disclosures at announcement time; actual outcomes may vary as projects develop.",
-          "SWFL Inc. covers primarily Lee County projects; Collier County coverage depends on cross-county partnerships and co-announcements."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-15T04:26:24Z"
-        },
-        "exogenous_signals": [],
-        "grain_boundary": {
-          "not_available": [
-            "Systematic Collier coverage — the feed is the Lee County EDO (SWFL Inc.); Collier appears only when announced via partnerships and co-announcements",
-            "Charlotte County (or any other out-of-core county) announcements — outside the Lee + Collier core scope and excluded from every count",
-            "Investment and job figures beyond what is disclosed at announcement — no audited or updated totals",
-            "Sub-county grain — announcements are county-attributed only (no ZIP, corridor, or parcel detail)"
-          ],
-          "finest_grain": "project-announcement"
-        }
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "city-pulse-swfl",
       "status": "built",
-      "version": 236,
+      "version": 237,
       "written": true,
       "brainOutput": {
         "brain_id": "city-pulse-swfl",
-        "version": 236,
-        "refined_at": "2026-12-15T04:26:24Z",
-        "expires": "2026-12-16T04:26:24Z",
+        "version": 237,
+        "refined_at": "2026-12-16T00:34:12Z",
+        "expires": "2026-12-17T00:34:12Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
         "drivers": [],
         "overrides": [],
-        "conclusion": "SWFL city pulse as of 2026-12-15: 37 live current-events signals across 5 cities — Cape Coral (8), Fort Myers (14), Naples (13), Estero (1), Fort Myers Beach (1). Most current: Cape Coral — Florida's economy is described as 'K-shaped' as of Nov. 16, 2026, with millionaire renters up and affordability down, particularly noted in Naples. These are current cited facts only; the cross-vertical read and any direction call live downstream in master.",
+        "conclusion": "SWFL city pulse as of 2026-12-16: 37 live current-events signals across 5 cities — Cape Coral (8), Fort Myers (14), Naples (13), Estero (1), Fort Myers Beach (1). Most current: Cape Coral — Florida's economy is described as 'K-shaped' as of Nov. 16, 2026, with millionaire renters up and affordability down, particularly noted in Naples. These are current cited facts only; the cross-vertical read and any direction call live downstream in master.",
         "key_metrics": [
           {
             "metric": "signal_structural_1",
@@ -222,7 +609,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
             },
@@ -239,7 +626,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.naplesnews.com/story/money/companies/2026/11/18/best-buy-founder-gifts-40-million-to-lee-health-for-cancer-care/92844499007/",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Best Buy founder gifts $40 million to Lee Health for cancer care: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 75°F Mostly Cloudy\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nCOMPANIES\n# Best Buy founder gifts $40 million to Lee Health for cancer care\n[![Portrait of Laura Layden](https://www.naplesnews.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 3:56 p.m. ET\nLee Health has received a historic gift to accelerate the future of cancer care in Southwest Florida.\nThe Fort Myers-based health care system announced the $40 million gift from Richard M. Schulze and the Richard M. Schulze Family Foundation on Nov. 18.\n[](https://www.naplesnews.com/)\n[Help](https://help.naplesnews.com) [Accessibility](https://cm.naplesnews.com/accessibility/) [Sitemap](https://www.naplesnews.com\""
             },
@@ -256,7 +643,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/collier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes/92825278007/",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Collier tourism nears 3 million visitors; Lee collects $57M in tourist tax: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Collier County tourism nears 3 million visitor mark\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 5:05 a.m. ET\nCollier County is close to reaching a milestone of 3 million visitors a year.\nIn the fiscal year ending in September, the county saw 2,992,100 visitors, up 6.5% over the year.\nThe numbers were included in a year-end report to the county's Tourist Development Council by the county's\""
             },
@@ -273,7 +660,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Prestigious Naples children's charity names Tampa nonprofit leader CEO | Business Observer: \"![Spinner: White decorative](https://cdn.userway.org/widgetapp/images/spin_wh.svg)\n![](https://cdn.userway.org/widgetapp/images/body_wh.svg)\n![Spinner: White decorative](https://cdn.userway.org/widgetapp/images/spin_wh.svg)\n  * ![Alternate Text](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)\n  * Loading\n\n\n  * [Newsletters](https://marketing.businessobserverfl.com/newsletters)\n  * [Podcast](https://www.businessobserverfl.com/podcasts/corner-office/?utm_source=header&utm_medium=sitenav)\n  * [Public Notices](https://legals.businessobserverfl.com/)\n  * [Big Book](https://www.businessobserverfl.com/big-book-of-business/2026/)\n  * [40 Under 40](https://www.businessobserverfl.com/40-under-40/)\n  * [Mobile App](https://businessobserver.pressreader.com/)\n  * [Subscribe](https://marketing.businessobserverfl.com/subscribe)\n  * [Login](https://www.businessobserverfl.com/accounts/login/?next=/news/2026/nov/17/naples-childrens-foundation-ceo/)\n\n\n  * [](https://www.facebook.com/BusinessObserverFL)\n  * [](https://x.com/BizObserverFL)\n  * [](https://www.linkedin.com/company/businessobserverfl)\n  * [ ](https://www.instagram.com/businessobserverfl/)\n\n\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)](https://www.businessobserverfl.com/)\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-sticky.svg)](https://www.businessobserverfl.com/)\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)](https://www.businessobserverfl.com/)\n  * [News](https://www.businessobserverfl.com/news/all/)\n  * [Strategies](https://www.businessobserverfl.com/news/strategies/)\n  * [Entrepreneurs](https://www.businessobserverfl.com/news/entrepreneurs/)\n  * [Leadership](https://www.businessobserverfl.com/news/leadership/)\n  * [Regions](https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/)\n    * [Tampa Bay-Lakeland](https://www.businessobserverfl.com/news/tampa-bay-lakeland/)\n    * [Manatee-Sarasota](https://www.businessobserverfl.com/news/manatee-sarasota/)\n    * [Charlotte-Lee-Collier](https://www.businessobserverfl.com/news/charlotte-lee-collier/)\n    * [Florida](https://www.businessobserverfl.com/news/florida/)\n  * [Industries](https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/)\n    * [Business Support](https://www.businessobserverfl.com/news/industries/business-support/)\n    * [Commercial Real Estate](https://www.businessobserverfl.com/news/industries/commercial-real-estate/)\n    * [Residential Real Estate](https://www.businessobserverfl.com/news/industries/residential-real-estate/)\n    * [Development](https://www.businessobserverfl.com/news/industries/development/)\n    * [Finance](https://www.businessobserverfl.com/news/industries/finance/)\n    * [Food-Beverage](https://www.businessobserverfl.com/news/industries/food-\""
             },
@@ -290,7 +677,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "New members bring county views to Naples Airport board | News | gulfshorebusiness.com: \"[Skip to main content](https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html#main-page-container)\nYou have permission to edit this article.\n[ Edit](https://www.gulfshorebusiness.com/tncms/admin/editorial-asset/?edit=a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d) Close\n[![site-logo](https://bloximages.chicago2.vip.townnews.com/gulfshorebusiness.com/content/tncms/custom/image/d93231a5-1f68-4d46-b56f-f961242f84a3.png?resize=200%2C53)](https://www.gulfshorebusiness.com/)\n  * [ Facebook ](https://www.facebook.com/GulfshoreBusiness/)\n  * [ LinkedIn ](https://www.linkedin.com/company/gulfshore-business-magazine)\n  * [ Instagram ](https://www.instagram.com/gulfshorebusiness)\n\n\nSite search Search\n  * [ Sign Up ](https://www.gulfshorebusiness.com/users/signup/?referer_url=https%3A%2F%2Fwww.gulfshorebusiness.com%2Fnews%2Fnaples-airport-board-embraces-broader-county-perspective-now%2Farticle_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n  * [ Log In ](https://www.gulfshorebusiness.com/users/login/?referer_url=https%3A%2F%2Fwww.gulfshorebusiness.com%2Fnews%2Fnaples-airport-board-embraces-broader-county-perspective-now%2Farticle_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n\n\n  * [ Dashboard ](https://www.gulfshorebusiness.com/users/admin/)\n  * Logout \n\n\n  *     * My Account\n    * [ Dashboard](https://www.gulfshorebusiness.com/users/admin/)\n    * [ Profile](https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n    * [ Saved items](https://www.gulfshorebusiness.com/users/admin/list/)\n    * Logout \n\n\n[Home](https://www.gulfshorebusiness.com/)\n  * [About Us](https://www.gulfshorebusiness.com/site/about.html)\n  * [Contact Us](https://www.gulfshorebusiness.com/site/contact.html)\n  * [Advertise](https://www.gulfshorebusiness.com/site/advertise.html)\n  * [Terms of Use](https://www.gulfshorebusiness.com/site/terms.html)\n  * [Privacy Policy](https://www.gulfshorebusiness.com/site/privacy.html)\n  * [Employment](https://gulfshorelife.applytojob.com/apply)\n\n\n[News](https://www.gulfshorebusiness.com/news/)\n  * [Real Estate](https://www.gulfshorebusiness.com/real_estate)\n  * [Development](https://www.gulfshorebusiness.com/development/)\n  * [Hospitality](https://www.gulfshorebusiness.com/hospitality/)\n  * [Retail](https://www.gulfshorebusiness.com/retail/)\n  * [Tourism](https://www.gulfshorebusiness.com/tourism/)\n  * [Collier County](https://www.gulfshorebusiness.com/collier/)\n  * [Charlotte County](https://www.gulfshorebusiness.com/charlotte/)\n  * [Lee County](https://www.gulfshorebusiness.com/lee/)\n  * [Nonprofit](https://www.gulfshorebusiness.com/nonprofit/)\n  * [Environment](https://www.gulfshorebusiness.com/environment/)\n  * [Innovation](https://www.gulfshorebusiness.com/innovation/)\n  * [Infrastructure](https://www.gulfshorebusiness.com/infrastructure/)\n  * [Education](https://www.gulfshorebusi\""
             },
@@ -307,7 +694,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
             },
@@ -324,7 +711,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
             },
@@ -341,7 +728,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.naplesnews.com/story/money/2026/11/16/big-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel/92730838007/",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Big Florida hospitality expansion includes Hilton, Naples and Captiva: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 74°F Sunny\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nMONEY\n# Florida pipeline projects include hotels, resorts, re-openings and more\n[![Portrait of Phil Fernandez](https://www.naplesnews.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 5:04 a.m. ET\n[Southwest Florida](https://www.naplesnews.com/story/money/2026/10/26/florida-fighting-over-data-centers-sw-florida-building-them-lee-county-fort-myers-alico-northstar/92370794007/)'s hospitality sector continues to evolve, [with endeavors](https://www.naplesnews.com/story/money/2026/10/30/new-florida-c\""
             },
@@ -398,7 +785,7 @@
             ],
             "source": {
               "url": "https://www.swfldatagulf.com/r/source/city_pulse",
-              "fetched_at": "2026-12-15T04:26:24Z",
+              "fetched_at": "2026-12-16T00:34:12Z",
               "tier": 2,
               "citation": "Distilled, citation-backed SWFL news signals; each ZIP's items carry per-item source URLs in data_lake.city_pulse."
             },
@@ -419,7 +806,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-12-15T04:26:24Z"
+          "computed_at": "2026-12-16T00:34:12Z"
         },
         "exogenous_signals": []
       }
@@ -431,253 +818,39 @@
     },
     {
       "packId": "news-swfl",
-      "status": "built",
-      "version": 30,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "news-swfl",
-        "version": 30,
-        "refined_at": "2026-12-15T04:26:25Z",
-        "expires": "2026-12-22T04:26:25Z",
-        "ttl_seconds": 604800,
-        "direction": "neutral",
-        "magnitude": 0.3,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "DBPR issued 1 SWFL-relevant press release in the last 90 days. Enforcement activity momentum: flat vs prior 90-day window. Top press release topics: enforcement, construction, licensing. Sources: FL DBPR press releases (www2.myfloridalicense.com/press-releases/) and public enforcement notices (www2.myfloridalicense.com/public-notices/).",
-        "key_metrics": [
-          {
-            "metric": "dbpr_swfl_releases_90d",
-            "label": "SWFL-relevant DBPR press releases (last 90 days)",
-            "value": 1,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/press-releases/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Press Releases — 1 SWFL-relevant releases in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr swfl releases 90d?",
-              "How does dbpr swfl releases 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_swfl_releases_prior_90d",
-            "label": "SWFL-relevant DBPR press releases (prior 90-day window)",
-            "value": 1,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/press-releases/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Press Releases — 1 SWFL-relevant releases 90-180 days prior"
-            },
-            "suggestions": [
-              "What's driving dbpr swfl releases prior 90d?",
-              "How does dbpr swfl releases prior 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_total_releases_90d",
-            "label": "Total DBPR press releases (last 90 days, statewide)",
-            "value": 2,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/press-releases/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Press Releases — 2 total statewide releases in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr total releases 90d?",
-              "How does dbpr total releases 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_notices_construction_90d",
-            "label": "Confirmed construction enforcement notices, last 90 days (DBPR public notices — hard-parsed)",
-            "value": 0,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/public-notices/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Public Notices — 0 unlicensed construction notices in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr notices construction 90d?",
-              "How does dbpr notices construction 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_releases_construction_90d",
-            "label": "Announced construction enforcement activity, last 90 days (DBPR press releases — Sonnet-inferred)",
-            "value": 1,
-            "direction": "rising",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/press-releases/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Press Releases — 1 SWFL construction-related releases in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr releases construction 90d?",
-              "How does dbpr releases construction 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_notices_abt_90d",
-            "label": "ABT/hospitality enforcement notices, last 90 days (DBPR public notices — hard-parsed)",
-            "value": 0,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/public-notices/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Public Notices — 0 ABT/hospitality notices in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr notices abt 90d?",
-              "How does dbpr notices abt 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_releases_abt_90d",
-            "label": "ABT/hospitality enforcement activity, last 90 days (DBPR press releases — Sonnet-inferred)",
-            "value": 0,
-            "direction": "falling",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/press-releases/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Press Releases — 0 SWFL ABT/hospitality-related releases in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr releases abt 90d?",
-              "How does dbpr releases abt 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_notices_lee_90d",
-            "label": "Lee County enforcement notices, last 90 days (DBPR public notices)",
-            "value": 0,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/public-notices/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Public Notices — 0 Lee County notices in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr notices lee 90d?",
-              "How does dbpr notices lee 90d here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "dbpr_notices_collier_90d",
-            "label": "Collier County enforcement notices, last 90 days (DBPR public notices)",
-            "value": 0,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "count",
-            "display_format": "raw",
-            "source": {
-              "url": "https://www2.myfloridalicense.com/public-notices/",
-              "fetched_at": "2026-12-15T04:26:25Z",
-              "tier": 2,
-              "citation": "FL DBPR — Public Notices — 0 Collier County notices in last 90 days"
-            },
-            "suggestions": [
-              "What's driving dbpr notices collier 90d?",
-              "How does dbpr notices collier 90d here compare to other SWFL areas?"
-            ]
-          }
-        ],
-        "caveats": [
-          "Construction enforcement split: public notices = confirmed individual actions (hard-parsed violation_type); press releases = announced sweeps (Sonnet-inferred affected_industries). Do not sum them.",
-          "Polarity: rising construction notices = bullish (recovery-driven unlicensed activity). Rising ABT notices = bearish (hospitality compliance stress).",
-          "Relevance in press releases is determined by Lee/Collier geographic mentions (county or place names) — releases without an explicit place name may be undercounted.",
-          "Scope is the Lee + Collier core: enforcement records attributed to other counties in the scrape (Charlotte, Sarasota, Manatee, Hendry, Monroe) are excluded from every count.",
-          "1 of 2 recent releases were statewide with no Lee/Collier geographic mention."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-15T04:26:25Z"
-        },
-        "exogenous_signals": [],
-        "grain_boundary": {
-          "not_available": [
-            "Individual license actions or complaint filings — only press releases and active public notices",
-            "Sub-county grain — press releases name counties/cities; notices are county-level only",
-            "Enforcement outcome resolution — not final dispositions, only notice/announcement stage"
-          ],
-          "finest_grain": "enforcement-release"
-        }
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "freshness-pulse",
       "status": "built",
-      "version": 134,
+      "version": 135,
       "written": true,
       "brainOutput": {
         "brain_id": "freshness-pulse",
-        "version": 134,
-        "refined_at": "2026-12-15T04:26:26Z",
-        "expires": "2026-12-16T04:26:26Z",
+        "version": 135,
+        "refined_at": "2026-12-16T00:34:12Z",
+        "expires": "2026-12-17T00:34:12Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
         "drivers": [],
         "overrides": [],
-        "conclusion": "Today's sourced snapshot — Cape Coral median asking price (as of 2026-12-15) $399,200; Fort Myers median asking price (as of 2026-12-15) $325,000; Naples median asking price (as of 2026-12-15) $650,000; SWFL 30-year fixed mortgage rate (as of 2026-12-10) 7.23%. These are cited current facts only; the direction call lives downstream in master.",
+        "conclusion": "Today's sourced snapshot — Cape Coral median asking price (as of 2026-12-16) $399,200; Fort Myers median asking price (as of 2026-12-16) $325,000; Naples median asking price (as of 2026-12-16) $650,000; SWFL 30-year fixed mortgage rate (as of 2026-12-10) 7.23%. These are cited current facts only; the direction call lives downstream in master.",
         "key_metrics": [
           {
             "metric": "freshness_median_asking_price_cape_coral_usd",
             "value": 399200,
             "direction": "stable",
-            "label": "Cape Coral median asking price (as of 2026-12-15)",
+            "label": "Cape Coral median asking price (as of 2026-12-16)",
             "variable_type": "extensive",
             "units": "USD",
             "display_format": "currency",
             "source": {
               "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-15T04:23:36.106966+00:00",
+              "fetched_at": "2026-12-16T00:31:52.075117+00:00",
               "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Cape Coral, sourced 2026-12-15"
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Cape Coral, sourced 2026-12-16"
             },
             "suggestions": [
               "Chart asking rents across the corridors",
@@ -689,15 +862,15 @@
             "metric": "freshness_median_asking_price_fort_myers_usd",
             "value": 325000,
             "direction": "stable",
-            "label": "Fort Myers median asking price (as of 2026-12-15)",
+            "label": "Fort Myers median asking price (as of 2026-12-16)",
             "variable_type": "extensive",
             "units": "USD",
             "display_format": "currency",
             "source": {
               "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-15T04:23:36.106966+00:00",
+              "fetched_at": "2026-12-16T00:31:52.075117+00:00",
               "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Fort Myers, sourced 2026-12-15"
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Fort Myers, sourced 2026-12-16"
             },
             "suggestions": [
               "Chart asking rents across the corridors",
@@ -709,15 +882,15 @@
             "metric": "freshness_median_asking_price_naples_usd",
             "value": 650000,
             "direction": "stable",
-            "label": "Naples median asking price (as of 2026-12-15)",
+            "label": "Naples median asking price (as of 2026-12-16)",
             "variable_type": "extensive",
             "units": "USD",
             "display_format": "currency",
             "source": {
               "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-15T04:23:36.106966+00:00",
+              "fetched_at": "2026-12-16T00:31:52.075117+00:00",
               "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Naples, sourced 2026-12-15"
+              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Naples, sourced 2026-12-16"
             },
             "suggestions": [
               "Chart asking rents across the corridors",
@@ -735,7 +908,7 @@
             "display_format": "percent",
             "source": {
               "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-              "fetched_at": "2026-12-15T04:23:36.106966+00:00",
+              "fetched_at": "2026-12-16T00:31:52.075117+00:00",
               "tier": 2,
               "citation": "FRED — current 30-year fixed mortgage rate for SWFL, sourced 2026-12-10"
             },
@@ -759,7 +932,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-12-15T04:26:26Z"
+          "computed_at": "2026-12-16T00:34:12Z"
         },
         "exogenous_signals": []
       }
