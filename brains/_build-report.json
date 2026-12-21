@@ -1,8 +1,8 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-12-21T04:36:47.275Z",
-    "finished": "2026-12-21T04:40:46.532Z"
+    "started": "2026-12-21T12:02:20.177Z",
+    "finished": "2026-12-21T12:03:05.818Z"
   },
   "source": "live",
   "outcomes": [
@@ -29,8 +29,8 @@
     {
       "packId": "cre-swfl",
       "status": "missing",
-      "failureClass": "transient",
-      "reason": "cre-source: corridor_profiles fetch failed — Could not query the database for the schema cache. Retrying.",
+      "failureClass": "deterministic",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiEqVK6NrSh9nNKLGUxnF\"}",
       "lastGoodRefinedAt": "2026-11-17T04:33:20Z",
       "written": false
     },
@@ -38,7 +38,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiEFZugtzXev2VcyQo53D\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiEqVWGaq34XQNPRumegc\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -46,17 +46,352 @@
       "packId": "macro-florida",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "census_cbp: aggregate view query failed — Could not query the database for the schema cache. Retrying.",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiEqVhehKvatDNv2eh5Pm\"}",
       "lastGoodRefinedAt": "2026-11-16T04:26:25Z",
       "written": false
     },
     {
       "packId": "macro-swfl",
-      "status": "missing",
-      "failureClass": "deterministic",
-      "reason": "bls-laus-source: FL query failed — Could not query the database for the schema cache. Retrying.",
-      "lastGoodRefinedAt": "2026-11-26T04:29:55Z",
-      "written": false
+      "status": "built",
+      "version": 49,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "macro-swfl",
+        "version": 49,
+        "refined_at": "2026-12-21T12:02:29Z",
+        "expires": "2027-01-20T12:02:29Z",
+        "ttl_seconds": 2592000,
+        "direction": "neutral",
+        "magnitude": 0,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "SWFL labor market, 2026-M09 (preliminary): Lee County at 4.8%, +0pp YoY; Collier County at 4.7%, +0pp YoY; FL state LAUS 4.2% (benchmark). Private-sector wages in Lee County ran $1,230/wk in 2026-Q1 (+4.9% YoY). Bank branch deposits in Lee County stood at $21,115,545,000 as of 06/30/2026 (-5.3% YoY). Against the FL state macro backdrop (macro-florida, confidence 1.00), SWFL county unemployment is tracking the state average.",
+        "key_metrics": [
+          {
+            "metric": "laus_lee_unemployment_rate",
+            "label": "Lee County Unemployment Rate",
+            "value": 4.8,
+            "direction": "stable",
+            "variable_type": "intensive",
+            "units": "%",
+            "display_format": "percent",
+            "source": {
+              "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+              "fetched_at": "2026-12-21T12:02:28Z",
+              "tier": 1,
+              "citation": "BLS LAUS series LAUCN120710000000003, 2026-M09 = 4.8%"
+            },
+            "suggestions": [
+              "What's driving laus lee unemployment rate?",
+              "How does laus lee unemployment rate here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "laus_collier_unemployment_rate",
+            "label": "Collier County Unemployment Rate",
+            "value": 4.7,
+            "direction": "stable",
+            "variable_type": "intensive",
+            "units": "%",
+            "display_format": "percent",
+            "source": {
+              "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+              "fetched_at": "2026-12-21T12:02:28Z",
+              "tier": 1,
+              "citation": "BLS LAUS series LAUCN120210000000003, 2026-M09 = 4.7%"
+            },
+            "suggestions": [
+              "What's driving laus collier unemployment rate?",
+              "How does laus collier unemployment rate here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "laus_fl_unemployment_rate",
+            "label": "Florida LAUS Unemployment Rate",
+            "value": 4.2,
+            "direction": "stable",
+            "variable_type": "intensive",
+            "units": "%",
+            "display_format": "percent",
+            "source": {
+              "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+              "fetched_at": "2026-12-21T12:02:28Z",
+              "tier": 1,
+              "citation": "BLS LAUS series LAUST120000000000003, 2026-M09 = 4.2%"
+            },
+            "suggestions": [
+              "What's driving laus fl unemployment rate?",
+              "How does laus fl unemployment rate here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "laus_lee_unemployment_rate_yoy_delta",
+            "label": "Lee County Unemployment Rate YoY Δ",
+            "value": 0,
+            "direction": "stable",
+            "variable_type": "intensive",
+            "units": "pp",
+            "display_format": "raw",
+            "source": {
+              "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+              "fetched_at": "2026-12-21T12:02:28Z",
+              "tier": 1,
+              "citation": "BLS LAUS LAUCN120710000000003, YoY delta (prior-year 2026-M09 → 2026-M09) = +0pp"
+            },
+            "suggestions": [
+              "What's driving laus lee unemployment rate yoy delta?",
+              "How does laus lee unemployment rate yoy delta here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "qcew_lee_private_avg_wkly_wage",
+            "label": "Lee County Private-Sector Avg Weekly Wage (2026-Q1)",
+            "value": 1230,
+            "direction": "rising",
+            "variable_type": "intensive",
+            "units": "USD/week",
+            "display_format": "currency",
+            "source": {
+              "url": "https://data.bls.gov/cew/data/api",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12071, 2026-Q1: avg_wkly_wage = $1,230/wk"
+            },
+            "suggestions": [
+              "What's driving qcew lee private avg wkly wage?",
+              "How does qcew lee private avg wkly wage here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "qcew_lee_private_avg_wkly_wage_yoy_pct",
+            "label": "Lee County Private-Sector Avg Weekly Wage YoY % (2026-Q1 vs 2025-Q3)",
+            "value": 4.86,
+            "direction": "rising",
+            "variable_type": "intensive",
+            "units": "%",
+            "display_format": "percent",
+            "source": {
+              "url": "https://data.bls.gov/cew/data/api",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12071, 2026-Q1: avg_wkly_wage YoY = +4.86%"
+            },
+            "suggestions": [
+              "What's driving qcew lee private avg wkly wage yoy pct?",
+              "How does qcew lee private avg wkly wage yoy pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "qcew_collier_private_avg_wkly_wage",
+            "label": "Collier County Private-Sector Avg Weekly Wage (2026-Q1)",
+            "value": 1429,
+            "direction": "rising",
+            "variable_type": "intensive",
+            "units": "USD/week",
+            "display_format": "currency",
+            "source": {
+              "url": "https://data.bls.gov/cew/data/api",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12021, 2026-Q1: avg_wkly_wage = $1,429/wk"
+            },
+            "suggestions": [
+              "What's driving qcew collier private avg wkly wage?",
+              "How does qcew collier private avg wkly wage here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "qcew_collier_private_avg_wkly_wage_yoy_pct",
+            "label": "Collier County Private-Sector Avg Weekly Wage YoY % (2026-Q1 vs 2025-Q3)",
+            "value": 10.52,
+            "direction": "rising",
+            "variable_type": "intensive",
+            "units": "%",
+            "display_format": "percent",
+            "source": {
+              "url": "https://data.bls.gov/cew/data/api",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12021, 2026-Q1: avg_wkly_wage YoY = +10.52%"
+            },
+            "suggestions": [
+              "What's driving qcew collier private avg wkly wage yoy pct?",
+              "How does qcew collier private avg wkly wage yoy pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "qcew_lee_private_employment",
+            "label": "Lee County Private-Sector Employment (2026-Q1)",
+            "value": 275732,
+            "direction": "rising",
+            "variable_type": "extensive",
+            "units": "jobs",
+            "display_format": "count",
+            "source": {
+              "url": "https://data.bls.gov/cew/data/api",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12071, 2026-Q1: month3_emplvl = 275,732 jobs"
+            },
+            "suggestions": [
+              "What's driving qcew lee private employment?",
+              "How does qcew lee private employment here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "qcew_collier_private_employment",
+            "label": "Collier County Private-Sector Employment (2026-Q1)",
+            "value": 161740,
+            "direction": "rising",
+            "variable_type": "extensive",
+            "units": "jobs",
+            "display_format": "count",
+            "source": {
+              "url": "https://data.bls.gov/cew/data/api",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12021, 2026-Q1: month3_emplvl = 161,740 jobs"
+            },
+            "suggestions": [
+              "What's driving qcew collier private employment?",
+              "How does qcew collier private employment here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "fdic_lee_branch_deposits_usd",
+            "label": "Lee County Bank Branch Deposits (as of 06/30/2026)",
+            "value": 21115545000,
+            "direction": "falling",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12071%20AND%20YEAR:2026",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12071, as of 06/30/2026: $21,115,545,000 across 162 branches of 34 banks (-5.3% YoY)"
+            },
+            "suggestions": [
+              "What's driving fdic lee branch deposits usd?",
+              "How does fdic lee branch deposits usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "fdic_lee_branch_deposits_yoy_pct",
+            "label": "Lee County Bank Branch Deposits YoY (2025→2026)",
+            "value": -5.28,
+            "direction": "falling",
+            "variable_type": "intensive",
+            "units": "%",
+            "display_format": "percent",
+            "source": {
+              "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12071%20AND%20YEAR:2026",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12071, as of 06/30/2026: $21,115,545,000 across 162 branches of 34 banks (-5.3% YoY)"
+            },
+            "suggestions": [
+              "What's driving fdic lee branch deposits yoy pct?",
+              "How does fdic lee branch deposits yoy pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "fdic_lee_bank_branches",
+            "label": "Lee County Bank Branches (as of 06/30/2026)",
+            "value": 162,
+            "direction": "stable",
+            "variable_type": "extensive",
+            "units": "branches",
+            "display_format": "count",
+            "source": {
+              "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12071%20AND%20YEAR:2026",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12071, as of 06/30/2026: $21,115,545,000 across 162 branches of 34 banks (-5.3% YoY)"
+            },
+            "suggestions": [
+              "What's driving fdic lee bank branches?",
+              "How does fdic lee bank branches here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "fdic_collier_branch_deposits_usd",
+            "label": "Collier County Bank Branch Deposits (as of 06/30/2026)",
+            "value": 19159773000,
+            "direction": "rising",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12021%20AND%20YEAR:2026",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12021, as of 06/30/2026: $19,159,773,000 across 126 branches of 37 banks (+1.9% YoY)"
+            },
+            "suggestions": [
+              "What's driving fdic collier branch deposits usd?",
+              "How does fdic collier branch deposits usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "fdic_collier_branch_deposits_yoy_pct",
+            "label": "Collier County Bank Branch Deposits YoY (2025→2026)",
+            "value": 1.87,
+            "direction": "rising",
+            "variable_type": "intensive",
+            "units": "%",
+            "display_format": "percent",
+            "source": {
+              "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12021%20AND%20YEAR:2026",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12021, as of 06/30/2026: $19,159,773,000 across 126 branches of 37 banks (+1.9% YoY)"
+            },
+            "suggestions": [
+              "What's driving fdic collier branch deposits yoy pct?",
+              "How does fdic collier branch deposits yoy pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "fdic_collier_bank_branches",
+            "label": "Collier County Bank Branches (as of 06/30/2026)",
+            "value": 126,
+            "direction": "stable",
+            "variable_type": "extensive",
+            "units": "branches",
+            "display_format": "count",
+            "source": {
+              "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12021%20AND%20YEAR:2026",
+              "fetched_at": "2026-12-21T12:02:29Z",
+              "tier": 1,
+              "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12021, as of 06/30/2026: $19,159,773,000 across 126 branches of 37 banks (+1.9% YoY)"
+            },
+            "suggestions": [
+              "What's driving fdic collier bank branches?",
+              "How does fdic collier bank branches here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "caveats": [
+          "BLS LAUS data for 2026-M09 is preliminary — subject to revision at next monthly release.",
+          "Upstream brain 'macro-florida' was stale at build time (expired 2026-12-16).",
+          "Upstream brain 'macro-florida' failed to rebuild on 2026-12-21; using last good read from 2026-11-16 (v26)."
+        ],
+        "contradicts": [],
+        "confidence": 1,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 2,
+        "trust_tier": 1,
+        "upstream_count": 1,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-21T12:02:29Z"
+        },
+        "exogenous_signals": [],
+        "degraded_inputs": []
+      }
     },
     {
       "packId": "sector-credit-swfl",
@@ -65,11 +400,211 @@
     },
     {
       "packId": "tourism-tdt",
-      "status": "missing",
-      "failureClass": "transient",
-      "reason": "tourism-tdt-source: fl_dor_tdt_collections fetch failed — Could not query the database for the schema cache. Retrying.",
-      "lastGoodRefinedAt": "2026-12-13T19:17:25Z",
-      "written": false
+      "status": "built",
+      "version": 51,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "tourism-tdt",
+        "version": 51,
+        "refined_at": "2026-12-21T12:02:30Z",
+        "expires": "2026-12-28T12:02:30Z",
+        "ttl_seconds": 604800,
+        "direction": "bullish",
+        "magnitude": 0.8,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "SWFL TDT collections (Lee + Collier combined) for 2026-06 (trough season): $7.51M. Year-over-year +12.6% against same month prior year. Trailing 12 months stand at 95% of the strongest pre-Hurricane-Ian annual run. Hospitality / accommodation operators should weight forward decisions against this SWFL seasonal pulse; the cross-vertical read lives downstream in master.",
+        "key_metrics": [
+          {
+            "metric": "latest_monthly_collections_usd",
+            "value": 7512663.09,
+            "direction": "rising",
+            "label": "Latest monthly TDT collections (SWFL combined, 2026-06, trough season)",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL combined 2026-06 = $7.51M (FY 2026, post_ian=true)."
+            },
+            "suggestions": [
+              "What's driving latest monthly collections usd?",
+              "How does latest monthly collections usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "yoy_delta_pct",
+            "value": 12.6,
+            "direction": "rising",
+            "label": "Year-over-year delta vs same month prior year (SWFL combined)",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — comparing 2026-06 ($7.51M) against 2025-06 ($6.67M)."
+            },
+            "suggestions": [
+              "What's driving yoy delta pct?",
+              "How does yoy delta pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "trailing_12mo_collections_usd",
+            "value": 108809834.46,
+            "direction": "stable",
+            "label": "Trailing 12-month TDT collections total (SWFL combined)",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL combined sum, trailing 12-month window: 2025-07 → 2026-06 (12 months)."
+            },
+            "suggestions": [
+              "What's driving trailing 12mo collections usd?",
+              "How does trailing 12mo collections usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "post_ian_recovery_ratio",
+            "value": 0.95,
+            "direction": "stable",
+            "label": "Post-Hurricane-Ian recovery ratio (SWFL trailing 12mo ÷ best pre-Ian 12mo)",
+            "variable_type": "intensive",
+            "units": "ratio",
+            "display_format": "ratio",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL trailing 12-month total (2025-07 → 2026-06 (12 months)) ÷ best pre-Ian 12-month window ($114.71M; Ian landfall 2022-09-28)."
+            },
+            "suggestions": [
+              "What's driving post ian recovery ratio?",
+              "How does post ian recovery ratio here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "seasonal_position_vs_history",
+            "value": 2.14,
+            "direction": "rising",
+            "label": "Seasonal position vs same-month historical mean (SWFL combined)",
+            "variable_type": "intensive",
+            "units": "ratio",
+            "display_format": "ratio",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — SWFL 2026-06 ($7.51M) vs same-calendar-month mean across 28 non-zero years."
+            },
+            "suggestions": [
+              "What's driving seasonal position vs history?",
+              "How does seasonal position vs history here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "lee_latest_monthly_collections_usd",
+            "value": 3893881.72,
+            "direction": "stable",
+            "label": "Lee County latest monthly TDT collections (2026-06)",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Lee County 2026-06 = $3.89M."
+            },
+            "suggestions": [
+              "What's driving lee latest monthly collections usd?",
+              "How does lee latest monthly collections usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "lee_trailing_12mo_collections_usd",
+            "value": 54833341.9,
+            "direction": "stable",
+            "label": "Lee County trailing 12-month TDT collections",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Lee County trailing 12 months: 2025-07 → 2026-06 (12 months)."
+            },
+            "suggestions": [
+              "What's driving lee trailing 12mo collections usd?",
+              "How does lee trailing 12mo collections usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_latest_monthly_collections_usd",
+            "value": 3618781.37,
+            "direction": "stable",
+            "label": "Collier County latest monthly TDT collections (2026-06)",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Collier County 2026-06 = $3.62M."
+            },
+            "suggestions": [
+              "What's driving collier latest monthly collections usd?",
+              "How does collier latest monthly collections usd here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_trailing_12mo_collections_usd",
+            "value": 53976492.559999995,
+            "direction": "stable",
+            "label": "Collier County trailing 12-month TDT collections",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/fl_dor_tdt_collections?label=Florida+DOR+%E2%80%94+Tourist+Development+Tax+collections&source=Florida+DOR&brain=tourism-tdt&date_col=period",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 1,
+              "citation": "Florida DOR Tourist Development Tax — SWFL (Lee + Collier) (672 monthly collection records: 1998-07 → 2026-06); source: Florida Department of Revenue Form 3 XLSX (monthly, ~6-week lag) — Collier County trailing 12 months: 2025-07 → 2026-06 (12 months)."
+            },
+            "suggestions": [
+              "What's driving collier trailing 12mo collections usd?",
+              "How does collier trailing 12mo collections usd here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "caveats": [
+          "Florida DOR Form 3 may revise recent months for ~60 days after first publication — treat the latest month as directional, not final.",
+          "Latest month is a trough-season reading (trough). Do not extrapolate to an annual run rate — weight against trailing_12mo_collections_usd."
+        ],
+        "contradicts": [],
+        "confidence": 1,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 1,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-21T12:02:30Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "env-swfl",
@@ -98,20 +633,1397 @@
     },
     {
       "packId": "properties-collier-value",
-      "status": "degraded",
-      "failureClass": "deterministic",
-      "reason": "collier-market-source: data_lake.redfin_collier_market query failed — Could not query the database for the schema cache. Retrying.",
-      "lastGoodRefinedAt": "2026-12-19T04:26:43Z",
-      "version": 17,
-      "written": false
+      "status": "built",
+      "version": 18,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "properties-collier-value",
+        "version": 18,
+        "refined_at": "2026-12-21T12:02:43Z",
+        "expires": "2027-01-20T12:02:43Z",
+        "ttl_seconds": 2592000,
+        "direction": "neutral",
+        "magnitude": 0.25138909025854883,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "Collier County had 9,199 residential closings recorded by Redfin for 2025. Trailing 3yr baseline (2022-2024) averaged 9911.3 sales/yr; current year sits at z = -0.8 — neutral read on Collier transaction velocity. Median sale price +18.60% YoY (2026-11-30), 8.6 months of supply. Parcel base: 294,148 Collier parcels (FDOR cadastral), median Save-Our-Homes gap 29.53% across 108,444 homesteaded.",
+        "key_metrics": [
+          {
+            "metric": "collier_homes_sold_zscore",
+            "value": -0.75,
+            "direction": "stable",
+            "label": "Collier homes-sold z-score, year 2025 vs trailing 3yr (2022-2024)",
+            "variable_type": "intensive",
+            "units": "z-score",
+            "display_format": "ratio",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/redfin_collier_market?select=period_end,homes_sold,median_sale_price_yoy,months_of_supply&property_type=eq.All%20Residential",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "Redfin Data Center county market tracker via data_lake.redfin_collier_market (free public TSV filtered to \"Collier County, FL\"; monthly homes-sold summed to calendar-year velocity, \"All Residential\" property type)."
+            },
+            "suggestions": [
+              "What's driving collier homes sold zscore?",
+              "How does collier homes sold zscore here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_homes_sold_per_year",
+            "value": 9199,
+            "direction": "stable",
+            "label": "Collier residential homes sold, year 2025 (Redfin closed sales, All Residential)",
+            "variable_type": "extensive",
+            "units": "home sales",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/redfin_collier_market?select=period_end,homes_sold,median_sale_price_yoy,months_of_supply&property_type=eq.All%20Residential",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "Redfin Data Center county market tracker via data_lake.redfin_collier_market (free public TSV filtered to \"Collier County, FL\"; monthly homes-sold summed to calendar-year velocity, \"All Residential\" property type)."
+            },
+            "suggestions": [
+              "What's driving collier homes sold per year?",
+              "How does collier homes sold per year here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_median_sale_price_yoy",
+            "value": 18.6,
+            "direction": "rising",
+            "label": "Collier median sale price YoY (2026-11-30, Redfin All Residential)",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/redfin_collier_market?select=period_end,homes_sold,median_sale_price_yoy,months_of_supply&property_type=eq.All%20Residential",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "Redfin Data Center county market tracker via data_lake.redfin_collier_market (free public TSV filtered to \"Collier County, FL\"; monthly homes-sold summed to calendar-year velocity, \"All Residential\" property type)."
+            },
+            "suggestions": [
+              "What's driving collier median sale price yoy?",
+              "How does collier median sale price yoy here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_months_of_supply",
+            "value": 8.6,
+            "direction": "stable",
+            "label": "Collier months of supply (2026-11-30, Redfin All Residential)",
+            "variable_type": "intensive",
+            "units": "months",
+            "display_format": "ratio",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/redfin_collier_market?select=period_end,homes_sold,median_sale_price_yoy,months_of_supply&property_type=eq.All%20Residential",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "Redfin Data Center county market tracker via data_lake.redfin_collier_market (free public TSV filtered to \"Collier County, FL\"; monthly homes-sold summed to calendar-year velocity, \"All Residential\" property type)."
+            },
+            "suggestions": [
+              "What's driving collier months of supply?",
+              "How does collier months of supply here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_soh_gap_median_pct",
+            "value": 29.5,
+            "direction": "stable",
+            "label": "Collier Save-Our-Homes gap median (% of homestead just value suppressed by the SOH cap) across 108,444 homesteaded parcels",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/collier_parcels_summary?select=total_parcels,soh_homesteaded_parcels,soh_gap_median_pct",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "FDOR Statewide Cadastral — Collier County parcels via data_lake.collier_parcels (CO_NO=21; SOH gap = median (jv_hmstd - av_hmstd)/jv_hmstd over homesteaded parcels)."
+            },
+            "suggestions": [
+              "What's driving collier soh gap median pct?",
+              "How does collier soh gap median pct here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_total_parcels",
+            "value": 294148,
+            "direction": "stable",
+            "label": "Collier County parcels in FDOR cadastral snapshot (data_lake.collier_parcels)",
+            "variable_type": "extensive",
+            "units": "parcels",
+            "display_format": "count",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/collier_parcels_summary?select=total_parcels,soh_homesteaded_parcels,soh_gap_median_pct",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "FDOR Statewide Cadastral — Collier County parcels via data_lake.collier_parcels (CO_NO=21; SOH gap = median (jv_hmstd - av_hmstd)/jv_hmstd over homesteaded parcels)."
+            },
+            "suggestions": [
+              "What's driving collier total parcels?",
+              "How does collier total parcels here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "collier_sold_median_homes_only",
+            "value": 605000,
+            "direction": "stable",
+            "label": "Collier homes-only sold median (single-family + condo, recorded deeds, as of 12/21/2026)",
+            "variable_type": "intensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/collier_sold_median_by_zip?select=zip_code,home_sales_n,median_sale,county_fallback",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "Collier County Property Appraiser (FDOR tax roll, recorded deeds) — homes-only (single-family + condo) sold median per ZIP via data_lake.collier_sold_median_by_zip; each parcel's latest recorded sale 2024+ over $20,000, ZIPs under 20 sales reporting the county median. As of 12/21/2026."
+            },
+            "suggestions": [
+              "What's driving collier sold median homes only?",
+              "How does collier sold median homes only here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "detail_tables": [
+          {
+            "id": "collier_sold_median_by_zip",
+            "title": "Collier County homes-only sold median by ZIP (recorded deeds)",
+            "grain": "zip",
+            "columns": [
+              {
+                "id": "median_sale",
+                "label": "Homes-only sold median",
+                "display_format": "currency",
+                "units": "USD"
+              },
+              {
+                "id": "home_sales_n",
+                "label": "Qualifying home sales",
+                "display_format": "count",
+                "units": "count"
+              },
+              {
+                "id": "county_fallback",
+                "label": "County fallback (under 20 sales)",
+                "display_format": "raw"
+              }
+            ],
+            "rows": [
+              {
+                "key": "34102",
+                "label": "34102",
+                "cells": {
+                  "median_sale": 2100000,
+                  "home_sales_n": 469,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34103",
+                "label": "34103",
+                "cells": {
+                  "median_sale": 1105000,
+                  "home_sales_n": 457,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34104",
+                "label": "34104",
+                "cells": {
+                  "median_sale": 400000,
+                  "home_sales_n": 504,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34105",
+                "label": "34105",
+                "cells": {
+                  "median_sale": 540000,
+                  "home_sales_n": 433,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34108",
+                "label": "34108",
+                "cells": {
+                  "median_sale": 1100000,
+                  "home_sales_n": 603,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34109",
+                "label": "34109",
+                "cells": {
+                  "median_sale": 660000,
+                  "home_sales_n": 549,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34110",
+                "label": "34110",
+                "cells": {
+                  "median_sale": 649000,
+                  "home_sales_n": 609,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34112",
+                "label": "34112",
+                "cells": {
+                  "median_sale": 368500,
+                  "home_sales_n": 861,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34113",
+                "label": "34113",
+                "cells": {
+                  "median_sale": 600000,
+                  "home_sales_n": 668,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34114",
+                "label": "34114",
+                "cells": {
+                  "median_sale": 640000,
+                  "home_sales_n": 1070,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34116",
+                "label": "34116",
+                "cells": {
+                  "median_sale": 450000,
+                  "home_sales_n": 198,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34117",
+                "label": "34117",
+                "cells": {
+                  "median_sale": 572500,
+                  "home_sales_n": 288,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34119",
+                "label": "34119",
+                "cells": {
+                  "median_sale": 680000,
+                  "home_sales_n": 822,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34120",
+                "label": "34120",
+                "cells": {
+                  "median_sale": 570000,
+                  "home_sales_n": 1112,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34134",
+                "label": "34134",
+                "cells": {
+                  "median_sale": 600000,
+                  "home_sales_n": 77,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34138",
+                "label": "34138",
+                "cells": {
+                  "median_sale": 605000,
+                  "home_sales_n": 3,
+                  "county_fallback": true
+                }
+              },
+              {
+                "key": "34139",
+                "label": "34139",
+                "cells": {
+                  "median_sale": 605000,
+                  "home_sales_n": 13,
+                  "county_fallback": true
+                }
+              },
+              {
+                "key": "34140",
+                "label": "34140",
+                "cells": {
+                  "median_sale": 605000,
+                  "home_sales_n": 4,
+                  "county_fallback": true
+                }
+              },
+              {
+                "key": "34142",
+                "label": "34142",
+                "cells": {
+                  "median_sale": 380000,
+                  "home_sales_n": 571,
+                  "county_fallback": false
+                }
+              },
+              {
+                "key": "34145",
+                "label": "34145",
+                "cells": {
+                  "median_sale": 931000,
+                  "home_sales_n": 826,
+                  "county_fallback": false
+                }
+              }
+            ],
+            "source": {
+              "url": "https://jtkdowmrjaxfvwmemxso.supabase.co/rest/v1/collier_sold_median_by_zip?select=zip_code,home_sales_n,median_sale,county_fallback",
+              "fetched_at": "2026-12-21T12:02:30Z",
+              "tier": 2,
+              "citation": "Collier County Property Appraiser (FDOR tax roll, recorded deeds) — homes-only (single-family + condo) sold median per ZIP via data_lake.collier_sold_median_by_zip; each parcel's latest recorded sale 2024+ over $20,000, ZIPs under 20 sales reporting the county median. As of 12/21/2026."
+            },
+            "note": "One row per Collier County ZIP. Homes-only = single-family + condo (vacant land excluded). Median of each parcel's latest recorded sale 2024+ over $20,000 — a stock of most-recent prices, not a transaction-flow median. ZIPs with fewer than 20 qualifying sales report the county median (county fallback = true), never a thin-sample ZIP median. Situs ZIP comes native from the FDOR roll (no centroid-to-ZCTA derivation). As of 12/21/2026."
+          }
+        ],
+        "caveats": [
+          "Collier County only — Lee (see properties-lee-value) and Charlotte are NOT included.",
+          "Two sources, two grains: market velocity + price come from Redfin (county aggregates); the Save-Our-Homes gap + parcel count come from the FDOR Statewide Cadastral (parcel-grain, CO_NO=21). Redfin carries no assessed value; the cadastral carries no monthly sales pace — each fills the other's gap.",
+          "Save-Our-Homes gap = median (jv_hmstd - av_hmstd)/jv_hmstd across homesteaded parcels (the homestead-portion SOH cap differential). This is the textbook SOH measure; Lee's number is the whole-parcel just-vs-taxable proxy, so the two are directionally comparable, not numerically identical.",
+          "Velocity is monthly Redfin HOMES_SOLD summed to calendar years; the current-year count is final only after the year closes and Redfin's revisions settle (recent months are revised upward as late-recorded sales land — treat the most recent year as a soft floor).",
+          "Not directly comparable to properties-lee-value's velocity: Lee counts LeePA qualified parcel sales; Collier counts Redfin closed sales. Compare direction (z-score sign/magnitude), not raw counts.",
+          "Direction thresholds: bullish if z ≥ +1.0σ; bearish if z ≤ -1.0σ; neutral otherwise. Standard deviation is population std over 3 baseline years; if variance is zero z is undefined and direction is neutral."
+        ],
+        "contradicts": [],
+        "confidence": 0.86,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 2,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-21T12:02:43Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "rentals-swfl",
-      "status": "missing",
-      "failureClass": "transient",
-      "reason": "zori_zip_latest fetch failed: Could not query the database for the schema cache. Retrying.",
-      "lastGoodRefinedAt": "2026-11-22T04:26:33Z",
-      "written": false
+      "status": "built",
+      "version": 15,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "rentals-swfl",
+        "version": 15,
+        "refined_at": "2026-12-21T12:02:44Z",
+        "expires": "2027-01-25T12:02:44Z",
+        "ttl_seconds": 3024000,
+        "direction": "neutral",
+        "magnitude": 0.0414170294263472,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "SWFL ZORI rents read neutral at 2026-10-31 — regional median YoY 0.41% on a median rent of $2,043/month across 46 ZIPs. Hottest: 34145 (36.6%), 34103 (12.5%), 34109 (7.4%). Coolest: 33973 (-6.4%), 33916 (-4.9%), 33904 (-3.7%).",
+        "key_metrics": [
+          {
+            "metric": "rental_rent_yoy_pct_regional_median",
+            "value": 0.41,
+            "direction": "rising",
+            "label": "SWFL regional median ZORI rent YoY % (latest period across all covered ZIPs)",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct regional median?",
+              "How does rental rent yoy pct regional median here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_index_zori_regional_median",
+            "value": 2043,
+            "direction": "stable",
+            "label": "SWFL regional median ZORI rent index (USD/month) at 2026-10-31",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent index zori regional median?",
+              "How does rental rent index zori regional median here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rentals_swfl_zips_covered",
+            "value": 46,
+            "direction": "stable",
+            "label": "Count of SWFL ZIPs with at least one observation in the corpus",
+            "variable_type": "extensive",
+            "units": "count",
+            "display_format": "count",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rentals swfl zips covered?",
+              "How does rentals swfl zips covered here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_yoy_pct_top_heating_zips",
+            "value": "34145:36.65%,34103:12.45%,34109:7.35%",
+            "direction": "stable",
+            "label": "Top-3 SWFL ZIPs by ZORI rent YoY % (rank-ordered, heating)",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct top heating zips?",
+              "How does rental rent yoy pct top heating zips here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_yoy_pct_zip_34145",
+            "value": 36.65,
+            "direction": "rising",
+            "label": "ZORI rent YoY % - ZIP 34145 (Marco Island), 2026-10-31",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct zip 34145?",
+              "How does rental rent yoy pct zip 34145 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_index_zori_zip_34145",
+            "value": 6466,
+            "direction": "stable",
+            "label": "ZORI rent index (USD/month) - ZIP 34145 (Marco Island), 2026-10-31",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent index zori zip 34145?",
+              "How does rental rent index zori zip 34145 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_yoy_pct_zip_34103",
+            "value": 12.45,
+            "direction": "rising",
+            "label": "ZORI rent YoY % - ZIP 34103 (Naples), 2026-10-31",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct zip 34103?",
+              "How does rental rent yoy pct zip 34103 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_index_zori_zip_34103",
+            "value": 8609,
+            "direction": "stable",
+            "label": "ZORI rent index (USD/month) - ZIP 34103 (Naples), 2026-10-31",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent index zori zip 34103?",
+              "How does rental rent index zori zip 34103 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_yoy_pct_zip_34109",
+            "value": 7.35,
+            "direction": "rising",
+            "label": "ZORI rent YoY % - ZIP 34109 (Naples), 2026-10-31",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct zip 34109?",
+              "How does rental rent yoy pct zip 34109 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_index_zori_zip_34109",
+            "value": 2429,
+            "direction": "stable",
+            "label": "ZORI rent index (USD/month) - ZIP 34109 (Naples), 2026-10-31",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent index zori zip 34109?",
+              "How does rental rent index zori zip 34109 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_yoy_pct_zip_33973",
+            "value": -6.45,
+            "direction": "falling",
+            "label": "ZORI rent YoY % - ZIP 33973 (Lehigh Acres), 2026-10-31",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct zip 33973?",
+              "How does rental rent yoy pct zip 33973 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_index_zori_zip_33973",
+            "value": 1622,
+            "direction": "stable",
+            "label": "ZORI rent index (USD/month) - ZIP 33973 (Lehigh Acres), 2026-10-31",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent index zori zip 33973?",
+              "How does rental rent index zori zip 33973 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_yoy_pct_zip_33916",
+            "value": -4.93,
+            "direction": "falling",
+            "label": "ZORI rent YoY % - ZIP 33916 (Fort Myers), 2026-10-31",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct zip 33916?",
+              "How does rental rent yoy pct zip 33916 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_index_zori_zip_33916",
+            "value": 1507,
+            "direction": "stable",
+            "label": "ZORI rent index (USD/month) - ZIP 33916 (Fort Myers), 2026-10-31",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent index zori zip 33916?",
+              "How does rental rent index zori zip 33916 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_yoy_pct_zip_33904",
+            "value": -3.7,
+            "direction": "falling",
+            "label": "ZORI rent YoY % - ZIP 33904 (Cape Coral), 2026-10-31",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent yoy pct zip 33904?",
+              "How does rental rent yoy pct zip 33904 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "rental_rent_index_zori_zip_33904",
+            "value": 2003,
+            "direction": "stable",
+            "label": "ZORI rent index (USD/month) - ZIP 33904 (Cape Coral), 2026-10-31",
+            "variable_type": "extensive",
+            "units": "USD/month",
+            "display_format": "currency",
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "suggestions": [
+              "Chart asking rents across the corridors",
+              "What's driving rental rent index zori zip 33904?",
+              "How does rental rent index zori zip 33904 here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "detail_tables": [
+          {
+            "id": "rentals_by_zip",
+            "title": "SWFL ZORI rent index by ZIP — latest period 2026-10-31",
+            "grain": "zip",
+            "columns": [
+              {
+                "id": "metro",
+                "label": "Metro area"
+              },
+              {
+                "id": "county_name",
+                "label": "County"
+              },
+              {
+                "id": "city",
+                "label": "City"
+              },
+              {
+                "id": "latest_period",
+                "label": "Latest period"
+              },
+              {
+                "id": "rent_index_latest",
+                "label": "Rent index (USD/month)",
+                "display_format": "currency",
+                "units": "USD/month"
+              },
+              {
+                "id": "rent_yoy_pct",
+                "label": "Rent YoY %",
+                "display_format": "percent",
+                "units": "percent"
+              },
+              {
+                "id": "rent_mom_pct",
+                "label": "Rent MoM %",
+                "display_format": "percent",
+                "units": "percent"
+              }
+            ],
+            "rows": [
+              {
+                "key": "33901",
+                "label": "33901",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1476,
+                  "rent_yoy_pct": -0.42,
+                  "rent_mom_pct": -0.94
+                }
+              },
+              {
+                "key": "33903",
+                "label": "33903",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "North Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1523,
+                  "rent_yoy_pct": -1.77,
+                  "rent_mom_pct": -1.21
+                }
+              },
+              {
+                "key": "33904",
+                "label": "33904",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Cape Coral",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2003,
+                  "rent_yoy_pct": -3.7,
+                  "rent_mom_pct": -0.12
+                }
+              },
+              {
+                "key": "33905",
+                "label": "33905",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1690,
+                  "rent_yoy_pct": 0.18,
+                  "rent_mom_pct": -0.72
+                }
+              },
+              {
+                "key": "33907",
+                "label": "33907",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1393,
+                  "rent_yoy_pct": 2.97,
+                  "rent_mom_pct": -0.47
+                }
+              },
+              {
+                "key": "33908",
+                "label": "33908",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1766,
+                  "rent_yoy_pct": 2.44,
+                  "rent_mom_pct": 0.79
+                }
+              },
+              {
+                "key": "33909",
+                "label": "33909",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Cape Coral",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1788,
+                  "rent_yoy_pct": -0.89,
+                  "rent_mom_pct": -0.9
+                }
+              },
+              {
+                "key": "33912",
+                "label": "33912",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1839,
+                  "rent_yoy_pct": -1.39,
+                  "rent_mom_pct": 0.98
+                }
+              },
+              {
+                "key": "33913",
+                "label": "33913",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2073,
+                  "rent_yoy_pct": 6.46,
+                  "rent_mom_pct": 0.4
+                }
+              },
+              {
+                "key": "33914",
+                "label": "33914",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Cape Coral",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1904,
+                  "rent_yoy_pct": -0.22,
+                  "rent_mom_pct": -0.05
+                }
+              },
+              {
+                "key": "33916",
+                "label": "33916",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1507,
+                  "rent_yoy_pct": -4.93,
+                  "rent_mom_pct": -0.35
+                }
+              },
+              {
+                "key": "33917",
+                "label": "33917",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "North Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1952,
+                  "rent_yoy_pct": 1.01,
+                  "rent_mom_pct": -1.73
+                }
+              },
+              {
+                "key": "33919",
+                "label": "33919",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1664,
+                  "rent_yoy_pct": -1.64,
+                  "rent_mom_pct": 0.14
+                }
+              },
+              {
+                "key": "33920",
+                "label": "33920",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Alva",
+                  "latest_period": "2026-08-31",
+                  "rent_index_latest": 2700,
+                  "rent_yoy_pct": null,
+                  "rent_mom_pct": null
+                }
+              },
+              {
+                "key": "33928",
+                "label": "33928",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Estero",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2686,
+                  "rent_yoy_pct": 4.46,
+                  "rent_mom_pct": 1.07
+                }
+              },
+              {
+                "key": "33931",
+                "label": "33931",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers Beach",
+                  "latest_period": "2026-08-31",
+                  "rent_index_latest": 2700,
+                  "rent_yoy_pct": null,
+                  "rent_mom_pct": null
+                }
+              },
+              {
+                "key": "33936",
+                "label": "33936",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Lehigh Acres",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1504,
+                  "rent_yoy_pct": -2.4,
+                  "rent_mom_pct": -0.39
+                }
+              },
+              {
+                "key": "33957",
+                "label": "33957",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": null,
+                  "latest_period": "2026-04-30",
+                  "rent_index_latest": 9150,
+                  "rent_yoy_pct": null,
+                  "rent_mom_pct": null
+                }
+              },
+              {
+                "key": "33966",
+                "label": "33966",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1722,
+                  "rent_yoy_pct": -0.28,
+                  "rent_mom_pct": 0.63
+                }
+              },
+              {
+                "key": "33967",
+                "label": "33967",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Fort Myers",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1962,
+                  "rent_yoy_pct": 0.35,
+                  "rent_mom_pct": -2.34
+                }
+              },
+              {
+                "key": "33971",
+                "label": "33971",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Lehigh Acres",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1899,
+                  "rent_yoy_pct": -0.12,
+                  "rent_mom_pct": -1.38
+                }
+              },
+              {
+                "key": "33972",
+                "label": "33972",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Lehigh Acres",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1870,
+                  "rent_yoy_pct": -1.83,
+                  "rent_mom_pct": -0.62
+                }
+              },
+              {
+                "key": "33973",
+                "label": "33973",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Lehigh Acres",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1622,
+                  "rent_yoy_pct": -6.45,
+                  "rent_mom_pct": 0.08
+                }
+              },
+              {
+                "key": "33974",
+                "label": "33974",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Lehigh Acres",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1838,
+                  "rent_yoy_pct": -1.58,
+                  "rent_mom_pct": -0.15
+                }
+              },
+              {
+                "key": "33976",
+                "label": "33976",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Lehigh Acres",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1913,
+                  "rent_yoy_pct": 1.2,
+                  "rent_mom_pct": -1.3
+                }
+              },
+              {
+                "key": "33990",
+                "label": "33990",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Cape Coral",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1739,
+                  "rent_yoy_pct": -1.96,
+                  "rent_mom_pct": -0.19
+                }
+              },
+              {
+                "key": "33991",
+                "label": "33991",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Cape Coral",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 1837,
+                  "rent_yoy_pct": 4.2,
+                  "rent_mom_pct": -0.65
+                }
+              },
+              {
+                "key": "33993",
+                "label": "33993",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Cape Coral",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2014,
+                  "rent_yoy_pct": 6.28,
+                  "rent_mom_pct": -0.53
+                }
+              },
+              {
+                "key": "34102",
+                "label": "34102",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 9155,
+                  "rent_yoy_pct": 6.37,
+                  "rent_mom_pct": 4.09
+                }
+              },
+              {
+                "key": "34103",
+                "label": "34103",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 8609,
+                  "rent_yoy_pct": 12.45,
+                  "rent_mom_pct": 2.17
+                }
+              },
+              {
+                "key": "34104",
+                "label": "34104",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2305,
+                  "rent_yoy_pct": 4.15,
+                  "rent_mom_pct": 2.12
+                }
+              },
+              {
+                "key": "34105",
+                "label": "34105",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2175,
+                  "rent_yoy_pct": -0.55,
+                  "rent_mom_pct": 1.04
+                }
+              },
+              {
+                "key": "34108",
+                "label": "34108",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 9387,
+                  "rent_yoy_pct": 0.39,
+                  "rent_mom_pct": 1.71
+                }
+              },
+              {
+                "key": "34109",
+                "label": "34109",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2429,
+                  "rent_yoy_pct": 7.35,
+                  "rent_mom_pct": 3.9
+                }
+              },
+              {
+                "key": "34110",
+                "label": "34110",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2703,
+                  "rent_yoy_pct": 5.26,
+                  "rent_mom_pct": 1.16
+                }
+              },
+              {
+                "key": "34112",
+                "label": "34112",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2602,
+                  "rent_yoy_pct": 1.13,
+                  "rent_mom_pct": 0.59
+                }
+              },
+              {
+                "key": "34113",
+                "label": "34113",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 3509,
+                  "rent_yoy_pct": 4.62,
+                  "rent_mom_pct": 2.33
+                }
+              },
+              {
+                "key": "34114",
+                "label": "34114",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2474,
+                  "rent_yoy_pct": -1.79,
+                  "rent_mom_pct": 0.03
+                }
+              },
+              {
+                "key": "34116",
+                "label": "34116",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2209,
+                  "rent_yoy_pct": 5.63,
+                  "rent_mom_pct": 1.48
+                }
+              },
+              {
+                "key": "34117",
+                "label": "34117",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2657,
+                  "rent_yoy_pct": 4.38,
+                  "rent_mom_pct": -0.24
+                }
+              },
+              {
+                "key": "34119",
+                "label": "34119",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2859,
+                  "rent_yoy_pct": 2.52,
+                  "rent_mom_pct": 0.94
+                }
+              },
+              {
+                "key": "34120",
+                "label": "34120",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Naples",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2733,
+                  "rent_yoy_pct": 4.33,
+                  "rent_mom_pct": 0.01
+                }
+              },
+              {
+                "key": "34134",
+                "label": "34134",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Bonita Springs",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 4161,
+                  "rent_yoy_pct": 0.41,
+                  "rent_mom_pct": -3.45
+                }
+              },
+              {
+                "key": "34135",
+                "label": "34135",
+                "cells": {
+                  "metro": "Cape Coral-Fort Myers, FL",
+                  "county_name": "Lee County",
+                  "city": "Bonita Springs",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2680,
+                  "rent_yoy_pct": 3.5,
+                  "rent_mom_pct": 2.81
+                }
+              },
+              {
+                "key": "34142",
+                "label": "34142",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Immokalee",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 2642,
+                  "rent_yoy_pct": -0.63,
+                  "rent_mom_pct": -1.44
+                }
+              },
+              {
+                "key": "34145",
+                "label": "34145",
+                "cells": {
+                  "metro": "Naples-Marco Island, FL",
+                  "county_name": "Collier County",
+                  "city": "Marco Island",
+                  "latest_period": "2026-10-31",
+                  "rent_index_latest": 6466,
+                  "rent_yoy_pct": 36.65,
+                  "rent_mom_pct": 11.92
+                }
+              }
+            ],
+            "source": {
+              "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 3,
+              "citation": "Zillow Observed Rent Index (ZORI), ZIP-level all-homes monthly composite (SFR + Condo + Multifamily). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.zori_zip_latest (brain-input pivot view)."
+            },
+            "note": "One row per SWFL ZIP with at least one ZORI observation. Rent index is Zillow's repeat-rent measure (USD/month). YoY and MoM are null when a 12-month or 1-month look-back observation is unavailable."
+          }
+        ],
+        "caveats": [
+          "Sub-inflation rent growth — real-terms decline.",
+          "3 of 46 ZIPs lack a 12-month look-back; YoY excludes them."
+        ],
+        "contradicts": [],
+        "confidence": 0.6,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 3,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-21T12:02:44Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "housing-swfl",
@@ -135,12 +2047,230 @@
     },
     {
       "packId": "city-pulse-swfl",
-      "status": "degraded",
-      "failureClass": "transient",
-      "reason": "city-pulse-source: data_lake.city_pulse fetch failed — Could not query the database for the schema cache. Retrying.",
-      "lastGoodRefinedAt": "2026-12-20T10:17:48Z",
-      "version": 247,
-      "written": false
+      "status": "built",
+      "version": 248,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "city-pulse-swfl",
+        "version": 248,
+        "refined_at": "2026-12-21T12:02:44Z",
+        "expires": "2026-12-22T12:02:44Z",
+        "ttl_seconds": 86400,
+        "direction": "neutral",
+        "magnitude": 0,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "SWFL city pulse as of 2026-12-21: 37 live current-events signals across 5 cities — Cape Coral (8), Fort Myers (14), Naples (13), Estero (1), Fort Myers Beach (1). Most current: Cape Coral — Florida's economy is described as 'K-shaped' as of Nov. 16, 2026, with millionaire renters up and affordability down, particularly noted in Naples. These are current cited facts only; the cross-vertical read and any direction call live downstream in master.",
+        "key_metrics": [
+          {
+            "metric": "signal_structural_1",
+            "value": "Cape Coral: Florida's economy is described as 'K-shaped' as of Nov. 16, 2026, with millionaire renters up and affordability down, particularly noted in Naples.",
+            "direction": "stable",
+            "label": "Cape Coral — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
+            },
+            "suggestions": [
+              "What's driving signal structural 1?",
+              "How does signal structural 1 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "signal_structural_2",
+            "value": "Fort Myers: Lee Health, the Fort Myers-based health care system, announced a $40 million gift from Richard M. Schulze and the Richard M. Schulze Family Foundation on Nov. 18, 2026, to accelerate cancer care in Southwest Florida.",
+            "direction": "stable",
+            "label": "Fort Myers — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.naplesnews.com/story/money/companies/2026/11/18/best-buy-founder-gifts-40-million-to-lee-health-for-cancer-care/92844499007/",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Best Buy founder gifts $40 million to Lee Health for cancer care: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 75°F Mostly Cloudy\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nCOMPANIES\n# Best Buy founder gifts $40 million to Lee Health for cancer care\n[![Portrait of Laura Layden](https://www.naplesnews.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 3:56 p.m. ET\nLee Health has received a historic gift to accelerate the future of cancer care in Southwest Florida.\nThe Fort Myers-based health care system announced the $40 million gift from Richard M. Schulze and the Richard M. Schulze Family Foundation on Nov. 18.\n[](https://www.naplesnews.com/)\n[Help](https://help.naplesnews.com) [Accessibility](https://cm.naplesnews.com/accessibility/) [Sitemap](https://www.naplesnews.com\""
+            },
+            "suggestions": [
+              "What's driving signal structural 2?",
+              "How does signal structural 2 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "signal_structural_3",
+            "value": "Fort Myers: Lee County collected $57 million in tourist taxes in the fiscal year ending September 2026.",
+            "direction": "stable",
+            "label": "Fort Myers — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.news-press.com/story/money/business/local/2026/11/18/collier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes/92825278007/",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Collier tourism nears 3 million visitors; Lee collects $57M in tourist tax: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Collier County tourism nears 3 million visitor mark\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 5:05 a.m. ET\nCollier County is close to reaching a milestone of 3 million visitors a year.\nIn the fiscal year ending in September, the county saw 2,992,100 visitors, up 6.5% over the year.\nThe numbers were included in a year-end report to the county's Tourist Development Council by the county's\""
+            },
+            "suggestions": [
+              "What's driving signal structural 3?",
+              "How does signal structural 3 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "signal_structural_4",
+            "value": "Naples: A prestigious Naples children's charity named a Tampa nonprofit leader as its new CEO, as reported Nov. 17, 2026.",
+            "direction": "stable",
+            "label": "Naples — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Prestigious Naples children's charity names Tampa nonprofit leader CEO | Business Observer: \"![Spinner: White decorative](https://cdn.userway.org/widgetapp/images/spin_wh.svg)\n![](https://cdn.userway.org/widgetapp/images/body_wh.svg)\n![Spinner: White decorative](https://cdn.userway.org/widgetapp/images/spin_wh.svg)\n  * ![Alternate Text](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)\n  * Loading\n\n\n  * [Newsletters](https://marketing.businessobserverfl.com/newsletters)\n  * [Podcast](https://www.businessobserverfl.com/podcasts/corner-office/?utm_source=header&utm_medium=sitenav)\n  * [Public Notices](https://legals.businessobserverfl.com/)\n  * [Big Book](https://www.businessobserverfl.com/big-book-of-business/2026/)\n  * [40 Under 40](https://www.businessobserverfl.com/40-under-40/)\n  * [Mobile App](https://businessobserver.pressreader.com/)\n  * [Subscribe](https://marketing.businessobserverfl.com/subscribe)\n  * [Login](https://www.businessobserverfl.com/accounts/login/?next=/news/2026/nov/17/naples-childrens-foundation-ceo/)\n\n\n  * [](https://www.facebook.com/BusinessObserverFL)\n  * [](https://x.com/BizObserverFL)\n  * [](https://www.linkedin.com/company/businessobserverfl)\n  * [ ](https://www.instagram.com/businessobserverfl/)\n\n\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)](https://www.businessobserverfl.com/)\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-sticky.svg)](https://www.businessobserverfl.com/)\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)](https://www.businessobserverfl.com/)\n  * [News](https://www.businessobserverfl.com/news/all/)\n  * [Strategies](https://www.businessobserverfl.com/news/strategies/)\n  * [Entrepreneurs](https://www.businessobserverfl.com/news/entrepreneurs/)\n  * [Leadership](https://www.businessobserverfl.com/news/leadership/)\n  * [Regions](https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/)\n    * [Tampa Bay-Lakeland](https://www.businessobserverfl.com/news/tampa-bay-lakeland/)\n    * [Manatee-Sarasota](https://www.businessobserverfl.com/news/manatee-sarasota/)\n    * [Charlotte-Lee-Collier](https://www.businessobserverfl.com/news/charlotte-lee-collier/)\n    * [Florida](https://www.businessobserverfl.com/news/florida/)\n  * [Industries](https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/)\n    * [Business Support](https://www.businessobserverfl.com/news/industries/business-support/)\n    * [Commercial Real Estate](https://www.businessobserverfl.com/news/industries/commercial-real-estate/)\n    * [Residential Real Estate](https://www.businessobserverfl.com/news/industries/residential-real-estate/)\n    * [Development](https://www.businessobserverfl.com/news/industries/development/)\n    * [Finance](https://www.businessobserverfl.com/news/industries/finance/)\n    * [Food-Beverage](https://www.businessobserverfl.com/news/industries/food-\""
+            },
+            "suggestions": [
+              "What's driving signal structural 4?",
+              "How does signal structural 4 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "signal_structural_5",
+            "value": "Naples: New members bringing broader county views were added to the Naples Airport board, as reported by Gulfshore Business.",
+            "direction": "stable",
+            "label": "Naples — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "New members bring county views to Naples Airport board | News | gulfshorebusiness.com: \"[Skip to main content](https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html#main-page-container)\nYou have permission to edit this article.\n[ Edit](https://www.gulfshorebusiness.com/tncms/admin/editorial-asset/?edit=a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d) Close\n[![site-logo](https://bloximages.chicago2.vip.townnews.com/gulfshorebusiness.com/content/tncms/custom/image/d93231a5-1f68-4d46-b56f-f961242f84a3.png?resize=200%2C53)](https://www.gulfshorebusiness.com/)\n  * [ Facebook ](https://www.facebook.com/GulfshoreBusiness/)\n  * [ LinkedIn ](https://www.linkedin.com/company/gulfshore-business-magazine)\n  * [ Instagram ](https://www.instagram.com/gulfshorebusiness)\n\n\nSite search Search\n  * [ Sign Up ](https://www.gulfshorebusiness.com/users/signup/?referer_url=https%3A%2F%2Fwww.gulfshorebusiness.com%2Fnews%2Fnaples-airport-board-embraces-broader-county-perspective-now%2Farticle_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n  * [ Log In ](https://www.gulfshorebusiness.com/users/login/?referer_url=https%3A%2F%2Fwww.gulfshorebusiness.com%2Fnews%2Fnaples-airport-board-embraces-broader-county-perspective-now%2Farticle_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n\n\n  * [ Dashboard ](https://www.gulfshorebusiness.com/users/admin/)\n  * Logout \n\n\n  *     * My Account\n    * [ Dashboard](https://www.gulfshorebusiness.com/users/admin/)\n    * [ Profile](https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n    * [ Saved items](https://www.gulfshorebusiness.com/users/admin/list/)\n    * Logout \n\n\n[Home](https://www.gulfshorebusiness.com/)\n  * [About Us](https://www.gulfshorebusiness.com/site/about.html)\n  * [Contact Us](https://www.gulfshorebusiness.com/site/contact.html)\n  * [Advertise](https://www.gulfshorebusiness.com/site/advertise.html)\n  * [Terms of Use](https://www.gulfshorebusiness.com/site/terms.html)\n  * [Privacy Policy](https://www.gulfshorebusiness.com/site/privacy.html)\n  * [Employment](https://gulfshorelife.applytojob.com/apply)\n\n\n[News](https://www.gulfshorebusiness.com/news/)\n  * [Real Estate](https://www.gulfshorebusiness.com/real_estate)\n  * [Development](https://www.gulfshorebusiness.com/development/)\n  * [Hospitality](https://www.gulfshorebusiness.com/hospitality/)\n  * [Retail](https://www.gulfshorebusiness.com/retail/)\n  * [Tourism](https://www.gulfshorebusiness.com/tourism/)\n  * [Collier County](https://www.gulfshorebusiness.com/collier/)\n  * [Charlotte County](https://www.gulfshorebusiness.com/charlotte/)\n  * [Lee County](https://www.gulfshorebusiness.com/lee/)\n  * [Nonprofit](https://www.gulfshorebusiness.com/nonprofit/)\n  * [Environment](https://www.gulfshorebusiness.com/environment/)\n  * [Innovation](https://www.gulfshorebusiness.com/innovation/)\n  * [Infrastructure](https://www.gulfshorebusiness.com/infrastructure/)\n  * [Education](https://www.gulfshorebusi\""
+            },
+            "suggestions": [
+              "What's driving signal structural 5?",
+              "How does signal structural 5 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "signal_structural_6",
+            "value": "Naples: Florida's K-shaped economy story specifically highlights Naples as a focal example of millionaire renters rising and affordability declining, published Nov. 16, 2026.",
+            "direction": "stable",
+            "label": "Naples — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
+            },
+            "suggestions": [
+              "What's driving signal structural 6?",
+              "How does signal structural 6 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "signal_structural_7",
+            "value": "Fort Myers: Fort Myers elected its first Black woman mayor in the city's 140-year history, Amber Ware, as women took over the Fort Myers city council, as reported Nov. 17, 2026.",
+            "direction": "stable",
+            "label": "Fort Myers — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
+            },
+            "suggestions": [
+              "What's driving signal structural 7?",
+              "How does signal structural 7 here compare to other SWFL areas?"
+            ]
+          },
+          {
+            "metric": "signal_structural_8",
+            "value": "Fort Myers: Southwest Florida's hospitality sector pipeline article published Nov. 16, 2026, covering hotel, resort, and re-opening projects across SWFL including Hilton, Naples, and Captiva.",
+            "direction": "stable",
+            "label": "Fort Myers — structural",
+            "variable_type": "categorical",
+            "source": {
+              "url": "https://www.naplesnews.com/story/money/2026/11/16/big-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel/92730838007/",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Big Florida hospitality expansion includes Hilton, Naples and Captiva: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 74°F Sunny\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nMONEY\n# Florida pipeline projects include hotels, resorts, re-openings and more\n[![Portrait of Phil Fernandez](https://www.naplesnews.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 5:04 a.m. ET\n[Southwest Florida](https://www.naplesnews.com/story/money/2026/10/26/florida-fighting-over-data-centers-sw-florida-building-them-lee-county-fort-myers-alico-northstar/92370794007/)'s hospitality sector continues to evolve, [with endeavors](https://www.naplesnews.com/story/money/2026/10/30/new-florida-c\""
+            },
+            "suggestions": [
+              "What's driving signal structural 8?",
+              "How does signal structural 8 here compare to other SWFL areas?"
+            ]
+          }
+        ],
+        "detail_tables": [
+          {
+            "id": "pulse_by_zip",
+            "title": "Live local news signals by ZIP",
+            "grain": "zip",
+            "columns": [
+              {
+                "id": "items",
+                "label": "Live signals"
+              },
+              {
+                "id": "latest_fact",
+                "label": "Most recent signal"
+              },
+              {
+                "id": "latest_place",
+                "label": "Named place"
+              },
+              {
+                "id": "latest_source",
+                "label": "Source"
+              }
+            ],
+            "rows": [
+              {
+                "key": "34102",
+                "label": "34102",
+                "cells": {
+                  "items": 1,
+                  "latest_fact": "M Development's lease disputes are reshaping downtown Naples (reported in Gulfshore Business).",
+                  "latest_place": "downtown Naples",
+                  "latest_source": "https://www.gulfshorebusiness.com/news/m-development-lease-battles-reshape-downtown-naples/article_a177f555-23bf-58f7-ad14-81f4bbb6f5e3.html"
+                }
+              },
+              {
+                "key": "33917",
+                "label": "33917",
+                "cells": {
+                  "items": 1,
+                  "latest_fact": "Naples City Council unanimously rejected a request for a wall-height waiver for a secretive family compound in Port Royal on Oct. 22, 2026.",
+                  "latest_place": "Port Royal",
+                  "latest_source": "https://www.naplesnews.com/story/money/business/local/2026/10/22/naples-council-rejects-wall-waiver-for-mystery-family-compound-11-foot-walls-to-protect-privacy/92365490007/"
+                }
+              }
+            ],
+            "source": {
+              "url": "https://www.swfldatagulf.com/r/source/city_pulse",
+              "fetched_at": "2026-12-21T12:02:44Z",
+              "tier": 2,
+              "citation": "Distilled, citation-backed SWFL news signals; each ZIP's items carry per-item source URLs in data_lake.city_pulse."
+            },
+            "note": "ZIPs are location-derived from each item's named place (address/landmark geocode); city-wide items carry no ZIP and are excluded here."
+          }
+        ],
+        "caveats": [
+          "29 additional live signals not surfaced here (cap 8); the full set is in data_lake.city_pulse.",
+          "Each signal is dated current-events context with a per-signal source; freshness is TTL-bounded by topic (breaking 1d → structural 90d)."
+        ],
+        "contradicts": [],
+        "confidence": 0.8,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 2,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-21T12:02:44Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "rsw-airport",
@@ -154,39 +2284,8 @@
     },
     {
       "packId": "freshness-pulse",
-      "status": "built",
-      "version": 140,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "freshness-pulse",
-        "version": 140,
-        "refined_at": "2026-12-21T04:40:24Z",
-        "expires": "2026-12-22T04:40:24Z",
-        "ttl_seconds": 86400,
-        "direction": "neutral",
-        "magnitude": 0,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "No fresh sourced snapshot available yet — the daily freshness engine has not landed a verified, in-band number carrying a real source.",
-        "key_metrics": [],
-        "detail_tables": [],
-        "caveats": [
-          "The sourced freshness layer is live but holds no verified rows yet (or every candidate was a held anomaly / unsourced number, both excluded by design)."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-21T04:40:24Z"
-        },
-        "exogenous_signals": []
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "seller-stress-swfl",
@@ -252,7 +2351,7 @@
       "packId": "active-rentals-swfl",
       "status": "missing",
       "failureClass": "transient",
-      "reason": "active-rentals-source: rental_listing_stats fetch failed — Could not query the database for the schema cache. Retrying.",
+      "reason": "active-rentals-source: rental_listing_stats fetch failed — canceling statement due to statement timeout",
       "lastGoodRefinedAt": "2026-07-11T06:32:37Z",
       "written": false
     },

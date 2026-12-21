@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v48 | Token: SWFL-7421-v48-20261126-935a8893 -->
+<!-- FRESHNESS: v49 | Token: SWFL-7421-v49-20261221-48529459 -->
 ---
 brain_id: macro-swfl
-version: 48
-refined_at: 2026-11-26T04:29:55Z
-freshness_token: SWFL-7421-v48-20261126-935a8893
+version: 49
+refined_at: 2026-12-21T12:02:29Z
+freshness_token: SWFL-7421-v49-20261221-48529459
 ttl_seconds: 2592000
 pack_hash: ceb76a3741b7
 context_type: user_saved_reference
@@ -34,25 +34,25 @@ SCOPE: Regional macro context for Southwest Florida — leaf tier of the three-t
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                                                        | verified   | expires
 s01 | macro-florida brain — https://www.swfldatagulf.com/api/b/macro-florida                                                                                                                                                                        | 2026-11-16 | 2026-12-16
-s02 | BLS Local Area Unemployment Statistics (LAUS) via data_lake.bls_laus (https://api.bls.gov/publicAPI/v2/timeseries/data/; series prefixes LAUST12, LAUCN12071, LAUCN12021; measures 03/04/05/06; monthly, not seasonally adjusted)             | 2026-11-26 | 2026-12-26
-s03 | BLS Quarterly Census of Employment and Wages via data_lake.bls_qcew (https://data.bls.gov/cew/data/api/{year}/q{qtr}/area/{fips}.json; FL state + Lee County + Collier County, all industries, all ownership codes, merge-tracked 2 quarters) | 2026-11-26 | 2026-12-26
-s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/banks/sod; branch county STCNTYBR in Lee/Collier/Hendry, every year since 1994, deposits as of June 30)                                                                 | 2026-11-26 | 2026-12-26
+s02 | BLS Local Area Unemployment Statistics (LAUS) via data_lake.bls_laus (https://api.bls.gov/publicAPI/v2/timeseries/data/; series prefixes LAUST12, LAUCN12071, LAUCN12021; measures 03/04/05/06; monthly, not seasonally adjusted)             | 2026-12-21 | 2027-01-20
+s03 | BLS Quarterly Census of Employment and Wages via data_lake.bls_qcew (https://data.bls.gov/cew/data/api/{year}/q{qtr}/area/{fips}.json; FL state + Lee County + Collier County, all industries, all ownership codes, merge-tracked 2 quarters) | 2026-12-21 | 2027-01-20
+s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/banks/sod; branch county STCNTYBR in Lee/Collier/Hendry, every year since 1994, deposits as of June 30)                                                                 | 2026-12-21 | 2027-01-20
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"laus_lee_vs_fl","fact":"Lee County unemployment rate vs FL state baseline","value":"Lee County 4.8% vs FL state baseline 4.2% (gap: +0.6pp, 2026-M09, preliminary)","src":"s02","date":"2026-11-26"},
-  {"id":"f002","topic":"laus_collier_vs_fl","fact":"Collier County unemployment rate vs FL state baseline","value":"Collier County 4.7% vs FL state baseline 4.2% (gap: +0.5pp, 2026-M09, preliminary)","src":"s02","date":"2026-11-26"},
-  {"id":"f003","topic":"laus_fl_benchmark","fact":"FL LAUS state rate (denominator benchmark for gap math)","value":"FL state LAUS 4.2% (2026-M09) — macro-florida confidence 1.00","src":"s02","date":"2026-11-26"},
-  {"id":"f004","topic":"qcew_wages","fact":"SWFL private-sector average weekly wage — 2026-Q1","value":"BLS QCEW private-sector wages, 2026-Q1: Lee County $1,230/wk; Collier County $1,429/wk","src":"s02","date":"2026-11-26"},
-  {"id":"f005","topic":"fdic_deposits","fact":"SWFL bank branch deposits — FDIC Summary of Deposits","value":"FDIC Summary of Deposits, branch deposits by county: Lee County $21,115,545,000 as of 06/30/2026 (-5.3% YoY; 162 branches, 34 banks); Collier County $19,159,773,000 as of 06/30/2026 (+1.9% YoY; 126 branches, 37 banks).","src":"s04","date":"2026-11-26"}
+  {"id":"f001","topic":"laus_lee_vs_fl","fact":"Lee County unemployment rate vs FL state baseline","value":"Lee County 4.8% vs FL state baseline 4.2% (gap: +0.6pp, 2026-M09, preliminary)","src":"s02","date":"2026-12-21"},
+  {"id":"f002","topic":"laus_collier_vs_fl","fact":"Collier County unemployment rate vs FL state baseline","value":"Collier County 4.7% vs FL state baseline 4.2% (gap: +0.5pp, 2026-M09, preliminary)","src":"s02","date":"2026-12-21"},
+  {"id":"f003","topic":"laus_fl_benchmark","fact":"FL LAUS state rate (denominator benchmark for gap math)","value":"FL state LAUS 4.2% (2026-M09) — macro-florida confidence 1.00","src":"s02","date":"2026-12-21"},
+  {"id":"f004","topic":"qcew_wages","fact":"SWFL private-sector average weekly wage — 2026-Q1","value":"BLS QCEW private-sector wages, 2026-Q1: Lee County $1,230/wk; Collier County $1,429/wk","src":"s02","date":"2026-12-21"},
+  {"id":"f005","topic":"fdic_deposits","fact":"SWFL bank branch deposits — FDIC Summary of Deposits","value":"FDIC Summary of Deposits, branch deposits by county: Lee County $21,115,545,000 as of 06/30/2026 (-5.3% YoY; 162 branches, 34 banks); Collier County $19,159,773,000 as of 06/30/2026 (+1.9% YoY; 126 branches, 37 banks).","src":"s04","date":"2026-12-21"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "macro-swfl",
-  "version": 48,
-  "refined_at": "2026-11-26T04:29:55Z",
-  "expires": "2026-12-26T04:29:55Z",
+  "version": 49,
+  "refined_at": "2026-12-21T12:02:29Z",
+  "expires": "2027-01-20T12:02:29Z",
   "ttl_seconds": 2592000,
   "direction": "neutral",
   "magnitude": 0,
@@ -70,7 +70,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "percent",
       "source": {
         "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
-        "fetched_at": "2026-11-26T04:29:53Z",
+        "fetched_at": "2026-12-21T12:02:28Z",
         "tier": 1,
         "citation": "BLS LAUS series LAUCN120710000000003, 2026-M09 = 4.8%"
       },
@@ -89,7 +89,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "percent",
       "source": {
         "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
-        "fetched_at": "2026-11-26T04:29:53Z",
+        "fetched_at": "2026-12-21T12:02:28Z",
         "tier": 1,
         "citation": "BLS LAUS series LAUCN120210000000003, 2026-M09 = 4.7%"
       },
@@ -108,7 +108,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "percent",
       "source": {
         "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
-        "fetched_at": "2026-11-26T04:29:53Z",
+        "fetched_at": "2026-12-21T12:02:28Z",
         "tier": 1,
         "citation": "BLS LAUS series LAUST120000000000003, 2026-M09 = 4.2%"
       },
@@ -127,7 +127,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "raw",
       "source": {
         "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
-        "fetched_at": "2026-11-26T04:29:53Z",
+        "fetched_at": "2026-12-21T12:02:28Z",
         "tier": 1,
         "citation": "BLS LAUS LAUCN120710000000003, YoY delta (prior-year 2026-M09 → 2026-M09) = +0pp"
       },
@@ -146,7 +146,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "currency",
       "source": {
         "url": "https://data.bls.gov/cew/data/api",
-        "fetched_at": "2026-11-26T04:29:54Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12071, 2026-Q1: avg_wkly_wage = $1,230/wk"
       },
@@ -165,7 +165,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "percent",
       "source": {
         "url": "https://data.bls.gov/cew/data/api",
-        "fetched_at": "2026-11-26T04:29:54Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12071, 2026-Q1: avg_wkly_wage YoY = +4.86%"
       },
@@ -184,7 +184,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "currency",
       "source": {
         "url": "https://data.bls.gov/cew/data/api",
-        "fetched_at": "2026-11-26T04:29:54Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12021, 2026-Q1: avg_wkly_wage = $1,429/wk"
       },
@@ -203,7 +203,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "percent",
       "source": {
         "url": "https://data.bls.gov/cew/data/api",
-        "fetched_at": "2026-11-26T04:29:54Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12021, 2026-Q1: avg_wkly_wage YoY = +10.52%"
       },
@@ -222,7 +222,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "count",
       "source": {
         "url": "https://data.bls.gov/cew/data/api",
-        "fetched_at": "2026-11-26T04:29:54Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12071, 2026-Q1: month3_emplvl = 275,732 jobs"
       },
@@ -241,7 +241,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "count",
       "source": {
         "url": "https://data.bls.gov/cew/data/api",
-        "fetched_at": "2026-11-26T04:29:54Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "BLS QCEW private-sector (own_code=5) via data_lake.bls_qcew, area_fips=12021, 2026-Q1: month3_emplvl = 161,740 jobs"
       },
@@ -260,7 +260,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "currency",
       "source": {
         "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12071%20AND%20YEAR:2026",
-        "fetched_at": "2026-11-26T04:29:55Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12071, as of 06/30/2026: $21,115,545,000 across 162 branches of 34 banks (-5.3% YoY)"
       },
@@ -279,7 +279,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "percent",
       "source": {
         "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12071%20AND%20YEAR:2026",
-        "fetched_at": "2026-11-26T04:29:55Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12071, as of 06/30/2026: $21,115,545,000 across 162 branches of 34 banks (-5.3% YoY)"
       },
@@ -298,7 +298,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "count",
       "source": {
         "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12071%20AND%20YEAR:2026",
-        "fetched_at": "2026-11-26T04:29:55Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12071, as of 06/30/2026: $21,115,545,000 across 162 branches of 34 banks (-5.3% YoY)"
       },
@@ -317,7 +317,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "currency",
       "source": {
         "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12021%20AND%20YEAR:2026",
-        "fetched_at": "2026-11-26T04:29:55Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12021, as of 06/30/2026: $19,159,773,000 across 126 branches of 37 banks (+1.9% YoY)"
       },
@@ -336,7 +336,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "percent",
       "source": {
         "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12021%20AND%20YEAR:2026",
-        "fetched_at": "2026-11-26T04:29:55Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12021, as of 06/30/2026: $19,159,773,000 across 126 branches of 37 banks (+1.9% YoY)"
       },
@@ -355,7 +355,7 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
       "display_format": "count",
       "source": {
         "url": "https://api.fdic.gov/banks/sod?filters=STCNTYBR:12021%20AND%20YEAR:2026",
-        "fetched_at": "2026-11-26T04:29:55Z",
+        "fetched_at": "2026-12-21T12:02:29Z",
         "tier": 1,
         "citation": "FDIC Summary of Deposits via data_lake.fdic_sod_county_year_v, branch county 12021, as of 06/30/2026: $19,159,773,000 across 126 branches of 37 banks (+1.9% YoY)"
       },
@@ -366,7 +366,9 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
     }
   ],
   "caveats": [
-    "BLS LAUS data for 2026-M09 is preliminary — subject to revision at next monthly release."
+    "BLS LAUS data for 2026-M09 is preliminary — subject to revision at next monthly release.",
+    "Upstream brain 'macro-florida' was stale at build time (expired 2026-12-16).",
+    "Upstream brain 'macro-florida' failed to rebuild on 2026-12-21; using last good read from 2026-11-16 (v26)."
   ],
   "contradicts": [],
   "confidence": 1,
@@ -378,14 +380,15 @@ s04 | FDIC Summary of Deposits via data_lake.fdic_sod (https://api.fdic.gov/bank
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-26T04:29:55Z"
+    "computed_at": "2026-12-21T12:02:29Z"
   },
-  "exogenous_signals": []
+  "exogenous_signals": [],
+  "degraded_inputs": []
 }
 
 --- ACTIVE PROJECTS ---
 - macro-swfl: BLS LAUS county unemployment + BLS QCEW quarterly wages + FDIC annual branch deposits live for Lee + Collier counties.
 
 --- RECENT NOTES ---
-- 2026-11-26: pack refined by the Refinery — 5 fact(s) from 4 source(s).
+- 2026-12-21: pack refined by the Refinery — 5 fact(s) from 4 source(s).
 ```
