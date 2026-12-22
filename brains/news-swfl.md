@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v30 | Token: SWFL-7421-v30-20261215-4d222764 -->
+<!-- FRESHNESS: v31 | Token: SWFL-7421-v31-20261222-701d1221 -->
 ---
 brain_id: news-swfl
-version: 30
-refined_at: 2026-12-15T04:26:25Z
-freshness_token: SWFL-7421-v30-20261215-4d222764
+version: 31
+refined_at: 2026-12-22T04:26:44Z
+freshness_token: SWFL-7421-v31-20261222-701d1221
 ttl_seconds: 604800
 pack_hash: 676f817aef22
 context_type: user_saved_reference
@@ -30,20 +30,20 @@ SCOPE: FL DBPR enforcement pulse for SWFL — weekly scrape of press releases (a
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                                                     | verified   | expires
-s01 | FL DBPR Press Releases — Florida Department of Business and Professional Regulation (Supabase dbpr_press_releases: title, published_date, topics, geographic_mentions; weekly scrape of www2.myfloridalicense.com/press-releases/)         | 2026-12-15 | 2026-12-22
-s02 | FL DBPR Public Notices — Florida Department of Business and Professional Regulation (Supabase public.dbpr_public_notices: county, violation_type, industry, response_deadline; weekly scrape of www2.myfloridalicense.com/public-notices/) | 2026-12-15 | 2026-12-22
+s01 | FL DBPR Press Releases — Florida Department of Business and Professional Regulation (Supabase dbpr_press_releases: title, published_date, topics, geographic_mentions; weekly scrape of www2.myfloridalicense.com/press-releases/)         | 2026-12-22 | 2026-12-29
+s02 | FL DBPR Public Notices — Florida Department of Business and Professional Regulation (Supabase public.dbpr_public_notices: county, violation_type, industry, response_deadline; weekly scrape of www2.myfloridalicense.com/public-notices/) | 2026-12-22 | 2026-12-29
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"dbpr_news_snapshot","fact":"DBPR enforcement pulse — latest 90 days","value":"DBPR Lee/Collier-relevant press releases (last 90 days): 1. Public notices (Lee + Collier): 6. Total enforcement records: 11.","src":"s01","date":"2026-12-15"}
+  {"id":"f001","topic":"dbpr_news_snapshot","fact":"DBPR enforcement pulse — latest 90 days","value":"DBPR Lee/Collier-relevant press releases (last 90 days): 1. Public notices (Lee + Collier): 6. Total enforcement records: 12.","src":"s01","date":"2026-12-22"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "news-swfl",
-  "version": 30,
-  "refined_at": "2026-12-15T04:26:25Z",
-  "expires": "2026-12-22T04:26:25Z",
+  "version": 31,
+  "refined_at": "2026-12-22T04:26:44Z",
+  "expires": "2026-12-29T04:26:44Z",
   "ttl_seconds": 604800,
   "direction": "neutral",
   "magnitude": 0.3,
@@ -61,7 +61,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/press-releases/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Press Releases — 1 SWFL-relevant releases in last 90 days"
       },
@@ -80,7 +80,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/press-releases/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Press Releases — 1 SWFL-relevant releases 90-180 days prior"
       },
@@ -92,16 +92,16 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
     {
       "metric": "dbpr_total_releases_90d",
       "label": "Total DBPR press releases (last 90 days, statewide)",
-      "value": 2,
+      "value": 3,
       "direction": "stable",
       "variable_type": "extensive",
       "units": "count",
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/press-releases/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
-        "citation": "FL DBPR — Press Releases — 2 total statewide releases in last 90 days"
+        "citation": "FL DBPR — Press Releases — 3 total statewide releases in last 90 days"
       },
       "suggestions": [
         "What's driving dbpr total releases 90d?",
@@ -118,7 +118,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/public-notices/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Public Notices — 0 unlicensed construction notices in last 90 days"
       },
@@ -137,7 +137,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/press-releases/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Press Releases — 1 SWFL construction-related releases in last 90 days"
       },
@@ -156,7 +156,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/public-notices/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Public Notices — 0 ABT/hospitality notices in last 90 days"
       },
@@ -175,7 +175,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/press-releases/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Press Releases — 0 SWFL ABT/hospitality-related releases in last 90 days"
       },
@@ -194,7 +194,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/public-notices/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Public Notices — 0 Lee County notices in last 90 days"
       },
@@ -213,7 +213,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
       "display_format": "raw",
       "source": {
         "url": "https://www2.myfloridalicense.com/public-notices/",
-        "fetched_at": "2026-12-15T04:26:25Z",
+        "fetched_at": "2026-12-22T04:26:44Z",
         "tier": 2,
         "citation": "FL DBPR — Public Notices — 0 Collier County notices in last 90 days"
       },
@@ -228,7 +228,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
     "Polarity: rising construction notices = bullish (recovery-driven unlicensed activity). Rising ABT notices = bearish (hospitality compliance stress).",
     "Relevance in press releases is determined by Lee/Collier geographic mentions (county or place names) — releases without an explicit place name may be undercounted.",
     "Scope is the Lee + Collier core: enforcement records attributed to other counties in the scrape (Charlotte, Sarasota, Manatee, Hendry, Monroe) are excluded from every count.",
-    "1 of 2 recent releases were statewide with no Lee/Collier geographic mention."
+    "2 of 3 recent releases were statewide with no Lee/Collier geographic mention."
   ],
   "contradicts": [],
   "confidence": 0.8,
@@ -240,7 +240,7 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-12-15T04:26:25Z"
+    "computed_at": "2026-12-22T04:26:44Z"
   },
   "exogenous_signals": [],
   "grain_boundary": {
@@ -257,5 +257,5 @@ s02 | FL DBPR Public Notices — Florida Department of Business and Professional
 - news-swfl: DBPR enforcement pulse for SWFL — press releases (SourceA, Sonnet-inferred) + public notices (SourceB, hard-parsed) feeding 9 deterministic key metrics.
 
 --- RECENT NOTES ---
-- 2026-12-15: pack refined by the Refinery — 1 fact(s) from 2 source(s).
+- 2026-12-22: pack refined by the Refinery — 1 fact(s) from 2 source(s).
 ```

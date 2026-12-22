@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v5 | Token: SWFL-7421-v5-20261122-f72293d5 -->
+<!-- FRESHNESS: v6 | Token: SWFL-7421-v6-20261222-c82977cf -->
 ---
 brain_id: tier-divergence-swfl
-version: 5
-refined_at: 2026-11-22T04:27:05Z
-freshness_token: SWFL-7421-v5-20261122-f72293d5
+version: 6
+refined_at: 2026-12-22T04:27:26Z
+freshness_token: SWFL-7421-v6-20261222-c82977cf
 ttl_seconds: 3024000
 pack_hash: bd3622145551
 context_type: user_saved_reference
@@ -30,29 +30,29 @@ SCOPE: SWFL ZIP-level luxury-vs-starter price divergence (Zillow ZHVI top-tier 0
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                                                                                                                                                                                                                                          | verified   | expires
-s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Condo): top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted; no _sm_sa tier variant is published). Latest per-ZIP spread + YoY from data_lake.tier_divergence_zip_latest (brain-input view; MAX-within-±7d YoY). Source: Zillow Research, files.zillowstatic.com. Portal: https://www.zillow.com/research/data/. | 2026-11-22 | 2026-12-27
+s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Condo): top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted; no _sm_sa tier variant is published). Latest per-ZIP spread + YoY from data_lake.tier_divergence_zip_latest (brain-input view; MAX-within-±7d YoY). Source: Zillow Research, files.zillowstatic.com. Portal: https://www.zillow.com/research/data/. | 2026-12-22 | 2027-01-26
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"corpus_overview","fact":"Zillow ZHVI tier-divergence SWFL corpus","value":"50 both-tier ZIPs through 2026-08-31. Median spread (luxury/starter) = 2.59x, median spread YoY = 1.58%, 7 ZIPs in K-shape.","src":"s01","date":"2026-11-22"}
+  {"id":"f001","topic":"corpus_overview","fact":"Zillow ZHVI tier-divergence SWFL corpus","value":"53 both-tier ZIPs through 2026-10-31. Median spread (luxury/starter) = 2.62x, median spread YoY = 1.63%, 21 ZIPs in K-shape.","src":"s01","date":"2026-12-22"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "tier-divergence-swfl",
-  "version": 5,
-  "refined_at": "2026-11-22T04:27:05Z",
-  "expires": "2026-12-27T04:27:05Z",
+  "version": 6,
+  "refined_at": "2026-12-22T04:27:26Z",
+  "expires": "2027-01-26T04:27:26Z",
   "ttl_seconds": 3024000,
   "direction": "bearish",
-  "magnitude": 0.157525360991667,
+  "magnitude": 0.162733826770731,
   "drivers": [],
   "overrides": [],
-  "conclusion": "SWFL price tiers read bearish at 2026-08-31 — luxury -0.92% YoY vs starter -3.46% YoY, a median spread of 2.59x moving 1.58% YoY. 7 of 50 ZIPs are in a K-shape (luxury holding, starter falling). Widest fractures: 34105 (10.22%, 5.5x), 33907 (10.17%, 2.6x), 33919 (7.04%, 2.8x).",
+  "conclusion": "SWFL price tiers read bearish at 2026-10-31 — luxury -0.02% YoY vs starter -2.31% YoY, a median spread of 2.62x moving 1.63% YoY. 21 of 53 ZIPs are in a K-shape (luxury holding, starter falling). Widest fractures: 34105 (9.82%, 5.6x), 33907 (9.04%, 2.6x), 33919 (6.34%, 2.8x).",
   "key_metrics": [
     {
       "metric": "tier_spread_yoy_pct_swfl",
-      "value": 1.58,
+      "value": 1.63,
       "direction": "rising",
       "label": "SWFL regional median luxury/starter spread YoY % (widening = entry market fracturing)",
       "variable_type": "intensive",
@@ -60,7 +60,7 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
       "display_format": "percent",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -71,14 +71,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_spread_ratio_swfl",
-      "value": 2.59,
+      "value": 2.62,
       "direction": "stable",
-      "label": "SWFL regional median tier spread (luxury ÷ starter, ×) at 2026-08-31",
+      "label": "SWFL regional median tier spread (luxury ÷ starter, ×) at 2026-10-31",
       "variable_type": "intensive",
       "units": "ratio",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -89,7 +89,7 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_bottom_yoy_pct_swfl",
-      "value": -3.46,
+      "value": -2.31,
       "direction": "falling",
       "label": "SWFL regional median starter-tier (bottom) ZHVI YoY %",
       "variable_type": "intensive",
@@ -97,7 +97,7 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
       "display_format": "percent",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -108,15 +108,15 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_top_yoy_pct_swfl",
-      "value": -0.92,
-      "direction": "falling",
+      "value": -0.02,
+      "direction": "stable",
       "label": "SWFL regional median luxury-tier (top) ZHVI YoY % (context; not a standalone bull signal)",
       "variable_type": "intensive",
       "units": "percent",
       "display_format": "percent",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -127,15 +127,15 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_kshape_zip_count_swfl",
-      "value": 7,
+      "value": 21,
       "direction": "stable",
-      "label": "SWFL ZIPs in K-shape (luxury ≥0 YoY, starter <0 YoY) of 50 both-tier ZIPs",
+      "label": "SWFL ZIPs in K-shape (luxury ≥0 YoY, starter <0 YoY) of 53 both-tier ZIPs",
       "variable_type": "extensive",
       "units": "count",
       "display_format": "count",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -146,15 +146,15 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_kshape_intensity_swfl",
-      "value": 14,
+      "value": 40,
       "direction": "rising",
-      "label": "K-shape intensity: 7 of 50 SWFL both-tier ZIPs with luxury holding, starter falling (14/100)",
+      "label": "K-shape intensity: 21 of 53 SWFL both-tier ZIPs with luxury holding, starter falling (40/100)",
       "variable_type": "intensive",
       "units": "percent",
       "display_format": "percent",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -165,15 +165,15 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_spread_yoy_pct_zip_34105",
-      "value": 10.22,
+      "value": 9.82,
       "direction": "rising",
-      "label": "Tier spread YoY % - ZIP 34105 (Naples), 2026-08-31",
+      "label": "Tier spread YoY % - ZIP 34105 (Naples), 2026-10-31",
       "variable_type": "intensive",
       "units": "percent",
       "display_format": "percent",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -184,14 +184,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_spread_ratio_zip_34105",
-      "value": 5.45,
+      "value": 5.56,
       "direction": "stable",
-      "label": "Tier spread (luxury ÷ starter, ×) - ZIP 34105 (Naples), 2026-08-31",
+      "label": "Tier spread (luxury ÷ starter, ×) - ZIP 34105 (Naples), 2026-10-31",
       "variable_type": "intensive",
       "units": "ratio",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -202,15 +202,15 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_spread_yoy_pct_zip_33907",
-      "value": 10.17,
+      "value": 9.04,
       "direction": "rising",
-      "label": "Tier spread YoY % - ZIP 33907 (Fort Myers), 2026-08-31",
+      "label": "Tier spread YoY % - ZIP 33907 (Fort Myers), 2026-10-31",
       "variable_type": "intensive",
       "units": "percent",
       "display_format": "percent",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -221,14 +221,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_spread_ratio_zip_33907",
-      "value": 2.64,
+      "value": 2.65,
       "direction": "stable",
-      "label": "Tier spread (luxury ÷ starter, ×) - ZIP 33907 (Fort Myers), 2026-08-31",
+      "label": "Tier spread (luxury ÷ starter, ×) - ZIP 33907 (Fort Myers), 2026-10-31",
       "variable_type": "intensive",
       "units": "ratio",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -239,15 +239,15 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_spread_yoy_pct_zip_33919",
-      "value": 7.04,
+      "value": 6.34,
       "direction": "rising",
-      "label": "Tier spread YoY % - ZIP 33919 (Fort Myers), 2026-08-31",
+      "label": "Tier spread YoY % - ZIP 33919 (Fort Myers), 2026-10-31",
       "variable_type": "intensive",
       "units": "percent",
       "display_format": "percent",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -258,14 +258,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     },
     {
       "metric": "tier_spread_ratio_zip_33919",
-      "value": 2.77,
+      "value": 2.83,
       "direction": "stable",
-      "label": "Tier spread (luxury ÷ starter, ×) - ZIP 33919 (Fort Myers), 2026-08-31",
+      "label": "Tier spread (luxury ÷ starter, ×) - ZIP 33919 (Fort Myers), 2026-10-31",
       "variable_type": "intensive",
       "units": "ratio",
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -278,7 +278,7 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
   "detail_tables": [
     {
       "id": "tier_divergence_by_zip",
-      "title": "SWFL luxury/starter tier divergence by ZIP — latest period 2026-08-31",
+      "title": "SWFL luxury/starter tier divergence by ZIP — latest period 2026-10-31",
       "grain": "zip",
       "columns": [
         {
@@ -345,13 +345,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 469343,
-            "bottom_tier_value": 142371,
-            "spread_ratio": 3.3,
-            "spread_yoy_pct": 0.63,
-            "bottom_yoy_pct": -4.13,
-            "top_yoy_pct": -3.53,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 477467,
+            "bottom_tier_value": 141090,
+            "spread_ratio": 3.36,
+            "spread_yoy_pct": 1.44,
+            "bottom_yoy_pct": -2.61,
+            "top_yoy_pct": -1.21,
             "kshape": false
           }
         },
@@ -362,13 +362,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "North Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 364158,
-            "bottom_tier_value": 131409,
-            "spread_ratio": 2.76,
-            "spread_yoy_pct": 0.86,
-            "bottom_yoy_pct": -3.18,
-            "top_yoy_pct": -2.35,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 368096,
+            "bottom_tier_value": 131383,
+            "spread_ratio": 2.79,
+            "spread_yoy_pct": 1.26,
+            "bottom_yoy_pct": -1.98,
+            "top_yoy_pct": -0.74,
             "kshape": false
           }
         },
@@ -379,14 +379,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Cape Coral",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 579159,
-            "bottom_tier_value": 220031,
-            "spread_ratio": 2.62,
-            "spread_yoy_pct": 4.29,
-            "bottom_yoy_pct": -4.55,
-            "top_yoy_pct": -0.45,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 593373,
+            "bottom_tier_value": 218026,
+            "spread_ratio": 2.7,
+            "spread_yoy_pct": 4.57,
+            "bottom_yoy_pct": -2.17,
+            "top_yoy_pct": 2.31,
+            "kshape": true
           }
         },
         {
@@ -396,13 +396,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 487038,
-            "bottom_tier_value": 174645,
-            "spread_ratio": 2.78,
-            "spread_yoy_pct": 3.09,
-            "bottom_yoy_pct": -4.48,
-            "top_yoy_pct": -1.53,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 488669,
+            "bottom_tier_value": 171414,
+            "spread_ratio": 2.83,
+            "spread_yoy_pct": 3.03,
+            "bottom_yoy_pct": -3.94,
+            "top_yoy_pct": -1.03,
             "kshape": false
           }
         },
@@ -413,13 +413,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 324222,
-            "bottom_tier_value": 121353,
-            "spread_ratio": 2.64,
-            "spread_yoy_pct": 10.17,
-            "bottom_yoy_pct": -12.31,
-            "top_yoy_pct": -3.39,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 326332,
+            "bottom_tier_value": 122486,
+            "spread_ratio": 2.65,
+            "spread_yoy_pct": 9.04,
+            "bottom_yoy_pct": -9.84,
+            "top_yoy_pct": -1.69,
             "kshape": false
           }
         },
@@ -430,14 +430,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 625001,
-            "bottom_tier_value": 198561,
-            "spread_ratio": 3.13,
-            "spread_yoy_pct": 5.2,
-            "bottom_yoy_pct": -5.84,
-            "top_yoy_pct": -0.94,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 627895,
+            "bottom_tier_value": 197489,
+            "spread_ratio": 3.17,
+            "spread_yoy_pct": 3.58,
+            "bottom_yoy_pct": -3.03,
+            "top_yoy_pct": 0.44,
+            "kshape": true
           }
         },
         {
@@ -447,13 +447,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Cape Coral",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 360060,
-            "bottom_tier_value": 236512,
-            "spread_ratio": 1.52,
-            "spread_yoy_pct": 0.53,
-            "bottom_yoy_pct": -3.84,
-            "top_yoy_pct": -3.33,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 361810,
+            "bottom_tier_value": 234146,
+            "spread_ratio": 1.54,
+            "spread_yoy_pct": 0.6,
+            "bottom_yoy_pct": -2.72,
+            "top_yoy_pct": -2.13,
             "kshape": false
           }
         },
@@ -464,14 +464,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 656325,
-            "bottom_tier_value": 236814,
-            "spread_ratio": 2.76,
-            "spread_yoy_pct": 3.91,
-            "bottom_yoy_pct": -4.04,
-            "top_yoy_pct": -0.28,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 656233,
+            "bottom_tier_value": 235409,
+            "spread_ratio": 2.78,
+            "spread_yoy_pct": 3.24,
+            "bottom_yoy_pct": -2.39,
+            "top_yoy_pct": 0.77,
+            "kshape": true
           }
         },
         {
@@ -481,14 +481,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 756175,
-            "bottom_tier_value": 297259,
-            "spread_ratio": 2.54,
-            "spread_yoy_pct": 2.32,
-            "bottom_yoy_pct": -2.83,
-            "top_yoy_pct": -0.57,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 764189,
+            "bottom_tier_value": 298684,
+            "spread_ratio": 2.55,
+            "spread_yoy_pct": 2.4,
+            "bottom_yoy_pct": -1.4,
+            "top_yoy_pct": 0.96,
+            "kshape": true
           }
         },
         {
@@ -498,14 +498,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Cape Coral",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 711074,
-            "bottom_tier_value": 290699,
-            "spread_ratio": 2.44,
-            "spread_yoy_pct": 1.92,
-            "bottom_yoy_pct": -2.07,
-            "top_yoy_pct": -0.19,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 723662,
+            "bottom_tier_value": 289020,
+            "spread_ratio": 2.49,
+            "spread_yoy_pct": 2.86,
+            "bottom_yoy_pct": -0.87,
+            "top_yoy_pct": 1.97,
+            "kshape": true
           }
         },
         {
@@ -515,13 +515,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 327924,
-            "bottom_tier_value": 138020,
-            "spread_ratio": 2.36,
-            "spread_yoy_pct": 1.62,
-            "bottom_yoy_pct": -6.07,
-            "top_yoy_pct": -4.54,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 327544,
+            "bottom_tier_value": 135239,
+            "spread_ratio": 2.41,
+            "spread_yoy_pct": 1.33,
+            "bottom_yoy_pct": -4.75,
+            "top_yoy_pct": -3.48,
             "kshape": false
           }
         },
@@ -532,14 +532,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "North Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 435097,
-            "bottom_tier_value": 173010,
-            "spread_ratio": 2.51,
-            "spread_yoy_pct": 2.84,
-            "bottom_yoy_pct": -3.51,
-            "top_yoy_pct": -0.77,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 438902,
+            "bottom_tier_value": 171027,
+            "spread_ratio": 2.55,
+            "spread_yoy_pct": 2.93,
+            "bottom_yoy_pct": -2.52,
+            "top_yoy_pct": 0.33,
+            "kshape": true
           }
         },
         {
@@ -549,14 +549,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 431031,
-            "bottom_tier_value": 154722,
-            "spread_ratio": 2.77,
-            "spread_yoy_pct": 7.04,
-            "bottom_yoy_pct": -9.05,
-            "top_yoy_pct": -2.64,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 437104,
+            "bottom_tier_value": 153433,
+            "spread_ratio": 2.83,
+            "spread_yoy_pct": 6.34,
+            "bottom_yoy_pct": -5.89,
+            "top_yoy_pct": 0.08,
+            "kshape": true
           }
         },
         {
@@ -566,13 +566,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Alva",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 593425,
-            "bottom_tier_value": 278718,
-            "spread_ratio": 2.12,
-            "spread_yoy_pct": 1.49,
-            "bottom_yoy_pct": -2.75,
-            "top_yoy_pct": -1.31,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 592526,
+            "bottom_tier_value": 275997,
+            "spread_ratio": 2.14,
+            "spread_yoy_pct": 0.99,
+            "bottom_yoy_pct": -1.63,
+            "top_yoy_pct": -0.66,
             "kshape": false
           }
         },
@@ -583,13 +583,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Boca Grande",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 5045299,
-            "bottom_tier_value": 1074072,
-            "spread_ratio": 4.69,
-            "spread_yoy_pct": -0.94,
-            "bottom_yoy_pct": -3.7,
-            "top_yoy_pct": -4.61,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 4968487,
+            "bottom_tier_value": 1058523,
+            "spread_ratio": 4.7,
+            "spread_yoy_pct": -0.52,
+            "bottom_yoy_pct": -3.21,
+            "top_yoy_pct": -3.71,
             "kshape": false
           }
         },
@@ -600,14 +600,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Bokeelia",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 590818,
-            "bottom_tier_value": 241816,
-            "spread_ratio": 2.44,
-            "spread_yoy_pct": 0.87,
-            "bottom_yoy_pct": -1.72,
-            "top_yoy_pct": -0.87,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 594811,
+            "bottom_tier_value": 239852,
+            "spread_ratio": 2.47,
+            "spread_yoy_pct": 0.95,
+            "bottom_yoy_pct": -0.52,
+            "top_yoy_pct": 0.42,
+            "kshape": true
           }
         },
         {
@@ -617,13 +617,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Captiva",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 2505631,
-            "bottom_tier_value": 553905,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 2445594,
+            "bottom_tier_value": 539580,
             "spread_ratio": 4.54,
-            "spread_yoy_pct": -8.73,
-            "bottom_yoy_pct": 3.6,
-            "top_yoy_pct": -5.44,
+            "spread_yoy_pct": -8.24,
+            "bottom_yoy_pct": 3.45,
+            "top_yoy_pct": -5.07,
             "kshape": false
           }
         },
@@ -634,14 +634,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Estero",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 739052,
-            "bottom_tier_value": 304264,
-            "spread_ratio": 2.41,
-            "spread_yoy_pct": 3.45,
-            "bottom_yoy_pct": -4.5,
-            "top_yoy_pct": -1.2,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 741326,
+            "bottom_tier_value": 305068,
+            "spread_ratio": 2.42,
+            "spread_yoy_pct": 2.94,
+            "bottom_yoy_pct": -2.59,
+            "top_yoy_pct": 0.27,
+            "kshape": true
           }
         },
         {
@@ -651,13 +651,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers Beach",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 874345,
-            "bottom_tier_value": 319207,
-            "spread_ratio": 2.73,
-            "spread_yoy_pct": 1.53,
-            "bottom_yoy_pct": -0.74,
-            "top_yoy_pct": 0.78,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 889033,
+            "bottom_tier_value": 317512,
+            "spread_ratio": 2.78,
+            "spread_yoy_pct": 4.52,
+            "bottom_yoy_pct": -2.27,
+            "top_yoy_pct": 2.15,
             "kshape": true
           }
         },
@@ -668,13 +668,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Lehigh Acres",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 304432,
-            "bottom_tier_value": 167526,
-            "spread_ratio": 1.81,
-            "spread_yoy_pct": 1.24,
-            "bottom_yoy_pct": -7.09,
-            "top_yoy_pct": -5.94,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 303035,
+            "bottom_tier_value": 164405,
+            "spread_ratio": 1.83,
+            "spread_yoy_pct": 1.63,
+            "bottom_yoy_pct": -6.85,
+            "top_yoy_pct": -5.33,
             "kshape": false
           }
         },
@@ -685,13 +685,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Saint James City",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 698060,
-            "bottom_tier_value": 272184,
-            "spread_ratio": 2.57,
-            "spread_yoy_pct": -2.81,
-            "bottom_yoy_pct": 5.33,
-            "top_yoy_pct": 2.37,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 707230,
+            "bottom_tier_value": 269186,
+            "spread_ratio": 2.62,
+            "spread_yoy_pct": -1.85,
+            "bottom_yoy_pct": 6.62,
+            "top_yoy_pct": 4.64,
             "kshape": false
           }
         },
@@ -702,13 +702,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Sanibel",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1354211,
-            "bottom_tier_value": 503624,
-            "spread_ratio": 2.69,
-            "spread_yoy_pct": -5.02,
-            "bottom_yoy_pct": 3.63,
-            "top_yoy_pct": -1.57,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1363721,
+            "bottom_tier_value": 502881,
+            "spread_ratio": 2.7,
+            "spread_yoy_pct": -3.74,
+            "bottom_yoy_pct": 3.36,
+            "top_yoy_pct": -0.51,
             "kshape": false
           }
         },
@@ -719,14 +719,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 511492,
-            "bottom_tier_value": 222623,
-            "spread_ratio": 2.29,
-            "spread_yoy_pct": 4.47,
-            "bottom_yoy_pct": -4.92,
-            "top_yoy_pct": -0.67,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 515350,
+            "bottom_tier_value": 219883,
+            "spread_ratio": 2.33,
+            "spread_yoy_pct": 3.9,
+            "bottom_yoy_pct": -3.21,
+            "top_yoy_pct": 0.57,
+            "kshape": true
           }
         },
         {
@@ -736,13 +736,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Fort Myers",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 470220,
-            "bottom_tier_value": 283023,
-            "spread_ratio": 1.65,
-            "spread_yoy_pct": 1.3,
-            "bottom_yoy_pct": -4.01,
-            "top_yoy_pct": -2.75,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 469619,
+            "bottom_tier_value": 280729,
+            "spread_ratio": 1.66,
+            "spread_yoy_pct": 1.75,
+            "bottom_yoy_pct": -3.22,
+            "top_yoy_pct": -1.53,
             "kshape": false
           }
         },
@@ -753,13 +753,30 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Lehigh Acres",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 329739,
-            "bottom_tier_value": 245095,
-            "spread_ratio": 1.35,
-            "spread_yoy_pct": -2.79,
-            "bottom_yoy_pct": -4.44,
-            "top_yoy_pct": -7.11,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 330278,
+            "bottom_tier_value": 242691,
+            "spread_ratio": 1.36,
+            "spread_yoy_pct": -2.54,
+            "bottom_yoy_pct": -3.24,
+            "top_yoy_pct": -5.7,
+            "kshape": false
+          }
+        },
+        {
+          "key": "33972",
+          "label": "33972",
+          "cells": {
+            "metro": "Cape Coral-Fort Myers, FL",
+            "county_name": "Lee County",
+            "city": "Lehigh Acres",
+            "latest_period": "2026-10-31",
+            "top_tier_value": 371828,
+            "bottom_tier_value": 253702,
+            "spread_ratio": 1.46,
+            "spread_yoy_pct": -1.26,
+            "bottom_yoy_pct": -3,
+            "top_yoy_pct": -4.22,
             "kshape": false
           }
         },
@@ -770,13 +787,30 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Lehigh Acres",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 354469,
-            "bottom_tier_value": 243356,
-            "spread_ratio": 1.47,
-            "spread_yoy_pct": -8.21,
-            "bottom_yoy_pct": -2.2,
-            "top_yoy_pct": -10.23,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 351157,
+            "bottom_tier_value": 236966,
+            "spread_ratio": 1.5,
+            "spread_yoy_pct": -9.5,
+            "bottom_yoy_pct": 0.42,
+            "top_yoy_pct": -9.12,
+            "kshape": false
+          }
+        },
+        {
+          "key": "33974",
+          "label": "33974",
+          "cells": {
+            "metro": "Cape Coral-Fort Myers, FL",
+            "county_name": "Lee County",
+            "city": "Lehigh Acres",
+            "latest_period": "2026-10-31",
+            "top_tier_value": 327920,
+            "bottom_tier_value": 245086,
+            "spread_ratio": 1.34,
+            "spread_yoy_pct": -2.29,
+            "bottom_yoy_pct": -4.14,
+            "top_yoy_pct": -6.34,
             "kshape": false
           }
         },
@@ -787,13 +821,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Lehigh Acres",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 326580,
-            "bottom_tier_value": 241302,
-            "spread_ratio": 1.35,
-            "spread_yoy_pct": 0.1,
-            "bottom_yoy_pct": -6,
-            "top_yoy_pct": -5.91,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 326349,
+            "bottom_tier_value": 240206,
+            "spread_ratio": 1.36,
+            "spread_yoy_pct": -0.73,
+            "bottom_yoy_pct": -4.74,
+            "top_yoy_pct": -5.43,
             "kshape": false
           }
         },
@@ -804,13 +838,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Cape Coral",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 437378,
-            "bottom_tier_value": 252887,
-            "spread_ratio": 1.73,
-            "spread_yoy_pct": 0.01,
-            "bottom_yoy_pct": -1.79,
-            "top_yoy_pct": -1.78,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 440658,
+            "bottom_tier_value": 251083,
+            "spread_ratio": 1.75,
+            "spread_yoy_pct": 0.52,
+            "bottom_yoy_pct": -0.65,
+            "top_yoy_pct": -0.13,
             "kshape": false
           }
         },
@@ -821,14 +855,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Cape Coral",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 499191,
-            "bottom_tier_value": 289434,
-            "spread_ratio": 1.72,
-            "spread_yoy_pct": 1.33,
-            "bottom_yoy_pct": -1.98,
-            "top_yoy_pct": -0.68,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 502594,
+            "bottom_tier_value": 288147,
+            "spread_ratio": 1.74,
+            "spread_yoy_pct": 1.62,
+            "bottom_yoy_pct": -0.79,
+            "top_yoy_pct": 0.82,
+            "kshape": true
           }
         },
         {
@@ -838,13 +872,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Cape Coral",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 449923,
-            "bottom_tier_value": 272753,
-            "spread_ratio": 1.65,
-            "spread_yoy_pct": 1.06,
-            "bottom_yoy_pct": -3.86,
-            "top_yoy_pct": -2.85,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 454798,
+            "bottom_tier_value": 272249,
+            "spread_ratio": 1.67,
+            "spread_yoy_pct": 1.45,
+            "bottom_yoy_pct": -2.49,
+            "top_yoy_pct": -1.07,
             "kshape": false
           }
         },
@@ -855,13 +889,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 5418196,
-            "bottom_tier_value": 463094,
-            "spread_ratio": 11.66,
-            "spread_yoy_pct": 1.67,
-            "bottom_yoy_pct": 0.64,
-            "top_yoy_pct": 2.32,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 5493679,
+            "bottom_tier_value": 456281,
+            "spread_ratio": 11.98,
+            "spread_yoy_pct": 0.99,
+            "bottom_yoy_pct": 1.9,
+            "top_yoy_pct": 2.91,
             "kshape": false
           }
         },
@@ -872,13 +906,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 2908472,
-            "bottom_tier_value": 435754,
-            "spread_ratio": 6.69,
-            "spread_yoy_pct": -1.95,
-            "bottom_yoy_pct": 1.33,
-            "top_yoy_pct": -0.64,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 2929988,
+            "bottom_tier_value": 439080,
+            "spread_ratio": 6.67,
+            "spread_yoy_pct": -2.35,
+            "bottom_yoy_pct": 2.15,
+            "top_yoy_pct": -0.25,
             "kshape": false
           }
         },
@@ -889,13 +923,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 589884,
-            "bottom_tier_value": 244718,
-            "spread_ratio": 2.4,
-            "spread_yoy_pct": 2.66,
-            "bottom_yoy_pct": -2.43,
-            "top_yoy_pct": 0.16,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 590964,
+            "bottom_tier_value": 242995,
+            "spread_ratio": 2.42,
+            "spread_yoy_pct": 2.52,
+            "bottom_yoy_pct": -1.57,
+            "top_yoy_pct": 0.91,
             "kshape": true
           }
         },
@@ -906,13 +940,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1304815,
-            "bottom_tier_value": 236808,
-            "spread_ratio": 5.45,
-            "spread_yoy_pct": 10.22,
-            "bottom_yoy_pct": -6.74,
-            "top_yoy_pct": 2.79,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1323149,
+            "bottom_tier_value": 236210,
+            "spread_ratio": 5.56,
+            "spread_yoy_pct": 9.82,
+            "bottom_yoy_pct": -5.52,
+            "top_yoy_pct": 3.76,
             "kshape": true
           }
         },
@@ -923,13 +957,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 2717710,
-            "bottom_tier_value": 566135,
-            "spread_ratio": 4.79,
-            "spread_yoy_pct": 0.88,
-            "bottom_yoy_pct": 0.81,
-            "top_yoy_pct": 1.7,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 2735557,
+            "bottom_tier_value": 568179,
+            "spread_ratio": 4.8,
+            "spread_yoy_pct": 0.92,
+            "bottom_yoy_pct": 1.87,
+            "top_yoy_pct": 2.81,
             "kshape": false
           }
         },
@@ -940,13 +974,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1194943,
-            "bottom_tier_value": 325384,
-            "spread_ratio": 3.66,
-            "spread_yoy_pct": 5.68,
-            "bottom_yoy_pct": -3.13,
-            "top_yoy_pct": 2.37,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1209519,
+            "bottom_tier_value": 325143,
+            "spread_ratio": 3.7,
+            "spread_yoy_pct": 5.38,
+            "bottom_yoy_pct": -1.9,
+            "top_yoy_pct": 3.38,
             "kshape": true
           }
         },
@@ -957,13 +991,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1646303,
-            "bottom_tier_value": 318706,
-            "spread_ratio": 5.14,
-            "spread_yoy_pct": 5.74,
-            "bottom_yoy_pct": -5.18,
-            "top_yoy_pct": 0.27,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1662028,
+            "bottom_tier_value": 320872,
+            "spread_ratio": 5.17,
+            "spread_yoy_pct": 4.65,
+            "bottom_yoy_pct": -3.1,
+            "top_yoy_pct": 1.41,
             "kshape": true
           }
         },
@@ -974,14 +1008,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 576125,
-            "bottom_tier_value": 222277,
-            "spread_ratio": 2.58,
-            "spread_yoy_pct": 4.53,
-            "bottom_yoy_pct": -5.14,
-            "top_yoy_pct": -0.85,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 580100,
+            "bottom_tier_value": 220670,
+            "spread_ratio": 2.62,
+            "spread_yoy_pct": 4.07,
+            "bottom_yoy_pct": -3.44,
+            "top_yoy_pct": 0.5,
+            "kshape": true
           }
         },
         {
@@ -991,14 +1025,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1107119,
-            "bottom_tier_value": 285690,
-            "spread_ratio": 3.86,
-            "spread_yoy_pct": 5.01,
-            "bottom_yoy_pct": -4.98,
-            "top_yoy_pct": -0.22,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1117161,
+            "bottom_tier_value": 286211,
+            "spread_ratio": 3.89,
+            "spread_yoy_pct": 4.94,
+            "bottom_yoy_pct": -3.49,
+            "top_yoy_pct": 1.28,
+            "kshape": true
           }
         },
         {
@@ -1008,14 +1042,14 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 931694,
-            "bottom_tier_value": 266797,
-            "spread_ratio": 3.48,
-            "spread_yoy_pct": 2.95,
-            "bottom_yoy_pct": -3.75,
-            "top_yoy_pct": -0.91,
-            "kshape": false
+            "latest_period": "2026-10-31",
+            "top_tier_value": 941440,
+            "bottom_tier_value": 268209,
+            "spread_ratio": 3.5,
+            "spread_yoy_pct": 3.38,
+            "bottom_yoy_pct": -2.77,
+            "top_yoy_pct": 0.51,
+            "kshape": true
           }
         },
         {
@@ -1025,13 +1059,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 619700,
-            "bottom_tier_value": 295294,
-            "spread_ratio": 2.1,
-            "spread_yoy_pct": 2.7,
-            "bottom_yoy_pct": -4.23,
-            "top_yoy_pct": -1.64,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 617922,
+            "bottom_tier_value": 296149,
+            "spread_ratio": 2.09,
+            "spread_yoy_pct": 1.88,
+            "bottom_yoy_pct": -2.67,
+            "top_yoy_pct": -0.84,
             "kshape": false
           }
         },
@@ -1042,13 +1076,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 785008,
-            "bottom_tier_value": 446546,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 781030,
+            "bottom_tier_value": 443679,
             "spread_ratio": 1.76,
-            "spread_yoy_pct": -0.79,
-            "bottom_yoy_pct": 0.13,
-            "top_yoy_pct": -0.66,
+            "spread_yoy_pct": -0.28,
+            "bottom_yoy_pct": -0.02,
+            "top_yoy_pct": -0.3,
             "kshape": false
           }
         },
@@ -1059,13 +1093,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1320021,
-            "bottom_tier_value": 381663,
-            "spread_ratio": 3.45,
-            "spread_yoy_pct": 4.34,
-            "bottom_yoy_pct": -3.45,
-            "top_yoy_pct": 0.74,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1324809,
+            "bottom_tier_value": 382333,
+            "spread_ratio": 3.46,
+            "spread_yoy_pct": 4.26,
+            "bottom_yoy_pct": -2.34,
+            "top_yoy_pct": 1.83,
             "kshape": true
           }
         },
@@ -1076,13 +1110,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 869682,
-            "bottom_tier_value": 423222,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 874967,
+            "bottom_tier_value": 423643,
             "spread_ratio": 2.06,
-            "spread_yoy_pct": 0.17,
-            "bottom_yoy_pct": -1.6,
-            "top_yoy_pct": -1.44,
+            "spread_yoy_pct": 0.53,
+            "bottom_yoy_pct": -0.85,
+            "top_yoy_pct": -0.33,
             "kshape": false
           }
         },
@@ -1093,13 +1127,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Bonita Springs",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1561247,
-            "bottom_tier_value": 346819,
-            "spread_ratio": 4.49,
-            "spread_yoy_pct": 2.16,
-            "bottom_yoy_pct": -3.48,
-            "top_yoy_pct": -1.39,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1567419,
+            "bottom_tier_value": 347664,
+            "spread_ratio": 4.5,
+            "spread_yoy_pct": 1.68,
+            "bottom_yoy_pct": -1.68,
+            "top_yoy_pct": -0.02,
             "kshape": false
           }
         },
@@ -1110,13 +1144,30 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Cape Coral-Fort Myers, FL",
             "county_name": "Lee County",
             "city": "Bonita Springs",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 788795,
-            "bottom_tier_value": 303117,
-            "spread_ratio": 2.59,
-            "spread_yoy_pct": 1.78,
-            "bottom_yoy_pct": -2.4,
-            "top_yoy_pct": -0.66,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 794963,
+            "bottom_tier_value": 302813,
+            "spread_ratio": 2.61,
+            "spread_yoy_pct": 2.21,
+            "bottom_yoy_pct": -1.01,
+            "top_yoy_pct": 1.17,
+            "kshape": true
+          }
+        },
+        {
+          "key": "34138",
+          "label": "34138",
+          "cells": {
+            "metro": "Naples-Marco Island, FL",
+            "county_name": "Collier County",
+            "city": "Chokoloskee",
+            "latest_period": "2026-10-31",
+            "top_tier_value": 486513,
+            "bottom_tier_value": 169518,
+            "spread_ratio": 2.85,
+            "spread_yoy_pct": null,
+            "bottom_yoy_pct": null,
+            "top_yoy_pct": -2.74,
             "kshape": false
           }
         },
@@ -1127,13 +1178,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Everglades",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 485796,
-            "bottom_tier_value": 160134,
-            "spread_ratio": 3.05,
-            "spread_yoy_pct": -5.06,
-            "bottom_yoy_pct": 5.68,
-            "top_yoy_pct": 0.32,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 476567,
+            "bottom_tier_value": 152145,
+            "spread_ratio": 3.12,
+            "spread_yoy_pct": -4.94,
+            "bottom_yoy_pct": 5.27,
+            "top_yoy_pct": 0.06,
             "kshape": false
           }
         },
@@ -1144,13 +1195,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Naples",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 907267,
-            "bottom_tier_value": 365634,
-            "spread_ratio": 2.49,
-            "spread_yoy_pct": -1.55,
-            "bottom_yoy_pct": -0.87,
-            "top_yoy_pct": -2.41,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 883285,
+            "bottom_tier_value": 363357,
+            "spread_ratio": 2.45,
+            "spread_yoy_pct": -2.32,
+            "bottom_yoy_pct": -0.42,
+            "top_yoy_pct": -2.73,
             "kshape": false
           }
         },
@@ -1161,13 +1212,13 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Immokalee",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 517265,
-            "bottom_tier_value": 236825,
-            "spread_ratio": 2.19,
-            "spread_yoy_pct": -4.73,
-            "bottom_yoy_pct": 1.26,
-            "top_yoy_pct": -3.54,
+            "latest_period": "2026-10-31",
+            "top_tier_value": 518371,
+            "bottom_tier_value": 233788,
+            "spread_ratio": 2.21,
+            "spread_yoy_pct": -3.59,
+            "bottom_yoy_pct": 0.52,
+            "top_yoy_pct": -3.09,
             "kshape": false
           }
         },
@@ -1178,20 +1229,20 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
             "metro": "Naples-Marco Island, FL",
             "county_name": "Collier County",
             "city": "Marco Island",
-            "latest_period": "2026-08-31",
-            "top_tier_value": 1856244,
-            "bottom_tier_value": 431440,
-            "spread_ratio": 4.29,
-            "spread_yoy_pct": 2.75,
-            "bottom_yoy_pct": -0.25,
-            "top_yoy_pct": 2.49,
-            "kshape": true
+            "latest_period": "2026-10-31",
+            "top_tier_value": 1887359,
+            "bottom_tier_value": 433876,
+            "spread_ratio": 4.33,
+            "spread_yoy_pct": 3.31,
+            "bottom_yoy_pct": 0.28,
+            "top_yoy_pct": 3.6,
+            "kshape": false
           }
         }
       ],
       "source": {
         "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.67_1.0_month.csv",
-        "fetched_at": "2026-11-22T04:26:58Z",
+        "fetched_at": "2026-12-22T04:27:18Z",
         "tier": 3,
         "citation": "Zillow ZHVI tier split, ZIP-level all-homes: top-tier (0.67-1.0, luxury) vs bottom-tier (0.0-0.33, starter), RAW (not seasonally adjusted). Source: Zillow Research (files.zillowstatic.com); Tier 2 cache: data_lake.tier_divergence_zip_latest."
       },
@@ -1202,7 +1253,8 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
     "Tier spread widening / starter tier softening — the entry market is fracturing relative to luxury.",
     "Zillow publishes the top/bottom ZHVI tiers RAW only (no seasonally-adjusted variant); the spread LEVEL is a 3-month trailing average to tame that noise, while the YoY signals use raw monthly values (YoY already cancels seasonality).",
     "~50% of SWFL buyers (≈70% for condos) pay cash and insulate the luxury tier — a holding or rising top tier is part of the K-shape, not a bullish signal on its own.",
-    "Covers 50 SWFL ZIPs holding BOTH a starter and a luxury tier; ZIPs lacking one tier are excluded from the divergence."
+    "Covers 53 SWFL ZIPs holding BOTH a starter and a luxury tier; ZIPs lacking one tier are excluded from the divergence.",
+    "1 of 53 ZIPs lack a 12-month look-back; YoY medians exclude them."
   ],
   "contradicts": [],
   "confidence": 0.6,
@@ -1214,7 +1266,7 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-22T04:27:05Z"
+    "computed_at": "2026-12-22T04:27:26Z"
   },
   "exogenous_signals": []
 }
@@ -1223,5 +1275,5 @@ s01 | Zillow Home Value Index (ZHVI) tier split, ZIP-level all-homes (SFR + Cond
 - tier-divergence-swfl: track the K-shaped split between SWFL's luxury and starter price tiers as the segment axis complementing seller-stress's churn axis.
 
 --- RECENT NOTES ---
-- 2026-11-22: pack refined by the Refinery — 1 fact(s) from 1 source(s).
+- 2026-12-22: pack refined by the Refinery — 1 fact(s) from 1 source(s).
 ```
