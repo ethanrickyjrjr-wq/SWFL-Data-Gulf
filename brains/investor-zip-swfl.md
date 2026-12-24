@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v9 | Token: SWFL-7421-v9-20261124-396b47ff -->
+<!-- FRESHNESS: v10 | Token: SWFL-7421-v10-20261224-90187694 -->
 ---
 brain_id: investor-zip-swfl
-version: 9
-refined_at: 2026-11-24T23:24:38Z
-freshness_token: SWFL-7421-v9-20261124-396b47ff
+version: 10
+refined_at: 2026-12-24T19:50:17Z
+freshness_token: SWFL-7421-v10-20261224-90187694
 ttl_seconds: 3024000
 pack_hash: 5209fc18deb1
 context_type: user_saved_reference
@@ -30,27 +30,27 @@ SCOPE: SWFL ZIP-level investor composite — home value (ZHVI) + long-term rent 
 
 --- CITATION TABLE ---
 id  | source                                                                       | verified   | expires
-s01 | home-values-swfl brain — https://www.swfldatagulf.com/api/b/home-values-swfl | 2026-11-24 | 2026-12-29
-s02 | rentals-swfl brain — https://www.swfldatagulf.com/api/b/rentals-swfl         | 2026-11-22 | 2026-12-27
-s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl                 | 2026-11-12 | 2026-12-12
+s01 | home-values-swfl brain — https://www.swfldatagulf.com/api/b/home-values-swfl | 2026-12-24 | 2027-01-28
+s02 | rentals-swfl brain — https://www.swfldatagulf.com/api/b/rentals-swfl         | 2026-12-21 | 2027-01-25
+s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl                 | 2026-12-12 | 2027-01-11
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"corpus_overview","fact":"SWFL per-ZIP investor composite (value + rent + flood-adjusted yield)","value":"53 ZIP cards (3 with flood overlay). Regional median gross rent yield = 7.24%.","src":"s01","date":"2026-11-24"}
+  {"id":"f001","topic":"corpus_overview","fact":"SWFL per-ZIP investor composite (value + rent + flood-adjusted yield)","value":"53 ZIP cards (3 with flood overlay). Regional median gross rent yield = 7.29%.","src":"s01","date":"2026-12-24"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "investor-zip-swfl",
-  "version": 9,
-  "refined_at": "2026-11-24T23:24:38Z",
-  "expires": "2026-12-29T23:24:38Z",
+  "version": 10,
+  "refined_at": "2026-12-24T19:50:17Z",
+  "expires": "2027-01-28T19:50:17Z",
   "ttl_seconds": 3024000,
   "direction": "neutral",
   "magnitude": 0,
   "drivers": [],
   "overrides": [],
-  "conclusion": "SWFL investor composite: 53 ZIP cards pairing home value (ZHVI) with long-term rent (ZORI) at a regional median gross rent yield of 7.24%. 3 carry the flood-adjusted cap rate — the value + rent + flood-and-NFIP-percentile read no other source pairs at ZIP grain.",
+  "conclusion": "SWFL investor composite: 53 ZIP cards pairing home value (ZHVI) with long-term rent (ZORI) at a regional median gross rent yield of 7.29%. 3 carry the flood-adjusted cap rate — the value + rent + flood-and-NFIP-percentile read no other source pairs at ZIP grain.",
   "key_metrics": [
     {
       "metric": "investor_zip_cards_covered",
@@ -62,7 +62,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "count",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -81,7 +81,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "count",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -92,7 +92,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_gross_rent_yield_pct_regional_median",
-      "value": 7.24,
+      "value": 7.29,
       "direction": "stable",
       "label": "SWFL regional median gross rent yield % (ZORI rent x 12 / ZHVI value)",
       "variable_type": "intensive",
@@ -100,7 +100,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -112,7 +112,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_flood_adj_cap_rate_pct_regional_median",
-      "value": 6.64,
+      "value": 6.62,
       "direction": "stable",
       "label": "SWFL regional median flood-adjusted cap rate % (gross yield minus flood bps), env-surfaced ZIPs",
       "variable_type": "intensive",
@@ -120,7 +120,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -131,7 +131,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_gross_rent_yield_pct_zip_33908",
-      "value": 6.64,
+      "value": 6.62,
       "direction": "stable",
       "label": "Gross rent yield % - ZIP 33908 (Fort Myers)",
       "variable_type": "intensive",
@@ -139,7 +139,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -151,7 +151,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_flood_adj_cap_rate_pct_zip_33908",
-      "value": 6.64,
+      "value": 6.62,
       "direction": "stable",
       "label": "Flood-adjusted cap rate % - ZIP 33908 (Fort Myers)",
       "variable_type": "intensive",
@@ -159,7 +159,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -170,7 +170,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_gross_rent_yield_pct_zip_33931",
-      "value": 6.7,
+      "value": 6.66,
       "direction": "stable",
       "label": "Gross rent yield % - ZIP 33931 (Fort Myers Beach)",
       "variable_type": "intensive",
@@ -178,7 +178,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -190,7 +190,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_flood_adj_cap_rate_pct_zip_33931",
-      "value": 6.1,
+      "value": 6.06,
       "direction": "stable",
       "label": "Flood-adjusted cap rate % - ZIP 33931 (Fort Myers Beach)",
       "variable_type": "intensive",
@@ -198,7 +198,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -209,7 +209,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_gross_rent_yield_pct_zip_34102",
-      "value": 8.54,
+      "value": 8.44,
       "direction": "stable",
       "label": "Gross rent yield % - ZIP 34102 (Naples)",
       "variable_type": "intensive",
@@ -217,7 +217,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -229,7 +229,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
     },
     {
       "metric": "investor_flood_adj_cap_rate_pct_zip_34102",
-      "value": 8.27,
+      "value": 8.17,
       "direction": "stable",
       "label": "Flood-adjusted cap rate % - ZIP 34102 (Naples)",
       "variable_type": "intensive",
@@ -237,7 +237,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       "display_format": "percent",
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -250,7 +250,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
   "detail_tables": [
     {
       "id": "investor_zip_card",
-      "title": "SWFL per-ZIP investor composite — value/rent 2026-09-30",
+      "title": "SWFL per-ZIP investor composite — value/rent 2026-11-30",
       "grain": "zip",
       "columns": [
         {
@@ -343,11 +343,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 256001,
-            "value_yoy_pct": -4.23,
+            "home_value_zhvi": 254233,
+            "value_yoy_pct": -2.35,
             "rent_index_latest": 1476,
             "rent_yoy_pct": -0.42,
-            "gross_rent_yield_pct": 6.92,
+            "gross_rent_yield_pct": 6.97,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -364,11 +364,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "North Fort Myers",
-            "home_value_zhvi": 224059,
-            "value_yoy_pct": -4.47,
+            "home_value_zhvi": 221755,
+            "value_yoy_pct": -3.19,
             "rent_index_latest": 1523,
             "rent_yoy_pct": -1.77,
-            "gross_rent_yield_pct": 8.16,
+            "gross_rent_yield_pct": 8.24,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -385,11 +385,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Cape Coral",
-            "home_value_zhvi": 336011,
-            "value_yoy_pct": -2.57,
+            "home_value_zhvi": 337034,
+            "value_yoy_pct": -0.59,
             "rent_index_latest": 2003,
             "rent_yoy_pct": -3.7,
-            "gross_rent_yield_pct": 7.15,
+            "gross_rent_yield_pct": 7.13,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -406,11 +406,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 279385,
-            "value_yoy_pct": -3.99,
+            "home_value_zhvi": 278339,
+            "value_yoy_pct": -3.3,
             "rent_index_latest": 1690,
             "rent_yoy_pct": 0.18,
-            "gross_rent_yield_pct": 7.26,
+            "gross_rent_yield_pct": 7.29,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -427,11 +427,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 198448,
-            "value_yoy_pct": -7.85,
+            "home_value_zhvi": 197777,
+            "value_yoy_pct": -6.28,
             "rent_index_latest": 1393,
             "rent_yoy_pct": 2.97,
-            "gross_rent_yield_pct": 8.42,
+            "gross_rent_yield_pct": 8.45,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -448,14 +448,14 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 319110,
-            "value_yoy_pct": -4.49,
+            "home_value_zhvi": 320189,
+            "value_yoy_pct": -2.8,
             "rent_index_latest": 1766,
             "rent_yoy_pct": 2.44,
-            "gross_rent_yield_pct": 6.64,
+            "gross_rent_yield_pct": 6.62,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": 0,
-            "flood_adj_cap_rate_pct": 6.64,
+            "flood_adj_cap_rate_pct": 6.62,
             "nfip_pct_rank": 94.64,
             "barrier_island_score": 0,
             "flood_aal_usd": 13530.06,
@@ -469,11 +469,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Cape Coral",
-            "home_value_zhvi": 292143,
-            "value_yoy_pct": -3.78,
+            "home_value_zhvi": 290509,
+            "value_yoy_pct": -2.65,
             "rent_index_latest": 1788,
             "rent_yoy_pct": -0.89,
-            "gross_rent_yield_pct": 7.34,
+            "gross_rent_yield_pct": 7.39,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -490,11 +490,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 375507,
-            "value_yoy_pct": -2.14,
+            "home_value_zhvi": 377105,
+            "value_yoy_pct": -0.92,
             "rent_index_latest": 1839,
             "rent_yoy_pct": -1.39,
-            "gross_rent_yield_pct": 5.88,
+            "gross_rent_yield_pct": 5.85,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -511,11 +511,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 439551,
-            "value_yoy_pct": -2.04,
+            "home_value_zhvi": 442108,
+            "value_yoy_pct": -0.75,
             "rent_index_latest": 2073,
             "rent_yoy_pct": 6.46,
-            "gross_rent_yield_pct": 5.66,
+            "gross_rent_yield_pct": 5.63,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -532,11 +532,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Cape Coral",
-            "home_value_zhvi": 420552,
-            "value_yoy_pct": -1.19,
+            "home_value_zhvi": 422131,
+            "value_yoy_pct": 0.62,
             "rent_index_latest": 1904,
             "rent_yoy_pct": -0.22,
-            "gross_rent_yield_pct": 5.43,
+            "gross_rent_yield_pct": 5.41,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -553,11 +553,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 210123,
-            "value_yoy_pct": -5.85,
+            "home_value_zhvi": 207130,
+            "value_yoy_pct": -4.7,
             "rent_index_latest": 1507,
             "rent_yoy_pct": -4.93,
-            "gross_rent_yield_pct": 8.61,
+            "gross_rent_yield_pct": 8.73,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -574,11 +574,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee, Charlotte",
             "city": "North Fort Myers",
-            "home_value_zhvi": 289347,
-            "value_yoy_pct": -1.88,
+            "home_value_zhvi": 289706,
+            "value_yoy_pct": -0.39,
             "rent_index_latest": 1952,
             "rent_yoy_pct": 1.01,
-            "gross_rent_yield_pct": 8.1,
+            "gross_rent_yield_pct": 8.09,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -595,11 +595,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 243376,
-            "value_yoy_pct": -6.69,
+            "home_value_zhvi": 241573,
+            "value_yoy_pct": -4.42,
             "rent_index_latest": 1664,
             "rent_yoy_pct": -1.64,
-            "gross_rent_yield_pct": 8.2,
+            "gross_rent_yield_pct": 8.27,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -616,11 +616,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Alva",
-            "home_value_zhvi": 380812,
-            "value_yoy_pct": -3.15,
+            "home_value_zhvi": 378151,
+            "value_yoy_pct": -2.12,
             "rent_index_latest": 2700,
             "rent_yoy_pct": null,
-            "gross_rent_yield_pct": 8.51,
+            "gross_rent_yield_pct": 8.57,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -637,8 +637,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee, Charlotte",
             "city": "Boca Grande",
-            "home_value_zhvi": 2250782,
-            "value_yoy_pct": -5.4,
+            "home_value_zhvi": 2247040,
+            "value_yoy_pct": -2.69,
             "rent_index_latest": null,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -658,8 +658,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Bokeelia",
-            "home_value_zhvi": 356616,
-            "value_yoy_pct": -2.59,
+            "home_value_zhvi": 360084,
+            "value_yoy_pct": -1.04,
             "rent_index_latest": null,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -679,8 +679,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Captiva",
-            "home_value_zhvi": 1057842,
-            "value_yoy_pct": -0.8,
+            "home_value_zhvi": 1046871,
+            "value_yoy_pct": 0.42,
             "rent_index_latest": null,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -700,11 +700,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Estero",
-            "home_value_zhvi": 472556,
-            "value_yoy_pct": -2.35,
+            "home_value_zhvi": 475068,
+            "value_yoy_pct": -0.62,
             "rent_index_latest": 2686,
             "rent_yoy_pct": 4.46,
-            "gross_rent_yield_pct": 6.82,
+            "gross_rent_yield_pct": 6.78,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -721,14 +721,14 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers Beach",
-            "home_value_zhvi": 483479,
-            "value_yoy_pct": -0.02,
+            "home_value_zhvi": 486548,
+            "value_yoy_pct": -0.33,
             "rent_index_latest": 2700,
             "rent_yoy_pct": null,
-            "gross_rent_yield_pct": 6.7,
+            "gross_rent_yield_pct": 6.66,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": 60,
-            "flood_adj_cap_rate_pct": 6.1,
+            "flood_adj_cap_rate_pct": 6.06,
             "nfip_pct_rank": 98.21,
             "barrier_island_score": 1,
             "flood_aal_usd": 38731.11,
@@ -742,11 +742,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee, Hendry",
             "city": "Lehigh Acres",
-            "home_value_zhvi": 233515,
-            "value_yoy_pct": -6.58,
+            "home_value_zhvi": 229376,
+            "value_yoy_pct": -5.89,
             "rent_index_latest": 1504,
             "rent_yoy_pct": -2.4,
-            "gross_rent_yield_pct": 7.73,
+            "gross_rent_yield_pct": 7.87,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -763,8 +763,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Saint James City",
-            "home_value_zhvi": 426662,
-            "value_yoy_pct": 2.42,
+            "home_value_zhvi": 427712,
+            "value_yoy_pct": 4.32,
             "rent_index_latest": null,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -784,8 +784,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Sanibel",
-            "home_value_zhvi": 799147,
-            "value_yoy_pct": -0.05,
+            "home_value_zhvi": 806000,
+            "value_yoy_pct": 1.19,
             "rent_index_latest": 9150,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -805,11 +805,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 333344,
-            "value_yoy_pct": -2.26,
+            "home_value_zhvi": 335485,
+            "value_yoy_pct": -0.83,
             "rent_index_latest": 1722,
             "rent_yoy_pct": -0.28,
-            "gross_rent_yield_pct": 6.2,
+            "gross_rent_yield_pct": 6.16,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -826,11 +826,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Fort Myers",
-            "home_value_zhvi": 350847,
-            "value_yoy_pct": -3.77,
+            "home_value_zhvi": 348795,
+            "value_yoy_pct": -3.12,
             "rent_index_latest": 1962,
             "rent_yoy_pct": 0.35,
-            "gross_rent_yield_pct": 6.71,
+            "gross_rent_yield_pct": 6.75,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -847,11 +847,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Lehigh Acres",
-            "home_value_zhvi": 283484,
-            "value_yoy_pct": -4.86,
+            "home_value_zhvi": 278726,
+            "value_yoy_pct": -4,
             "rent_index_latest": 1899,
             "rent_yoy_pct": -0.12,
-            "gross_rent_yield_pct": 8.04,
+            "gross_rent_yield_pct": 8.18,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -868,11 +868,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Lehigh Acres",
-            "home_value_zhvi": 310058,
-            "value_yoy_pct": -3.84,
+            "home_value_zhvi": 305876,
+            "value_yoy_pct": -3.37,
             "rent_index_latest": 1870,
             "rent_yoy_pct": -1.83,
-            "gross_rent_yield_pct": 7.24,
+            "gross_rent_yield_pct": 7.34,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -889,11 +889,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Lehigh Acres",
-            "home_value_zhvi": 279997,
-            "value_yoy_pct": -8.43,
+            "home_value_zhvi": 274334,
+            "value_yoy_pct": -7.39,
             "rent_index_latest": 1622,
             "rent_yoy_pct": -6.45,
-            "gross_rent_yield_pct": 6.95,
+            "gross_rent_yield_pct": 7.1,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -910,11 +910,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Lehigh Acres",
-            "home_value_zhvi": 284668,
-            "value_yoy_pct": -5.08,
+            "home_value_zhvi": 280736,
+            "value_yoy_pct": -4.52,
             "rent_index_latest": 1838,
             "rent_yoy_pct": -1.58,
-            "gross_rent_yield_pct": 7.75,
+            "gross_rent_yield_pct": 7.86,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -931,11 +931,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Lehigh Acres",
-            "home_value_zhvi": 281755,
-            "value_yoy_pct": -6.17,
+            "home_value_zhvi": 276805,
+            "value_yoy_pct": -5.29,
             "rent_index_latest": 1913,
             "rent_yoy_pct": 1.2,
-            "gross_rent_yield_pct": 8.15,
+            "gross_rent_yield_pct": 8.29,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -952,11 +952,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Cape Coral",
-            "home_value_zhvi": 320960,
-            "value_yoy_pct": -2.54,
+            "home_value_zhvi": 320172,
+            "value_yoy_pct": -1.24,
             "rent_index_latest": 1739,
             "rent_yoy_pct": -1.96,
-            "gross_rent_yield_pct": 6.5,
+            "gross_rent_yield_pct": 6.52,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -973,11 +973,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Cape Coral",
-            "home_value_zhvi": 357634,
-            "value_yoy_pct": -1.92,
+            "home_value_zhvi": 357545,
+            "value_yoy_pct": -0.52,
             "rent_index_latest": 1837,
             "rent_yoy_pct": 4.2,
-            "gross_rent_yield_pct": 6.16,
+            "gross_rent_yield_pct": 6.17,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -994,11 +994,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Cape Coral",
-            "home_value_zhvi": 325023,
-            "value_yoy_pct": -3.81,
+            "home_value_zhvi": 324387,
+            "value_yoy_pct": -2.5,
             "rent_index_latest": 2014,
             "rent_yoy_pct": 6.28,
-            "gross_rent_yield_pct": 7.44,
+            "gross_rent_yield_pct": 7.45,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1015,14 +1015,14 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 1286079,
-            "value_yoy_pct": 2.2,
+            "home_value_zhvi": 1301442,
+            "value_yoy_pct": 2.67,
             "rent_index_latest": 9155,
             "rent_yoy_pct": 6.37,
-            "gross_rent_yield_pct": 8.54,
+            "gross_rent_yield_pct": 8.44,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": 27.5,
-            "flood_adj_cap_rate_pct": 8.27,
+            "flood_adj_cap_rate_pct": 8.17,
             "nfip_pct_rank": 91.07,
             "barrier_island_score": 0.5,
             "flood_aal_usd": 6736.6,
@@ -1036,11 +1036,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 1100066,
-            "value_yoy_pct": -0.18,
+            "home_value_zhvi": 1095687,
+            "value_yoy_pct": 0.4,
             "rent_index_latest": 8609,
             "rent_yoy_pct": 12.45,
-            "gross_rent_yield_pct": 9.39,
+            "gross_rent_yield_pct": 9.43,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1057,11 +1057,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 349895,
-            "value_yoy_pct": -1.87,
+            "home_value_zhvi": 347927,
+            "value_yoy_pct": -0.99,
             "rent_index_latest": 2305,
             "rent_yoy_pct": 4.15,
-            "gross_rent_yield_pct": 7.91,
+            "gross_rent_yield_pct": 7.95,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1078,11 +1078,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 451999,
-            "value_yoy_pct": -1.07,
+            "home_value_zhvi": 451263,
+            "value_yoy_pct": -0.19,
             "rent_index_latest": 2175,
             "rent_yoy_pct": -0.55,
-            "gross_rent_yield_pct": 5.77,
+            "gross_rent_yield_pct": 5.78,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1099,11 +1099,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 992971,
-            "value_yoy_pct": -0.27,
+            "home_value_zhvi": 1001568,
+            "value_yoy_pct": 1.4,
             "rent_index_latest": 9387,
             "rent_yoy_pct": 0.39,
-            "gross_rent_yield_pct": 11.34,
+            "gross_rent_yield_pct": 11.25,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1120,11 +1120,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 581176,
-            "value_yoy_pct": -0.89,
+            "home_value_zhvi": 582244,
+            "value_yoy_pct": 0.34,
             "rent_index_latest": 2429,
             "rent_yoy_pct": 7.35,
-            "gross_rent_yield_pct": 5.02,
+            "gross_rent_yield_pct": 5.01,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1141,11 +1141,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier, Lee",
             "city": "Naples",
-            "home_value_zhvi": 600141,
-            "value_yoy_pct": -1.24,
+            "home_value_zhvi": 604395,
+            "value_yoy_pct": 0.23,
             "rent_index_latest": 2703,
             "rent_yoy_pct": 5.26,
-            "gross_rent_yield_pct": 5.4,
+            "gross_rent_yield_pct": 5.37,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1162,11 +1162,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 329142,
-            "value_yoy_pct": -4.09,
+            "home_value_zhvi": 328019,
+            "value_yoy_pct": -2.37,
             "rent_index_latest": 2602,
             "rent_yoy_pct": 1.13,
-            "gross_rent_yield_pct": 9.49,
+            "gross_rent_yield_pct": 9.52,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1183,11 +1183,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 498190,
-            "value_yoy_pct": -2.87,
+            "home_value_zhvi": 494603,
+            "value_yoy_pct": -1.83,
             "rent_index_latest": 3509,
             "rent_yoy_pct": 4.62,
-            "gross_rent_yield_pct": 8.45,
+            "gross_rent_yield_pct": 8.51,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1204,11 +1204,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 517842,
-            "value_yoy_pct": -1.77,
+            "home_value_zhvi": 515873,
+            "value_yoy_pct": -0.44,
             "rent_index_latest": 2474,
             "rent_yoy_pct": -1.79,
-            "gross_rent_yield_pct": 5.73,
+            "gross_rent_yield_pct": 5.75,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1225,11 +1225,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 450933,
-            "value_yoy_pct": -1.79,
+            "home_value_zhvi": 448097,
+            "value_yoy_pct": -0.86,
             "rent_index_latest": 2209,
             "rent_yoy_pct": 5.63,
-            "gross_rent_yield_pct": 5.88,
+            "gross_rent_yield_pct": 5.92,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1246,11 +1246,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 557216,
-            "value_yoy_pct": -0.73,
+            "home_value_zhvi": 555368,
+            "value_yoy_pct": -0.26,
             "rent_index_latest": 2657,
             "rent_yoy_pct": 4.38,
-            "gross_rent_yield_pct": 5.72,
+            "gross_rent_yield_pct": 5.74,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1267,11 +1267,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier, Lee",
             "city": "Naples",
-            "home_value_zhvi": 644313,
-            "value_yoy_pct": -2.28,
+            "home_value_zhvi": 647749,
+            "value_yoy_pct": -1.03,
             "rent_index_latest": 2859,
             "rent_yoy_pct": 2.52,
-            "gross_rent_yield_pct": 5.32,
+            "gross_rent_yield_pct": 5.3,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1288,11 +1288,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 546486,
-            "value_yoy_pct": -2.36,
+            "home_value_zhvi": 544190,
+            "value_yoy_pct": -1.5,
             "rent_index_latest": 2733,
             "rent_yoy_pct": 4.33,
-            "gross_rent_yield_pct": 6,
+            "gross_rent_yield_pct": 6.03,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1309,11 +1309,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee, Collier",
             "city": "Bonita Springs",
-            "home_value_zhvi": 629422,
-            "value_yoy_pct": -1.71,
+            "home_value_zhvi": 634203,
+            "value_yoy_pct": 0.11,
             "rent_index_latest": 4161,
             "rent_yoy_pct": 0.41,
-            "gross_rent_yield_pct": 7.93,
+            "gross_rent_yield_pct": 7.87,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1330,11 +1330,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Lee",
             "city": "Bonita Springs",
-            "home_value_zhvi": 456564,
-            "value_yoy_pct": -2.18,
+            "home_value_zhvi": 458729,
+            "value_yoy_pct": -0.75,
             "rent_index_latest": 2680,
             "rent_yoy_pct": 3.5,
-            "gross_rent_yield_pct": 7.04,
+            "gross_rent_yield_pct": 7.01,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1351,8 +1351,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Chokoloskee",
-            "home_value_zhvi": 309038,
-            "value_yoy_pct": -4.64,
+            "home_value_zhvi": 308798,
+            "value_yoy_pct": -3.99,
             "rent_index_latest": null,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -1372,8 +1372,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Everglades",
-            "home_value_zhvi": 295750,
-            "value_yoy_pct": 2.22,
+            "home_value_zhvi": 293177,
+            "value_yoy_pct": 2.17,
             "rent_index_latest": null,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -1393,8 +1393,8 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Naples",
-            "home_value_zhvi": 579390,
-            "value_yoy_pct": -1.28,
+            "home_value_zhvi": 582105,
+            "value_yoy_pct": -1.17,
             "rent_index_latest": null,
             "rent_yoy_pct": null,
             "gross_rent_yield_pct": null,
@@ -1414,11 +1414,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier, Hendry",
             "city": "Immokalee",
-            "home_value_zhvi": 343272,
-            "value_yoy_pct": -3.13,
+            "home_value_zhvi": 338073,
+            "value_yoy_pct": -2.47,
             "rent_index_latest": 2642,
             "rent_yoy_pct": -0.63,
-            "gross_rent_yield_pct": 9.24,
+            "gross_rent_yield_pct": 9.38,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1435,11 +1435,11 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
           "cells": {
             "county": "Collier",
             "city": "Marco Island",
-            "home_value_zhvi": 852350,
-            "value_yoy_pct": 1.2,
+            "home_value_zhvi": 863582,
+            "value_yoy_pct": 2.23,
             "rent_index_latest": 6466,
             "rent_yoy_pct": 36.65,
-            "gross_rent_yield_pct": 9.1,
+            "gross_rent_yield_pct": 8.98,
             "yield_flag": null,
             "flood_cap_rate_adj_bps": null,
             "flood_adj_cap_rate_pct": null,
@@ -1453,7 +1453,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
       ],
       "source": {
         "url": "https://www.swfldatagulf.com/api/b/investor-zip-swfl",
-        "fetched_at": "2026-11-24T23:24:38Z",
+        "fetched_at": "2026-12-24T19:50:17Z",
         "tier": 2,
         "citation": "Deterministic per-ZIP composite computed by investor-zip-swfl from three upstream brains: home value (home-values-swfl, Zillow ZHVI), long-term rent (rentals-swfl, Zillow ZORI), and flood cap-rate adjustment (env-swfl, FEMA/NFIP). Gross rent yield = rent x 12 / home value x 100; flood-adjusted cap rate = gross yield - flood_cap_rate_adj_bps / 100. ZIP scope: Lee + Collier core SWFL scope (fixtures/swfl-zip-county.json)."
       },
@@ -1475,7 +1475,7 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-11-24T23:24:38Z"
+    "computed_at": "2026-12-24T19:50:17Z"
   },
   "exogenous_signals": []
 }
@@ -1484,5 +1484,5 @@ s03 | env-swfl brain — https://www.swfldatagulf.com/api/b/env-swfl            
 - investor-zip-swfl: pair home value + rent + flood economics at ZIP grain so a SWFL investor can read a property's full yield picture no single competitor offers.
 
 --- RECENT NOTES ---
-- 2026-11-24: pack refined by the Refinery — 1 fact(s) from 3 source(s).
+- 2026-12-24: pack refined by the Refinery — 1 fact(s) from 3 source(s).
 ```
