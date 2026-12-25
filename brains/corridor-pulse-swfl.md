@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v38 | Token: SWFL-7421-v38-20261218-096d7270 -->
+<!-- FRESHNESS: v39 | Token: SWFL-7421-v39-20261225-56de0cce -->
 ---
 brain_id: corridor-pulse-swfl
-version: 38
-refined_at: 2026-12-18T04:27:03Z
-freshness_token: SWFL-7421-v38-20261218-096d7270
+version: 39
+refined_at: 2026-12-25T11:41:21Z
+freshness_token: SWFL-7421-v39-20261225-56de0cce
 ttl_seconds: 604800
 pack_hash: 9b745295cada
 context_type: user_saved_reference
@@ -30,7 +30,7 @@ SCOPE: SWFL (Lee + Collier) weekly corridor current-events pulse — dated comme
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                                                                                                                                | verified   | expires
-s01 | SWFL corridor pulse — weekly Anthropic web_search_20250305 / Firecrawl current-events facts, LLM-distilled with citation enforcement, via Supabase data_lake.city_pulse_corridors (id, corridor, topic, fact, source_url, source_title, cited_text, captured_at, expires_at, run_at); SWFL CRE corridors; topic-TTL'd | 2026-12-18 | 2026-12-25
+s01 | SWFL corridor pulse — weekly Anthropic web_search_20250305 / Firecrawl current-events facts, LLM-distilled with citation enforcement, via Supabase data_lake.city_pulse_corridors (id, corridor, topic, fact, source_url, source_title, cited_text, captured_at, expires_at, run_at); SWFL CRE corridors; topic-TTL'd | 2026-12-25 | 2027-01-01
 
 --- SAVED FACTS ---
 []
@@ -38,9 +38,9 @@ s01 | SWFL corridor pulse — weekly Anthropic web_search_20250305 / Firecrawl c
 --- OUTPUT ---
 {
   "brain_id": "corridor-pulse-swfl",
-  "version": 38,
-  "refined_at": "2026-12-18T04:27:03Z",
-  "expires": "2026-12-25T04:27:03Z",
+  "version": 39,
+  "refined_at": "2026-12-25T11:41:21Z",
+  "expires": "2027-01-01T11:41:21Z",
   "ttl_seconds": 604800,
   "direction": "neutral",
   "magnitude": 0,
@@ -61,7 +61,7 @@ s01 | SWFL corridor pulse — weekly Anthropic web_search_20250305 / Firecrawl c
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-12-18T04:27:03Z"
+    "computed_at": "2026-12-25T11:41:21Z"
   },
   "exogenous_signals": []
 }
@@ -70,5 +70,5 @@ s01 | SWFL corridor pulse — weekly Anthropic web_search_20250305 / Firecrawl c
 - corridor-pulse-swfl: weekly SWFL corridor-grain current-events reporter over data_lake.city_pulse_corridors (TTL'd, citation-backed); brain-input edge into cre-swfl.
 
 --- RECENT NOTES ---
-- 2026-12-18: pack refined by the Refinery — 0 fact(s) from 1 source(s).
+- 2026-12-25: pack refined by the Refinery — 0 fact(s) from 1 source(s).
 ```

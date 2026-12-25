@@ -1,8 +1,8 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-12-25T04:26:28.531Z",
-    "finished": "2026-12-25T04:27:04.913Z"
+    "started": "2026-12-25T11:41:20.702Z",
+    "finished": "2026-12-25T11:41:55.474Z"
   },
   "source": "live",
   "outcomes": [
@@ -23,14 +23,44 @@
     },
     {
       "packId": "corridor-pulse-swfl",
-      "status": "skipped-fresh",
-      "written": false
+      "status": "built",
+      "version": 39,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "corridor-pulse-swfl",
+        "version": 39,
+        "refined_at": "2026-12-25T11:41:21Z",
+        "expires": "2027-01-01T11:41:21Z",
+        "ttl_seconds": 604800,
+        "direction": "neutral",
+        "magnitude": 0,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "corridor-pulse-swfl: no non-expired corridor current-events signals in this build window — no live pulse to report.",
+        "key_metrics": [],
+        "caveats": [
+          "No live corridor current-events signals in this build window — either the weekly pulse has not run yet, all signals have aged past their TTL, or no tracked corridor made news this window."
+        ],
+        "contradicts": [],
+        "confidence": 0.8,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 2,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-25T11:41:21Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "cre-swfl",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiMoxnXgVN3TCUTWZVqVh\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNP8C7c2C6Bv6qYVKgo5\"}",
       "lastGoodRefinedAt": "2026-11-17T04:33:20Z",
       "written": false
     },
@@ -38,7 +68,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiMoxxFKypWwEDCbDuWpd\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNP8No3fu3X8wQfPyUh7\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -46,7 +76,7 @@
       "packId": "macro-florida",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiMoyLCvX4veseXg5b6Ez\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNP8fLhp3VMu2p27WwxW\"}",
       "lastGoodRefinedAt": "2026-11-16T04:26:25Z",
       "written": false
     },
@@ -102,8 +132,1079 @@
     },
     {
       "packId": "housing-swfl",
-      "status": "skipped-fresh",
-      "written": false
+      "status": "built",
+      "version": 20,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "housing-swfl",
+        "version": 20,
+        "refined_at": "2026-12-25T11:41:33Z",
+        "expires": "2027-01-29T11:41:33Z",
+        "ttl_seconds": 3024000,
+        "direction": "mixed",
+        "magnitude": 0.25,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "SWFL housing reads mixed (data through 2026-09-30) across 55 ZIPs — regional median sale price $424,875 (-1.4% YoY), DOM 86 days, 5.5 months of supply, 95.1% sale-to-list. Fastest-moving ZIPs: 34139 (16 days), 34116 (32 days), 33990 (51 days). Priciest ZIPs: 33921 ($3,748,898), 34102 ($2,474,273), 34141 ($1,600,000).",
+        "key_metrics": [
+          {
+            "metric": "housing_median_sale_price_swfl",
+            "value": 424875,
+            "direction": "falling",
+            "label": "SWFL regional median sale price (all property types), data through 2026-09-30 (-1.4% YoY)",
+            "variable_type": "extensive",
+            "units": "USD",
+            "display_format": "currency",
+            "source": {
+              "url": "https://www.redfin.com/news/data-center/",
+              "fetched_at": "2026-12-25T11:41:33Z",
+              "tier": 3,
+              "citation": "Redfin Data Center — ZIP-level monthly housing metrics (all property types), SWFL MSAs. Updated monthly ~mid-month."
+            },
+            "suggestions": [
+              "What's driving housing median sale price swfl?",
+              "How does housing median sale price swfl here compare to other SWFL areas?",
+              "How does flood risk affect housing median sale price swfl in this ZIP?"
+            ]
+          },
+          {
+            "metric": "housing_median_dom_swfl",
+            "value": 86,
+            "direction": "falling",
+            "label": "SWFL regional median days on market — falling = faster sales (YoY: -11.5 days)",
+            "variable_type": "extensive",
+            "units": "days",
+            "display_format": "count",
+            "source": {
+              "url": "https://www.redfin.com/news/data-center/",
+              "fetched_at": "2026-12-25T11:41:33Z",
+              "tier": 3,
+              "citation": "Redfin Data Center — ZIP-level monthly housing metrics (all property types), SWFL MSAs. Updated monthly ~mid-month."
+            },
+            "suggestions": [
+              "What's driving housing median dom swfl?",
+              "How does housing median dom swfl here compare to other SWFL areas?",
+              "How does flood risk affect housing median dom swfl in this ZIP?"
+            ]
+          },
+          {
+            "metric": "housing_months_of_supply_swfl",
+            "value": 5.5,
+            "direction": "stable",
+            "label": "SWFL regional median months of supply — derived from inventory over the 90-day sales pace (< 3 = seller's market, > 6 = buyer's market)",
+            "variable_type": "intensive",
+            "units": "months",
+            "display_format": "raw",
+            "source": {
+              "url": "https://www.redfin.com/news/data-center/",
+              "fetched_at": "2026-12-25T11:41:33Z",
+              "tier": 3,
+              "citation": "Redfin Data Center — ZIP-level monthly housing metrics (all property types), SWFL MSAs. Updated monthly ~mid-month."
+            },
+            "suggestions": [
+              "What's driving housing months of supply swfl?",
+              "How does housing months of supply swfl here compare to other SWFL areas?",
+              "How does flood risk affect housing months of supply swfl in this ZIP?"
+            ]
+          },
+          {
+            "metric": "housing_avg_sale_to_list_swfl",
+            "value": 95.1,
+            "direction": "falling",
+            "label": "SWFL regional median sale-to-list ratio (> 100% = homes selling above ask)",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://www.redfin.com/news/data-center/",
+              "fetched_at": "2026-12-25T11:41:33Z",
+              "tier": 3,
+              "citation": "Redfin Data Center — ZIP-level monthly housing metrics (all property types), SWFL MSAs. Updated monthly ~mid-month."
+            },
+            "suggestions": [
+              "What's driving housing avg sale to list swfl?",
+              "How does housing avg sale to list swfl here compare to other SWFL areas?",
+              "How does flood risk affect housing avg sale to list swfl in this ZIP?"
+            ]
+          },
+          {
+            "metric": "housing_sold_above_list_pct_swfl",
+            "value": 3.6,
+            "direction": "stable",
+            "label": "SWFL regional median % of homes sold above list price",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://www.redfin.com/news/data-center/",
+              "fetched_at": "2026-12-25T11:41:33Z",
+              "tier": 3,
+              "citation": "Redfin Data Center — ZIP-level monthly housing metrics (all property types), SWFL MSAs. Updated monthly ~mid-month."
+            },
+            "suggestions": [
+              "What's driving housing sold above list pct swfl?",
+              "How does housing sold above list pct swfl here compare to other SWFL areas?",
+              "How does flood risk affect housing sold above list pct swfl in this ZIP?"
+            ]
+          },
+          {
+            "metric": "housing_off_market_in_two_weeks_pct_swfl",
+            "value": 15.8,
+            "direction": "stable",
+            "label": "SWFL regional median % of homes going off-market within 2 weeks",
+            "variable_type": "intensive",
+            "units": "percent",
+            "display_format": "percent",
+            "source": {
+              "url": "https://www.redfin.com/news/data-center/",
+              "fetched_at": "2026-12-25T11:41:33Z",
+              "tier": 3,
+              "citation": "Redfin Data Center — ZIP-level monthly housing metrics (all property types), SWFL MSAs. Updated monthly ~mid-month."
+            },
+            "suggestions": [
+              "What's driving housing off market in two weeks pct swfl?",
+              "How does housing off market in two weeks pct swfl here compare to other SWFL areas?",
+              "How does flood risk affect housing off market in two weeks pct swfl in this ZIP?"
+            ]
+          }
+        ],
+        "detail_tables": [
+          {
+            "id": "housing_by_zip",
+            "title": "SWFL housing by ZIP — latest rolling 3-month window, data through 2026-09-30",
+            "grain": "zip",
+            "columns": [
+              {
+                "id": "metro",
+                "label": "Metro area"
+              },
+              {
+                "id": "median_sale_price",
+                "label": "Median sale price",
+                "display_format": "currency",
+                "units": "USD"
+              },
+              {
+                "id": "median_sale_price_yoy_pct",
+                "label": "Median sale price YoY",
+                "display_format": "percent",
+                "units": "percent"
+              },
+              {
+                "id": "median_dom",
+                "label": "Median days on market",
+                "display_format": "count",
+                "units": "days"
+              },
+              {
+                "id": "median_dom_yoy_days",
+                "label": "Median days-on-market YoY change (days)",
+                "display_format": "count",
+                "units": "days"
+              },
+              {
+                "id": "avg_sale_to_list_pct",
+                "label": "Sale-to-list ratio",
+                "display_format": "percent",
+                "units": "percent"
+              },
+              {
+                "id": "months_of_supply",
+                "label": "Months of supply",
+                "display_format": "raw",
+                "units": "months"
+              },
+              {
+                "id": "homes_sold",
+                "label": "Homes sold (90-day)",
+                "display_format": "count",
+                "units": "count"
+              },
+              {
+                "id": "inventory",
+                "label": "Active inventory",
+                "display_format": "count",
+                "units": "count"
+              },
+              {
+                "id": "low_sample",
+                "label": "Thin sample (under 5 sales this window)"
+              }
+            ],
+            "rows": [
+              {
+                "key": "33901",
+                "label": "33901",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 299912,
+                  "median_sale_price_yoy_pct": 7.1,
+                  "median_dom": 58,
+                  "median_dom_yoy_days": -33,
+                  "avg_sale_to_list_pct": 91.8,
+                  "months_of_supply": 8.8,
+                  "homes_sold": 57,
+                  "inventory": 164,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33903",
+                "label": "33903",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 314907,
+                  "median_sale_price_yoy_pct": 10.5,
+                  "median_dom": 99,
+                  "median_dom_yoy_days": -8,
+                  "avg_sale_to_list_pct": 94.4,
+                  "months_of_supply": 6.6,
+                  "homes_sold": 81,
+                  "inventory": 173,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33904",
+                "label": "33904",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 417377,
+                  "median_sale_price_yoy_pct": 22.8,
+                  "median_dom": 62,
+                  "median_dom_yoy_days": -38,
+                  "avg_sale_to_list_pct": 95.3,
+                  "months_of_supply": 5.2,
+                  "homes_sold": 227,
+                  "inventory": 384,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33905",
+                "label": "33905",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 352396,
+                  "median_sale_price_yoy_pct": 7.6,
+                  "median_dom": 78,
+                  "median_dom_yoy_days": 7,
+                  "avg_sale_to_list_pct": 95.8,
+                  "months_of_supply": 5.5,
+                  "homes_sold": 182,
+                  "inventory": 327,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33907",
+                "label": "33907",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 164952,
+                  "median_sale_price_yoy_pct": -13.2,
+                  "median_dom": 80,
+                  "median_dom_yoy_days": -26,
+                  "avg_sale_to_list_pct": 93,
+                  "months_of_supply": 6.1,
+                  "homes_sold": 95,
+                  "inventory": 190,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33908",
+                "label": "33908",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 343899,
+                  "median_sale_price_yoy_pct": -4.9,
+                  "median_dom": 104,
+                  "median_dom_yoy_days": -23,
+                  "avg_sale_to_list_pct": 93.7,
+                  "months_of_supply": 6.7,
+                  "homes_sold": 251,
+                  "inventory": 549,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33909",
+                "label": "33909",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 324905,
+                  "median_sale_price_yoy_pct": 1.5,
+                  "median_dom": 70,
+                  "median_dom_yoy_days": 4,
+                  "avg_sale_to_list_pct": 98,
+                  "months_of_supply": 4.6,
+                  "homes_sold": 305,
+                  "inventory": 456,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33912",
+                "label": "33912",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 394884,
+                  "median_sale_price_yoy_pct": -2,
+                  "median_dom": 80,
+                  "median_dom_yoy_days": -29,
+                  "avg_sale_to_list_pct": 93.6,
+                  "months_of_supply": 4.4,
+                  "homes_sold": 105,
+                  "inventory": 150,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33913",
+                "label": "33913",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 464863,
+                  "median_sale_price_yoy_pct": 1.1,
+                  "median_dom": 75,
+                  "median_dom_yoy_days": -30,
+                  "avg_sale_to_list_pct": 96.1,
+                  "months_of_supply": 4.3,
+                  "homes_sold": 259,
+                  "inventory": 360,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33914",
+                "label": "33914",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 501353,
+                  "median_sale_price_yoy_pct": 11.5,
+                  "median_dom": 72,
+                  "median_dom_yoy_days": -28,
+                  "avg_sale_to_list_pct": 96,
+                  "months_of_supply": 4.7,
+                  "homes_sold": 335,
+                  "inventory": 510,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33916",
+                "label": "33916",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 271920,
+                  "median_sale_price_yoy_pct": -1.1,
+                  "median_dom": 89,
+                  "median_dom_yoy_days": 6,
+                  "avg_sale_to_list_pct": 94.9,
+                  "months_of_supply": 11,
+                  "homes_sold": 49,
+                  "inventory": 176,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33917",
+                "label": "33917",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 329903,
+                  "median_sale_price_yoy_pct": -2.7,
+                  "median_dom": 69,
+                  "median_dom_yoy_days": -15,
+                  "avg_sale_to_list_pct": 95.5,
+                  "months_of_supply": 5.4,
+                  "homes_sold": 148,
+                  "inventory": 259,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33919",
+                "label": "33919",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 257674,
+                  "median_sale_price_yoy_pct": -7.6,
+                  "median_dom": 86,
+                  "median_dom_yoy_days": -20,
+                  "avg_sale_to_list_pct": 93.8,
+                  "months_of_supply": 6.3,
+                  "homes_sold": 169,
+                  "inventory": 347,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33920",
+                "label": "33920",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 369891,
+                  "median_sale_price_yoy_pct": -13,
+                  "median_dom": 55,
+                  "median_dom_yoy_days": -40,
+                  "avg_sale_to_list_pct": 97.1,
+                  "months_of_supply": 5.7,
+                  "homes_sold": 52,
+                  "inventory": 96,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33921",
+                "label": "33921",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 3748898,
+                  "median_sale_price_yoy_pct": 33.9,
+                  "median_dom": 55,
+                  "median_dom_yoy_days": -79,
+                  "avg_sale_to_list_pct": 90.8,
+                  "months_of_supply": 3,
+                  "homes_sold": 13,
+                  "inventory": 13,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33922",
+                "label": "33922",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 396883,
+                  "median_sale_price_yoy_pct": 10.3,
+                  "median_dom": 118,
+                  "median_dom_yoy_days": 21,
+                  "avg_sale_to_list_pct": 95.3,
+                  "months_of_supply": 6.7,
+                  "homes_sold": 31,
+                  "inventory": 67,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33924",
+                "label": "33924",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 1034696,
+                  "median_sale_price_yoy_pct": 5,
+                  "median_dom": 200,
+                  "median_dom_yoy_days": 34,
+                  "avg_sale_to_list_pct": 91.1,
+                  "months_of_supply": 10,
+                  "homes_sold": 15,
+                  "inventory": 50,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33928",
+                "label": "33928",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 517348,
+                  "median_sale_price_yoy_pct": 4.5,
+                  "median_dom": 68,
+                  "median_dom_yoy_days": -40,
+                  "avg_sale_to_list_pct": 95.8,
+                  "months_of_supply": 4.4,
+                  "homes_sold": 225,
+                  "inventory": 323,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33931",
+                "label": "33931",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 497354,
+                  "median_sale_price_yoy_pct": -23.5,
+                  "median_dom": 163,
+                  "median_dom_yoy_days": 15,
+                  "avg_sale_to_list_pct": 92.8,
+                  "months_of_supply": 11.5,
+                  "homes_sold": 86,
+                  "inventory": 322,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33936",
+                "label": "33936",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 227433,
+                  "median_sale_price_yoy_pct": -15.8,
+                  "median_dom": 74,
+                  "median_dom_yoy_days": 12,
+                  "avg_sale_to_list_pct": 96.6,
+                  "months_of_supply": 5.4,
+                  "homes_sold": 141,
+                  "inventory": 246,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33956",
+                "label": "33956",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 549838,
+                  "median_sale_price_yoy_pct": -1.8,
+                  "median_dom": 148,
+                  "median_dom_yoy_days": -54,
+                  "avg_sale_to_list_pct": 94.8,
+                  "months_of_supply": 7.3,
+                  "homes_sold": 27,
+                  "inventory": 63,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33957",
+                "label": "33957",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 880741,
+                  "median_sale_price_yoy_pct": 4.4,
+                  "median_dom": 196,
+                  "median_dom_yoy_days": 69,
+                  "avg_sale_to_list_pct": 92.3,
+                  "months_of_supply": 7.5,
+                  "homes_sold": 69,
+                  "inventory": 170,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33966",
+                "label": "33966",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 317657,
+                  "median_sale_price_yoy_pct": -9.2,
+                  "median_dom": 83,
+                  "median_dom_yoy_days": -9,
+                  "avg_sale_to_list_pct": 96.1,
+                  "months_of_supply": 4,
+                  "homes_sold": 82,
+                  "inventory": 107,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33967",
+                "label": "33967",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 362394,
+                  "median_sale_price_yoy_pct": -7,
+                  "median_dom": 59,
+                  "median_dom_yoy_days": 24,
+                  "avg_sale_to_list_pct": 96.3,
+                  "months_of_supply": 3.8,
+                  "homes_sold": 108,
+                  "inventory": 133,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33971",
+                "label": "33971",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 304910,
+                  "median_sale_price_yoy_pct": -7.2,
+                  "median_dom": 78,
+                  "median_dom_yoy_days": -2,
+                  "avg_sale_to_list_pct": 98.4,
+                  "months_of_supply": 5.1,
+                  "homes_sold": 209,
+                  "inventory": 351,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33972",
+                "label": "33972",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 339900,
+                  "median_sale_price_yoy_pct": -2.9,
+                  "median_dom": 67,
+                  "median_dom_yoy_days": -21,
+                  "avg_sale_to_list_pct": 97.4,
+                  "months_of_supply": 5.6,
+                  "homes_sold": 158,
+                  "inventory": 287,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33973",
+                "label": "33973",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 394884,
+                  "median_sale_price_yoy_pct": -14.2,
+                  "median_dom": 91,
+                  "median_dom_yoy_days": 26,
+                  "avg_sale_to_list_pct": 98.1,
+                  "months_of_supply": 8.1,
+                  "homes_sold": 56,
+                  "inventory": 148,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33974",
+                "label": "33974",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 299912,
+                  "median_sale_price_yoy_pct": -5.2,
+                  "median_dom": 94,
+                  "median_dom_yoy_days": 23,
+                  "avg_sale_to_list_pct": 98.7,
+                  "months_of_supply": 5.4,
+                  "homes_sold": 266,
+                  "inventory": 470,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33976",
+                "label": "33976",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 309909,
+                  "median_sale_price_yoy_pct": -5.4,
+                  "median_dom": 89,
+                  "median_dom_yoy_days": 25,
+                  "avg_sale_to_list_pct": 98.7,
+                  "months_of_supply": 5.4,
+                  "homes_sold": 152,
+                  "inventory": 265,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33990",
+                "label": "33990",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 354896,
+                  "median_sale_price_yoy_pct": -1.4,
+                  "median_dom": 51,
+                  "median_dom_yoy_days": -12,
+                  "avg_sale_to_list_pct": 97.2,
+                  "months_of_supply": 4,
+                  "homes_sold": 159,
+                  "inventory": 207,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33991",
+                "label": "33991",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 414878,
+                  "median_sale_price_yoy_pct": -0.8,
+                  "median_dom": 67,
+                  "median_dom_yoy_days": -29,
+                  "avg_sale_to_list_pct": 97.4,
+                  "months_of_supply": 4.7,
+                  "homes_sold": 201,
+                  "inventory": 306,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "33993",
+                "label": "33993",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 359894,
+                  "median_sale_price_yoy_pct": 2.8,
+                  "median_dom": 86,
+                  "median_dom_yoy_days": -2,
+                  "avg_sale_to_list_pct": 97.5,
+                  "months_of_supply": 5.9,
+                  "homes_sold": 362,
+                  "inventory": 693,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34102",
+                "label": "34102",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 2474273,
+                  "median_sale_price_yoy_pct": 26.5,
+                  "median_dom": 132,
+                  "median_dom_yoy_days": -17,
+                  "avg_sale_to_list_pct": 92.2,
+                  "months_of_supply": 11.5,
+                  "homes_sold": 83,
+                  "inventory": 310,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34103",
+                "label": "34103",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 1099677,
+                  "median_sale_price_yoy_pct": 4.7,
+                  "median_dom": 145,
+                  "median_dom_yoy_days": -16,
+                  "avg_sale_to_list_pct": 92.7,
+                  "months_of_supply": 7.7,
+                  "homes_sold": 101,
+                  "inventory": 252,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34104",
+                "label": "34104",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 424875,
+                  "median_sale_price_yoy_pct": 15,
+                  "median_dom": 62,
+                  "median_dom_yoy_days": -36,
+                  "avg_sale_to_list_pct": 95.1,
+                  "months_of_supply": 4.7,
+                  "homes_sold": 120,
+                  "inventory": 183,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34105",
+                "label": "34105",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 484858,
+                  "median_sale_price_yoy_pct": 16.8,
+                  "median_dom": 81,
+                  "median_dom_yoy_days": -32,
+                  "avg_sale_to_list_pct": 94.4,
+                  "months_of_supply": 6.2,
+                  "homes_sold": 81,
+                  "inventory": 162,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34108",
+                "label": "34108",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 1024699,
+                  "median_sale_price_yoy_pct": -2.4,
+                  "median_dom": 130,
+                  "median_dom_yoy_days": 1,
+                  "avg_sale_to_list_pct": 92.8,
+                  "months_of_supply": 5.6,
+                  "homes_sold": 150,
+                  "inventory": 274,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34109",
+                "label": "34109",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 567333,
+                  "median_sale_price_yoy_pct": -9.2,
+                  "median_dom": 88,
+                  "median_dom_yoy_days": -2,
+                  "avg_sale_to_list_pct": 94.7,
+                  "months_of_supply": 4.6,
+                  "homes_sold": 139,
+                  "inventory": 209,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34110",
+                "label": "34110",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 799765,
+                  "median_sale_price_yoy_pct": 28.4,
+                  "median_dom": 108,
+                  "median_dom_yoy_days": -22,
+                  "avg_sale_to_list_pct": 93.1,
+                  "months_of_supply": 6.6,
+                  "homes_sold": 138,
+                  "inventory": 298,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34112",
+                "label": "34112",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 364893,
+                  "median_sale_price_yoy_pct": 6.7,
+                  "median_dom": 89,
+                  "median_dom_yoy_days": -10,
+                  "avg_sale_to_list_pct": 94.3,
+                  "months_of_supply": 7.2,
+                  "homes_sold": 159,
+                  "inventory": 374,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34113",
+                "label": "34113",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 649809,
+                  "median_sale_price_yoy_pct": 10.9,
+                  "median_dom": 114,
+                  "median_dom_yoy_days": -24,
+                  "avg_sale_to_list_pct": 94.1,
+                  "months_of_supply": 6.3,
+                  "homes_sold": 160,
+                  "inventory": 330,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34114",
+                "label": "34114",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 594825,
+                  "median_sale_price_yoy_pct": -4.1,
+                  "median_dom": 109,
+                  "median_dom_yoy_days": -13,
+                  "avg_sale_to_list_pct": 94.5,
+                  "months_of_supply": 6.5,
+                  "homes_sold": 169,
+                  "inventory": 361,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34116",
+                "label": "34116",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 451367,
+                  "median_sale_price_yoy_pct": -1.3,
+                  "median_dom": 32,
+                  "median_dom_yoy_days": -11,
+                  "avg_sale_to_list_pct": 96.3,
+                  "months_of_supply": 5,
+                  "homes_sold": 49,
+                  "inventory": 80,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34117",
+                "label": "34117",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 596825,
+                  "median_sale_price_yoy_pct": -6.9,
+                  "median_dom": 63,
+                  "median_dom_yoy_days": -4,
+                  "avg_sale_to_list_pct": 96.2,
+                  "months_of_supply": 5.2,
+                  "homes_sold": 73,
+                  "inventory": 124,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34119",
+                "label": "34119",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 633564,
+                  "median_sale_price_yoy_pct": -8.8,
+                  "median_dom": 81,
+                  "median_dom_yoy_days": -7,
+                  "avg_sale_to_list_pct": 95.1,
+                  "months_of_supply": 3.4,
+                  "homes_sold": 239,
+                  "inventory": 268,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34120",
+                "label": "34120",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 579830,
+                  "median_sale_price_yoy_pct": 1.7,
+                  "median_dom": 87,
+                  "median_dom_yoy_days": 0,
+                  "avg_sale_to_list_pct": 96.4,
+                  "months_of_supply": 5.4,
+                  "homes_sold": 281,
+                  "inventory": 491,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34134",
+                "label": "34134",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 687298,
+                  "median_sale_price_yoy_pct": -9,
+                  "median_dom": 123,
+                  "median_dom_yoy_days": -13,
+                  "avg_sale_to_list_pct": 93.7,
+                  "months_of_supply": 6.9,
+                  "homes_sold": 139,
+                  "inventory": 310,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34135",
+                "label": "34135",
+                "cells": {
+                  "metro": "Cape Coral, FL metro area",
+                  "median_sale_price": 443870,
+                  "median_sale_price_yoy_pct": -3.5,
+                  "median_dom": 76,
+                  "median_dom_yoy_days": -6,
+                  "avg_sale_to_list_pct": 95.1,
+                  "months_of_supply": 4.9,
+                  "homes_sold": 261,
+                  "inventory": 417,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34139",
+                "label": "34139",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 464863,
+                  "median_sale_price_yoy_pct": null,
+                  "median_dom": 16,
+                  "median_dom_yoy_days": null,
+                  "avg_sale_to_list_pct": 96.2,
+                  "months_of_supply": 6.4,
+                  "homes_sold": 2,
+                  "inventory": 4,
+                  "low_sample": true
+                }
+              },
+              {
+                "key": "34140",
+                "label": "34140",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 424875,
+                  "median_sale_price_yoy_pct": null,
+                  "median_dom": 846,
+                  "median_dom_yoy_days": null,
+                  "avg_sale_to_list_pct": 98.8,
+                  "months_of_supply": 6.4,
+                  "homes_sold": 2,
+                  "inventory": 4,
+                  "low_sample": true
+                }
+              },
+              {
+                "key": "34141",
+                "label": "34141",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 1600000,
+                  "median_sale_price_yoy_pct": null,
+                  "median_dom": 465,
+                  "median_dom_yoy_days": null,
+                  "avg_sale_to_list_pct": 88.9,
+                  "months_of_supply": null,
+                  "homes_sold": 1,
+                  "inventory": null,
+                  "low_sample": true
+                }
+              },
+              {
+                "key": "34142",
+                "label": "34142",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 398383,
+                  "median_sale_price_yoy_pct": 2.1,
+                  "median_dom": 109,
+                  "median_dom_yoy_days": 26,
+                  "avg_sale_to_list_pct": 96.4,
+                  "months_of_supply": 8.8,
+                  "homes_sold": 90,
+                  "inventory": 258,
+                  "low_sample": false
+                }
+              },
+              {
+                "key": "34145",
+                "label": "34145",
+                "cells": {
+                  "metro": "Naples, FL metro area",
+                  "median_sale_price": 834755,
+                  "median_sale_price_yoy_pct": -24.1,
+                  "median_dom": 112,
+                  "median_dom_yoy_days": -24,
+                  "avg_sale_to_list_pct": 93.8,
+                  "months_of_supply": 5.4,
+                  "homes_sold": 229,
+                  "inventory": 404,
+                  "low_sample": false
+                }
+              }
+            ],
+            "source": {
+              "url": "https://www.redfin.com/news/data-center/",
+              "fetched_at": "2026-12-25T11:41:33Z",
+              "tier": 3,
+              "citation": "Redfin Data Center — ZIP-level monthly housing metrics (all property types), SWFL MSAs. Updated monthly ~mid-month."
+            },
+            "note": "One row per SWFL ZIP, each its latest Redfin 90-day window. Months of supply is derived (inventory over the 90-day sales pace); Redfin does not publish it at ZIP grain. When low_sample is true the row rests on fewer than 5 sales — quote its median as a thin, indicative read rather than a stable one, and its months of supply is omitted."
+          }
+        ],
+        "caveats": [],
+        "contradicts": [],
+        "confidence": 0.6,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 3,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-25T11:41:33Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "safety-swfl",
@@ -123,13 +1224,13 @@
     {
       "packId": "city-pulse-swfl",
       "status": "built",
-      "version": 255,
+      "version": 256,
       "written": true,
       "brainOutput": {
         "brain_id": "city-pulse-swfl",
-        "version": 255,
-        "refined_at": "2026-12-25T04:26:39Z",
-        "expires": "2026-12-26T04:26:39Z",
+        "version": 256,
+        "refined_at": "2026-12-25T11:41:34Z",
+        "expires": "2026-12-26T11:41:34Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
@@ -145,7 +1246,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
             },
@@ -162,7 +1263,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.naplesnews.com/story/money/companies/2026/11/18/best-buy-founder-gifts-40-million-to-lee-health-for-cancer-care/92844499007/",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Best Buy founder gifts $40 million to Lee Health for cancer care: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 75°F Mostly Cloudy\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2Fcompanies%2F2026%2F11%2F18%2Fbest-buy-founder-gifts-40-million-to-lee-health-for-cancer-care%2F92844499007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nCOMPANIES\n# Best Buy founder gifts $40 million to Lee Health for cancer care\n[![Portrait of Laura Layden](https://www.naplesnews.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 3:56 p.m. ET\nLee Health has received a historic gift to accelerate the future of cancer care in Southwest Florida.\nThe Fort Myers-based health care system announced the $40 million gift from Richard M. Schulze and the Richard M. Schulze Family Foundation on Nov. 18.\n[](https://www.naplesnews.com/)\n[Help](https://help.naplesnews.com) [Accessibility](https://cm.naplesnews.com/accessibility/) [Sitemap](https://www.naplesnews.com\""
             },
@@ -179,7 +1280,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/business/local/2026/11/18/collier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes/92825278007/",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Collier tourism nears 3 million visitors; Lee collects $57M in tourist tax: \"[](https://www.news-press.com/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 77°F Mostly Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2Fbusiness%2Flocal%2F2026%2F11%2F18%2Fcollier-county-tourism-nears-3-million-visitors-lee-county-collects-57m-in-tourist-taxes%2F92825278007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\nLOCAL BUSINESS\n# Collier County tourism nears 3 million visitor mark\n[![Portrait of Laura Layden](https://www.news-press.com/gcdn/authoring/authoring-images/2024/02/08/PNDN/72524348007-ndn-jh-20240126-laura-0001.JPG?crop=3313,3312,x1506,y0&width=48&height=48&format=pjpg&auto=webp) Laura Layden](https://www.naplesnews.com/staff/2647080001/laura-layden/)\nFort Myers News-Press & Naples Daily News\nNov. 18, 2026, 5:05 a.m. ET\nCollier County is close to reaching a milestone of 3 million visitors a year.\nIn the fiscal year ending in September, the county saw 2,992,100 visitors, up 6.5% over the year.\nThe numbers were included in a year-end report to the county's Tourist Development Council by the county's\""
             },
@@ -196,7 +1297,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Prestigious Naples children's charity names Tampa nonprofit leader CEO | Business Observer: \"![Spinner: White decorative](https://cdn.userway.org/widgetapp/images/spin_wh.svg)\n![](https://cdn.userway.org/widgetapp/images/body_wh.svg)\n![Spinner: White decorative](https://cdn.userway.org/widgetapp/images/spin_wh.svg)\n  * ![Alternate Text](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)\n  * Loading\n\n\n  * [Newsletters](https://marketing.businessobserverfl.com/newsletters)\n  * [Podcast](https://www.businessobserverfl.com/podcasts/corner-office/?utm_source=header&utm_medium=sitenav)\n  * [Public Notices](https://legals.businessobserverfl.com/)\n  * [Big Book](https://www.businessobserverfl.com/big-book-of-business/2026/)\n  * [40 Under 40](https://www.businessobserverfl.com/40-under-40/)\n  * [Mobile App](https://businessobserver.pressreader.com/)\n  * [Subscribe](https://marketing.businessobserverfl.com/subscribe)\n  * [Login](https://www.businessobserverfl.com/accounts/login/?next=/news/2026/nov/17/naples-childrens-foundation-ceo/)\n\n\n  * [](https://www.facebook.com/BusinessObserverFL)\n  * [](https://x.com/BizObserverFL)\n  * [](https://www.linkedin.com/company/businessobserverfl)\n  * [ ](https://www.instagram.com/businessobserverfl/)\n\n\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)](https://www.businessobserverfl.com/)\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-sticky.svg)](https://www.businessobserverfl.com/)\n[![](https://observermediagroup.media.clients.ellingtoncms.com/static-4/assets/images/bob-logo-header.svg)](https://www.businessobserverfl.com/)\n  * [News](https://www.businessobserverfl.com/news/all/)\n  * [Strategies](https://www.businessobserverfl.com/news/strategies/)\n  * [Entrepreneurs](https://www.businessobserverfl.com/news/entrepreneurs/)\n  * [Leadership](https://www.businessobserverfl.com/news/leadership/)\n  * [Regions](https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/)\n    * [Tampa Bay-Lakeland](https://www.businessobserverfl.com/news/tampa-bay-lakeland/)\n    * [Manatee-Sarasota](https://www.businessobserverfl.com/news/manatee-sarasota/)\n    * [Charlotte-Lee-Collier](https://www.businessobserverfl.com/news/charlotte-lee-collier/)\n    * [Florida](https://www.businessobserverfl.com/news/florida/)\n  * [Industries](https://www.businessobserverfl.com/news/2026/nov/17/naples-childrens-foundation-ceo/)\n    * [Business Support](https://www.businessobserverfl.com/news/industries/business-support/)\n    * [Commercial Real Estate](https://www.businessobserverfl.com/news/industries/commercial-real-estate/)\n    * [Residential Real Estate](https://www.businessobserverfl.com/news/industries/residential-real-estate/)\n    * [Development](https://www.businessobserverfl.com/news/industries/development/)\n    * [Finance](https://www.businessobserverfl.com/news/industries/finance/)\n    * [Food-Beverage](https://www.businessobserverfl.com/news/industries/food-\""
             },
@@ -213,7 +1314,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "New members bring county views to Naples Airport board | News | gulfshorebusiness.com: \"[Skip to main content](https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html#main-page-container)\nYou have permission to edit this article.\n[ Edit](https://www.gulfshorebusiness.com/tncms/admin/editorial-asset/?edit=a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d) Close\n[![site-logo](https://bloximages.chicago2.vip.townnews.com/gulfshorebusiness.com/content/tncms/custom/image/d93231a5-1f68-4d46-b56f-f961242f84a3.png?resize=200%2C53)](https://www.gulfshorebusiness.com/)\n  * [ Facebook ](https://www.facebook.com/GulfshoreBusiness/)\n  * [ LinkedIn ](https://www.linkedin.com/company/gulfshore-business-magazine)\n  * [ Instagram ](https://www.instagram.com/gulfshorebusiness)\n\n\nSite search Search\n  * [ Sign Up ](https://www.gulfshorebusiness.com/users/signup/?referer_url=https%3A%2F%2Fwww.gulfshorebusiness.com%2Fnews%2Fnaples-airport-board-embraces-broader-county-perspective-now%2Farticle_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n  * [ Log In ](https://www.gulfshorebusiness.com/users/login/?referer_url=https%3A%2F%2Fwww.gulfshorebusiness.com%2Fnews%2Fnaples-airport-board-embraces-broader-county-perspective-now%2Farticle_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n\n\n  * [ Dashboard ](https://www.gulfshorebusiness.com/users/admin/)\n  * Logout \n\n\n  *     * My Account\n    * [ Dashboard](https://www.gulfshorebusiness.com/users/admin/)\n    * [ Profile](https://www.gulfshorebusiness.com/news/naples-airport-board-embraces-broader-county-perspective-now/article_a4a8bf34-5148-57c6-9c2d-0d9df84e2f6d.html)\n    * [ Saved items](https://www.gulfshorebusiness.com/users/admin/list/)\n    * Logout \n\n\n[Home](https://www.gulfshorebusiness.com/)\n  * [About Us](https://www.gulfshorebusiness.com/site/about.html)\n  * [Contact Us](https://www.gulfshorebusiness.com/site/contact.html)\n  * [Advertise](https://www.gulfshorebusiness.com/site/advertise.html)\n  * [Terms of Use](https://www.gulfshorebusiness.com/site/terms.html)\n  * [Privacy Policy](https://www.gulfshorebusiness.com/site/privacy.html)\n  * [Employment](https://gulfshorelife.applytojob.com/apply)\n\n\n[News](https://www.gulfshorebusiness.com/news/)\n  * [Real Estate](https://www.gulfshorebusiness.com/real_estate)\n  * [Development](https://www.gulfshorebusiness.com/development/)\n  * [Hospitality](https://www.gulfshorebusiness.com/hospitality/)\n  * [Retail](https://www.gulfshorebusiness.com/retail/)\n  * [Tourism](https://www.gulfshorebusiness.com/tourism/)\n  * [Collier County](https://www.gulfshorebusiness.com/collier/)\n  * [Charlotte County](https://www.gulfshorebusiness.com/charlotte/)\n  * [Lee County](https://www.gulfshorebusiness.com/lee/)\n  * [Nonprofit](https://www.gulfshorebusiness.com/nonprofit/)\n  * [Environment](https://www.gulfshorebusiness.com/environment/)\n  * [Innovation](https://www.gulfshorebusiness.com/innovation/)\n  * [Infrastructure](https://www.gulfshorebusiness.com/infrastructure/)\n  * [Education](https://www.gulfshorebusi\""
             },
@@ -230,7 +1331,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
             },
@@ -247,7 +1348,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.news-press.com/story/money/2026/11/16/floridas-k-shaped-reality-millionaire-renters-up-affordability-down/92757577007/",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Florida's K-shaped reality. Millionaire renters up, affordability down: \"[](https://www.news-press.com/)\n[Women rise, take over Fort Myers council with first Black woman mayor](https://www.news-press.com/story/news/politics/elections/2026/11/17/first-black-woman-mayor-in-citys-140-year-history-amber-ware/92822745007/)\n[](https://subscribe.news-press.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://subscribe.news-press.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[News](https://www.news-press.com/news/) [Cape Coral](https://www.news-press.com/news/cape-coral/) [Sports](https://www.news-press.com/sports/) [Restaurants](https://www.news-press.com/taste/) [Real Estate](https://www.news-press.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=the_news_press&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.news-press.com/obituaries) [eNewspaper](https://user.news-press.com/user/enewspaper) [Legals](https://www.news-press.com/public-notices)\n[](https://www.news-press.com/search/ \"Search\")\n[](https://www.news-press.com/weather/ \"Weather in Fort Myers: 70°F Cloudy\") [](https://subscribe.news-press.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://login.news-press.com/PFTM-GUP/authenticate/?success-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F&cancel-url=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92757577007%2F)\n[](https://www.news-press.com/) [](https://www.news-press.com/)\n[MONEY](https://www.news-press.com/business/)\n# What the letter K says about Florida's economy, especially in Naples\n[![Portrait of Phil Fernandez](https://www.news-press.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 10:46 a.m. ET\n[](https://www.facebook.com/dialog/share?display=popup&app_id=149631068421067&href=https%3A%2F%2Fwww.news-press.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Ffloridas-k-shaped-reality-millionaire-renters-up-affordability-down%2F92\""
             },
@@ -264,7 +1365,7 @@
             "variable_type": "categorical",
             "source": {
               "url": "https://www.naplesnews.com/story/money/2026/11/16/big-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel/92730838007/",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Big Florida hospitality expansion includes Hilton, Naples and Captiva: \"[](https://www.naplesnews.com/)\n[](https://subscribe.naplesnews.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://subscribe.naplesnews.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[News](https://www.naplesnews.com/news/) [Sports](https://www.naplesnews.com/sports/) [Real Estate](https://www.naplesnews.com/business/real-estate/) [Restaurants](https://www.naplesnews.com/entertainment/restaurants/) [Opinion](https://www.naplesnews.com/opinion/) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=naples_daily_news&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.naplesnews.com/obituaries) [eNewspaper](https://user.naplesnews.com/user/enewspaper) [Legals](https://www.naplesnews.com/public-notices)\n[](https://www.naplesnews.com/search/ \"Search\")\n[](https://www.naplesnews.com/weather/ \"Weather in Naples: 74°F Sunny\") [](https://subscribe.naplesnews.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2026ENTQ4BAU2026&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://login.naplesnews.com/PNDN-GUP/authenticate/?success-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F&cancel-url=https%3A%2F%2Fwww.naplesnews.com%2Fstory%2Fmoney%2F2026%2F11%2F16%2Fbig-florida-hospitality-expansion-includes-hilton-naples-and-captiva-swfl-collier-lee-county-hotel%2F92730838007%2F)\n[](https://www.naplesnews.com/) [](https://www.naplesnews.com/)\nMONEY\n# Florida pipeline projects include hotels, resorts, re-openings and more\n[![Portrait of Phil Fernandez](https://www.naplesnews.com/gcdn/presto/2019/09/14/PNDN/6a77b474-579f-48fa-b56f-a2cc2b9de797-NDN_Phil_Fernandez.jpg?crop=2999,2999,x0,y570&width=48&height=48&format=pjpg&auto=webp) Phil Fernandez](https://www.naplesnews.com/staff/2684114001/phil-fernandez/)\nFort Myers News-Press & Naples Daily News\nNov. 16, 2026, 5:04 a.m. ET\n[Southwest Florida](https://www.naplesnews.com/story/money/2026/10/26/florida-fighting-over-data-centers-sw-florida-building-them-lee-county-fort-myers-alico-northstar/92370794007/)'s hospitality sector continues to evolve, [with endeavors](https://www.naplesnews.com/story/money/2026/10/30/new-florida-c\""
             },
@@ -321,7 +1422,7 @@
             ],
             "source": {
               "url": "https://www.swfldatagulf.com/r/source/city_pulse",
-              "fetched_at": "2026-12-25T04:26:39Z",
+              "fetched_at": "2026-12-25T11:41:34Z",
               "tier": 2,
               "citation": "Distilled, citation-backed SWFL news signals; each ZIP's items carry per-item source URLs in data_lake.city_pulse."
             },
@@ -342,7 +1443,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-12-25T04:26:39Z"
+          "computed_at": "2026-12-25T11:41:34Z"
         },
         "exogenous_signals": []
       }
@@ -359,119 +1460,8 @@
     },
     {
       "packId": "freshness-pulse",
-      "status": "built",
-      "version": 144,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "freshness-pulse",
-        "version": 144,
-        "refined_at": "2026-12-25T04:26:39Z",
-        "expires": "2026-12-26T04:26:39Z",
-        "ttl_seconds": 86400,
-        "direction": "neutral",
-        "magnitude": 0,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "Today's sourced snapshot — Cape Coral median asking price (as of 2026-12-25) $399,200; Fort Myers median asking price (as of 2026-12-25) $325,000; Naples median asking price (as of 2026-12-25) $650,000; SWFL 30-year fixed mortgage rate (as of 2026-12-24) 7.21%. These are cited current facts only; the direction call lives downstream in master.",
-        "key_metrics": [
-          {
-            "metric": "freshness_median_asking_price_cape_coral_usd",
-            "value": 399200,
-            "direction": "stable",
-            "label": "Cape Coral median asking price (as of 2026-12-25)",
-            "variable_type": "extensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-25T04:23:44.944025+00:00",
-              "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Cape Coral, sourced 2026-12-25"
-            },
-            "suggestions": [
-              "Chart asking rents across the corridors",
-              "What's driving freshness median asking price cape coral usd?",
-              "How does freshness median asking price cape coral usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "freshness_median_asking_price_fort_myers_usd",
-            "value": 325000,
-            "direction": "stable",
-            "label": "Fort Myers median asking price (as of 2026-12-25)",
-            "variable_type": "extensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-25T04:23:44.944025+00:00",
-              "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Fort Myers, sourced 2026-12-25"
-            },
-            "suggestions": [
-              "Chart asking rents across the corridors",
-              "What's driving freshness median asking price fort myers usd?",
-              "How does freshness median asking price fort myers usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "freshness_median_asking_price_naples_usd",
-            "value": 650000,
-            "direction": "stable",
-            "label": "Naples median asking price (as of 2026-12-25)",
-            "variable_type": "extensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/desk",
-              "fetched_at": "2026-12-25T04:23:44.944025+00:00",
-              "tier": 2,
-              "citation": "SWFL Data Gulf active-listing inventory — current median asking price for Naples, sourced 2026-12-25"
-            },
-            "suggestions": [
-              "Chart asking rents across the corridors",
-              "What's driving freshness median asking price naples usd?",
-              "How does freshness median asking price naples usd here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "freshness_mortgage_30yr_fixed_pct",
-            "value": 7.21,
-            "direction": "stable",
-            "label": "SWFL 30-year fixed mortgage rate (as of 2026-12-24)",
-            "variable_type": "intensive",
-            "units": "percent",
-            "display_format": "percent",
-            "source": {
-              "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-              "fetched_at": "2026-12-25T04:23:44.944025+00:00",
-              "tier": 2,
-              "citation": "FRED — current 30-year fixed mortgage rate for SWFL, sourced 2026-12-24"
-            },
-            "suggestions": [
-              "What's driving freshness mortgage 30yr fixed pct?",
-              "How does freshness mortgage 30yr fixed pct here compare to other SWFL areas?"
-            ]
-          }
-        ],
-        "detail_tables": [],
-        "caveats": [
-          "Each county-grain number is a single grounded source's current figure, provenance-gated to a real source URL; held anomalies and unsourced (model-memory) numbers are excluded by design."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-25T04:26:39Z"
-        },
-        "exogenous_signals": []
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "seller-stress-swfl",
@@ -530,717 +1520,8 @@
     },
     {
       "packId": "active-listings-swfl",
-      "status": "built",
-      "version": 74,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "active-listings-swfl",
-        "version": 74,
-        "refined_at": "2026-12-25T04:26:42Z",
-        "expires": "2026-12-27T04:26:42Z",
-        "ttl_seconds": 172800,
-        "direction": "neutral",
-        "magnitude": 0,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "22,650 active SWFL residential listings, median asking $412,000, avg 274 days on market (active residential listings, as of 2026-08-14). By county: Lee 16,394 (median $369,900), Collier 6,256 (median $649,900), Lee 1 (median $314,900).",
-        "key_metrics": [
-          {
-            "metric": "active_listings_count_swfl",
-            "label": "SWFL active residential listings (count)",
-            "value": 22650,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "listings",
-            "display_format": "count",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-              "fetched_at": "2026-12-25T04:26:42Z",
-              "tier": 2,
-              "citation": "22,650 active SWFL residential listings as of 2026-08-14"
-            },
-            "suggestions": [
-              "What's driving active listings count swfl?",
-              "How does active listings count swfl here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "median_list_price_swfl",
-            "label": "SWFL median asking price (active residential)",
-            "value": 412000,
-            "direction": "stable",
-            "variable_type": "intensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-              "fetched_at": "2026-12-25T04:26:42Z",
-              "tier": 2,
-              "citation": "median asking price across 22,650 active SWFL listings: $412,000"
-            },
-            "suggestions": [
-              "What's driving median list price swfl?",
-              "How does median list price swfl here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "median_annual_tax_swfl",
-            "label": "SWFL median vendor-reported annual property tax",
-            "value": 4008,
-            "direction": "stable",
-            "variable_type": "intensive",
-            "units": "USD",
-            "display_format": "currency",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-              "fetched_at": "2026-12-25T04:26:42Z",
-              "tier": 2,
-              "citation": "Median vendor-reported annual property tax across 16,514 SWFL properties with tax history: $4,008"
-            },
-            "suggestions": [
-              "What's driving median annual tax swfl?",
-              "How does median annual tax swfl here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "avg_days_on_market_swfl",
-            "label": "SWFL average days on market (active residential)",
-            "value": 274,
-            "direction": "stable",
-            "variable_type": "intensive",
-            "units": "days",
-            "display_format": "count",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-              "fetched_at": "2026-12-25T04:26:42Z",
-              "tier": 2,
-              "citation": "average days on market across active SWFL listings: 274 days"
-            },
-            "suggestions": [
-              "What's driving avg days on market swfl?",
-              "How does avg days on market swfl here compare to other SWFL areas?"
-            ]
-          }
-        ],
-        "detail_tables": [
-          {
-            "id": "active_listings_by_county",
-            "title": "SWFL active residential listings by county",
-            "grain": "county",
-            "columns": [
-              {
-                "id": "listing_count",
-                "label": "Active listings",
-                "display_format": "count",
-                "units": "listings"
-              },
-              {
-                "id": "median_list_price",
-                "label": "Median asking price",
-                "display_format": "currency",
-                "units": "USD"
-              },
-              {
-                "id": "avg_days_on_market",
-                "label": "Avg days on market",
-                "display_format": "count",
-                "units": "days"
-              }
-            ],
-            "rows": [
-              {
-                "key": "Lee",
-                "label": "Lee",
-                "cells": {
-                  "listing_count": 16394,
-                  "median_list_price": 369900,
-                  "avg_days_on_market": 273
-                }
-              },
-              {
-                "key": "Collier",
-                "label": "Collier",
-                "cells": {
-                  "listing_count": 6256,
-                  "median_list_price": 649900,
-                  "avg_days_on_market": 276
-                }
-              },
-              {
-                "key": "Lee",
-                "label": "Lee",
-                "cells": {
-                  "listing_count": 1,
-                  "median_list_price": 314900,
-                  "avg_days_on_market": null
-                }
-              }
-            ],
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-              "fetched_at": "2026-12-25T04:26:42Z",
-              "tier": 2,
-              "citation": "Active SWFL residential listings, aggregated per grain in SQL (listing_active_stats) as of 2026-08-14"
-            }
-          },
-          {
-            "id": "active_listings_by_zip",
-            "title": "SWFL active residential listings by ZIP",
-            "grain": "zip",
-            "columns": [
-              {
-                "id": "listing_count",
-                "label": "Active listings",
-                "display_format": "count",
-                "units": "listings"
-              },
-              {
-                "id": "median_list_price",
-                "label": "Median asking price",
-                "display_format": "currency",
-                "units": "USD"
-              },
-              {
-                "id": "avg_days_on_market",
-                "label": "Avg days on market",
-                "display_format": "count",
-                "units": "days"
-              }
-            ],
-            "rows": [
-              {
-                "key": "33993",
-                "label": "33993 (Lee)",
-                "cells": {
-                  "listing_count": 1146,
-                  "median_list_price": 393950,
-                  "avg_days_on_market": 262
-                }
-              },
-              {
-                "key": "33908",
-                "label": "33908 (Lee)",
-                "cells": {
-                  "listing_count": 1008,
-                  "median_list_price": 330000,
-                  "avg_days_on_market": 298
-                }
-              },
-              {
-                "key": "33914",
-                "label": "33914 (Lee)",
-                "cells": {
-                  "listing_count": 867,
-                  "median_list_price": 525000,
-                  "avg_days_on_market": 268
-                }
-              },
-              {
-                "key": "33917",
-                "label": "33917 (Lee)",
-                "cells": {
-                  "listing_count": 833,
-                  "median_list_price": 205900,
-                  "avg_days_on_market": 271
-                }
-              },
-              {
-                "key": "33909",
-                "label": "33909 (Lee)",
-                "cells": {
-                  "listing_count": 794,
-                  "median_list_price": 339900,
-                  "avg_days_on_market": 248
-                }
-              },
-              {
-                "key": "34135",
-                "label": "34135 (Lee)",
-                "cells": {
-                  "listing_count": 771,
-                  "median_list_price": 458560,
-                  "avg_days_on_market": 273
-                }
-              },
-              {
-                "key": "33974",
-                "label": "33974 (Lee)",
-                "cells": {
-                  "listing_count": 735,
-                  "median_list_price": 322000,
-                  "avg_days_on_market": 236
-                }
-              },
-              {
-                "key": "34120",
-                "label": "34120 (Collier)",
-                "cells": {
-                  "listing_count": 704,
-                  "median_list_price": 636500,
-                  "avg_days_on_market": 249
-                }
-              },
-              {
-                "key": "33904",
-                "label": "33904 (Lee)",
-                "cells": {
-                  "listing_count": 665,
-                  "median_list_price": 420000,
-                  "avg_days_on_market": 263
-                }
-              },
-              {
-                "key": "33913",
-                "label": "33913 (Lee)",
-                "cells": {
-                  "listing_count": 626,
-                  "median_list_price": 469000,
-                  "avg_days_on_market": 254
-                }
-              },
-              {
-                "key": "33971",
-                "label": "33971 (Lee)",
-                "cells": {
-                  "listing_count": 624,
-                  "median_list_price": 319900,
-                  "avg_days_on_market": 253
-                }
-              },
-              {
-                "key": "34114",
-                "label": "34114 (Collier)",
-                "cells": {
-                  "listing_count": 610,
-                  "median_list_price": 549000,
-                  "avg_days_on_market": 267
-                }
-              },
-              {
-                "key": "33931",
-                "label": "33931 (Lee)",
-                "cells": {
-                  "listing_count": 596,
-                  "median_list_price": 675000,
-                  "avg_days_on_market": 314
-                }
-              },
-              {
-                "key": "33928",
-                "label": "33928 (Lee)",
-                "cells": {
-                  "listing_count": 595,
-                  "median_list_price": 539000,
-                  "avg_days_on_market": 251
-                }
-              },
-              {
-                "key": "33903",
-                "label": "33903 (Lee)",
-                "cells": {
-                  "listing_count": 563,
-                  "median_list_price": 148000,
-                  "avg_days_on_market": 290
-                }
-              },
-              {
-                "key": "34112",
-                "label": "34112 (Collier)",
-                "cells": {
-                  "listing_count": 558,
-                  "median_list_price": 339999,
-                  "avg_days_on_market": 276
-                }
-              },
-              {
-                "key": "33919",
-                "label": "33919 (Lee)",
-                "cells": {
-                  "listing_count": 533,
-                  "median_list_price": 249000,
-                  "avg_days_on_market": 272
-                }
-              },
-              {
-                "key": "33905",
-                "label": "33905 (Lee)",
-                "cells": {
-                  "listing_count": 519,
-                  "median_list_price": 354000,
-                  "avg_days_on_market": 260
-                }
-              },
-              {
-                "key": "34145",
-                "label": "34145 (Collier)",
-                "cells": {
-                  "listing_count": 493,
-                  "median_list_price": 949000,
-                  "avg_days_on_market": 273
-                }
-              },
-              {
-                "key": "33991",
-                "label": "33991 (Lee)",
-                "cells": {
-                  "listing_count": 477,
-                  "median_list_price": 450000,
-                  "avg_days_on_market": 259
-                }
-              },
-              {
-                "key": "33972",
-                "label": "33972 (Lee)",
-                "cells": {
-                  "listing_count": 466,
-                  "median_list_price": 355000,
-                  "avg_days_on_market": 245
-                }
-              },
-              {
-                "key": "33936",
-                "label": "33936 (Lee)",
-                "cells": {
-                  "listing_count": 465,
-                  "median_list_price": 245000,
-                  "avg_days_on_market": 242
-                }
-              },
-              {
-                "key": "33976",
-                "label": "33976 (Lee)",
-                "cells": {
-                  "listing_count": 463,
-                  "median_list_price": 329000,
-                  "avg_days_on_market": 260
-                }
-              },
-              {
-                "key": "34134",
-                "label": "34134 (Lee)",
-                "cells": {
-                  "listing_count": 439,
-                  "median_list_price": 799000,
-                  "avg_days_on_market": 310
-                }
-              },
-              {
-                "key": "34102",
-                "label": "34102 (Collier)",
-                "cells": {
-                  "listing_count": 432,
-                  "median_list_price": 3200000,
-                  "avg_days_on_market": 346
-                }
-              },
-              {
-                "key": "34119",
-                "label": "34119 (Collier)",
-                "cells": {
-                  "listing_count": 424,
-                  "median_list_price": 689000,
-                  "avg_days_on_market": 260
-                }
-              },
-              {
-                "key": "34110",
-                "label": "34110 (Collier)",
-                "cells": {
-                  "listing_count": 410,
-                  "median_list_price": 684900,
-                  "avg_days_on_market": 279
-                }
-              },
-              {
-                "key": "34108",
-                "label": "34108 (Collier)",
-                "cells": {
-                  "listing_count": 406,
-                  "median_list_price": 1299000,
-                  "avg_days_on_market": 291
-                }
-              },
-              {
-                "key": "34113",
-                "label": "34113 (Collier)",
-                "cells": {
-                  "listing_count": 402,
-                  "median_list_price": 522450,
-                  "avg_days_on_market": 279
-                }
-              },
-              {
-                "key": "33957",
-                "label": "33957 (Lee)",
-                "cells": {
-                  "listing_count": 378,
-                  "median_list_price": 954500,
-                  "avg_days_on_market": 355
-                }
-              },
-              {
-                "key": "33990",
-                "label": "33990 (Lee)",
-                "cells": {
-                  "listing_count": 354,
-                  "median_list_price": 399000,
-                  "avg_days_on_market": 248
-                }
-              },
-              {
-                "key": "34103",
-                "label": "34103 (Collier)",
-                "cells": {
-                  "listing_count": 332,
-                  "median_list_price": 1495000,
-                  "avg_days_on_market": 293
-                }
-              },
-              {
-                "key": "34142",
-                "label": "34142 (Collier)",
-                "cells": {
-                  "listing_count": 326,
-                  "median_list_price": 435748,
-                  "avg_days_on_market": 236
-                }
-              },
-              {
-                "key": "33912",
-                "label": "33912 (Lee)",
-                "cells": {
-                  "listing_count": 308,
-                  "median_list_price": 349900,
-                  "avg_days_on_market": 272
-                }
-              },
-              {
-                "key": "33907",
-                "label": "33907 (Lee)",
-                "cells": {
-                  "listing_count": 285,
-                  "median_list_price": 184000,
-                  "avg_days_on_market": 274
-                }
-              },
-              {
-                "key": "34109",
-                "label": "34109 (Collier)",
-                "cells": {
-                  "listing_count": 281,
-                  "median_list_price": 745000,
-                  "avg_days_on_market": 261
-                }
-              },
-              {
-                "key": "34104",
-                "label": "34104 (Collier)",
-                "cells": {
-                  "listing_count": 271,
-                  "median_list_price": 390000,
-                  "avg_days_on_market": 261
-                }
-              },
-              {
-                "key": "33916",
-                "label": "33916 (Lee)",
-                "cells": {
-                  "listing_count": 266,
-                  "median_list_price": 302450,
-                  "avg_days_on_market": 486
-                }
-              },
-              {
-                "key": "33901",
-                "label": "33901 (Lee)",
-                "cells": {
-                  "listing_count": 264,
-                  "median_list_price": 315000,
-                  "avg_days_on_market": 291
-                }
-              },
-              {
-                "key": "33967",
-                "label": "33967 (Lee)",
-                "cells": {
-                  "listing_count": 230,
-                  "median_list_price": 399000,
-                  "avg_days_on_market": 241
-                }
-              },
-              {
-                "key": "33920",
-                "label": "33920 (Lee)",
-                "cells": {
-                  "listing_count": 223,
-                  "median_list_price": 426053,
-                  "avg_days_on_market": 248
-                }
-              },
-              {
-                "key": "33973",
-                "label": "33973 (Lee)",
-                "cells": {
-                  "listing_count": 211,
-                  "median_list_price": 472000,
-                  "avg_days_on_market": 254
-                }
-              },
-              {
-                "key": "34105",
-                "label": "34105 (Collier)",
-                "cells": {
-                  "listing_count": 197,
-                  "median_list_price": 390000,
-                  "avg_days_on_market": 262
-                }
-              },
-              {
-                "key": "33966",
-                "label": "33966 (Lee)",
-                "cells": {
-                  "listing_count": 174,
-                  "median_list_price": 319750,
-                  "avg_days_on_market": 248
-                }
-              },
-              {
-                "key": "34117",
-                "label": "34117 (Collier)",
-                "cells": {
-                  "listing_count": 170,
-                  "median_list_price": 772499,
-                  "avg_days_on_market": 258
-                }
-              },
-              {
-                "key": "33924",
-                "label": "33924 (Lee)",
-                "cells": {
-                  "listing_count": 133,
-                  "median_list_price": 1499000,
-                  "avg_days_on_market": 362
-                }
-              },
-              {
-                "key": "33922",
-                "label": "33922 (Lee)",
-                "cells": {
-                  "listing_count": 118,
-                  "median_list_price": 482450,
-                  "avg_days_on_market": 297
-                }
-              },
-              {
-                "key": "33956",
-                "label": "33956 (Lee)",
-                "cells": {
-                  "listing_count": 105,
-                  "median_list_price": 588500,
-                  "avg_days_on_market": 310
-                }
-              },
-              {
-                "key": "34116",
-                "label": "34116 (Collier)",
-                "cells": {
-                  "listing_count": 91,
-                  "median_list_price": 589000,
-                  "avg_days_on_market": 240
-                }
-              },
-              {
-                "key": "33921",
-                "label": "33921 (Lee)",
-                "cells": {
-                  "listing_count": 44,
-                  "median_list_price": 3985000,
-                  "avg_days_on_market": 355
-                }
-              },
-              {
-                "key": "34138",
-                "label": "34138 (Collier)",
-                "cells": {
-                  "listing_count": 31,
-                  "median_list_price": 185000,
-                  "avg_days_on_market": 537
-                }
-              },
-              {
-                "key": "34139",
-                "label": "34139 (Collier)",
-                "cells": {
-                  "listing_count": 29,
-                  "median_list_price": 349000,
-                  "avg_days_on_market": 359
-                }
-              },
-              {
-                "key": "34140",
-                "label": "34140 (Collier)",
-                "cells": {
-                  "listing_count": 16,
-                  "median_list_price": 525000,
-                  "avg_days_on_market": 423
-                }
-              },
-              {
-                "key": "34137",
-                "label": "34137 (Collier)",
-                "cells": {
-                  "listing_count": 2,
-                  "median_list_price": 290000,
-                  "avg_days_on_market": 229
-                }
-              },
-              {
-                "key": "34141",
-                "label": "34141 (Collier)",
-                "cells": {
-                  "listing_count": 2,
-                  "median_list_price": 269500,
-                  "avg_days_on_market": 247
-                }
-              }
-            ],
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/listing_active_stats?label=SWFL+active+for-sale+listings+%28aggregated%29&source=realtor.com+for-sale+listings&brain=active-listings-swfl&date_col=scraped_at",
-              "fetched_at": "2026-12-25T04:26:42Z",
-              "tier": 2,
-              "citation": "Active SWFL residential listings, aggregated per grain in SQL (listing_active_stats) as of 2026-08-14"
-            }
-          }
-        ],
-        "caveats": [
-          "List-side only: asking prices and days-on-market for ACTIVE listings — not sold/closed prices (that is the closed-sale records lane).",
-          "Median asking price spans ALL active listings INCLUDING vacant land/lots — in lot-heavy areas this pulls the median well below typical home prices. Use the property_type field or the per-county/ZIP detail to separate homes from land.",
-          "Daily snapshot — broad SWFL coverage but not comprehensive. Direction is neutral on any one day; the day-over-day diff is what reads the inventory trend.",
-          "Source is realtor.com for-sale listings; a direct licensed MLS/IDX feed can swap into the same table when credentialed.",
-          "Annual property tax is vendor-reported (not a county tax bill) and not yet validated against county appraiser records — treat as directional, not authoritative. Covers only properties we have probed, not the full tax roll."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-25T04:26:42Z"
-        },
-        "exogenous_signals": [],
-        "grain_boundary": {
-          "not_available": [
-            "Sold / closed sale prices — active asking prices only, not closed transactions",
-            "Per-listing history or price-cut events — current snapshot only",
-            "Rental listings — sale listings only"
-          ],
-          "finest_grain": "zip-snapshot"
-        }
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "active-rentals-swfl",
@@ -1252,2369 +1533,8 @@
     },
     {
       "packId": "communities-swfl",
-      "status": "built",
-      "version": 9,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "communities-swfl",
-        "version": 9,
-        "refined_at": "2026-12-25T04:27:04Z",
-        "expires": "2027-06-23T04:27:04Z",
-        "ttl_seconds": 15552000,
-        "direction": "neutral",
-        "magnitude": 0,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "135,693 SWFL homes catalogued across 1,000 neighborhoods (Lee + Collier); 81 marketed golf/gated communities profiled (as of 2026-12-24). Golf-or-not, fees, amenities, home count and drive-times per community ride in the community catalogue for a specific-community lookup.",
-        "key_metrics": [
-          {
-            "metric": "total_homes_catalogued_swfl",
-            "label": "SWFL homes catalogued to a neighborhood (Lee + Collier)",
-            "value": 135693,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "homes",
-            "display_format": "count",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/neighborhood_stats?label=SWFL+neighborhood%2Fsubdivision+stats+%28all+homes%2C+Lee+%2B+Collier%29&source=SWFL+Data+Gulf+parcel+name-join+%28Lee+%2B+Collier+tax+rolls%29&brain=communities-swfl&date_col=as_of",
-              "fetched_at": "2026-12-25T04:27:04Z",
-              "tier": 2,
-              "citation": "135,693 residential parcels across 1,000 SWFL neighborhoods, each assigned by parcel name-join as of 2026-12-24"
-            },
-            "suggestions": [
-              "What's driving total homes catalogued swfl?",
-              "How does total homes catalogued swfl here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "parcels_with_pd_community_identity_lee",
-            "label": "Lee parcels tied to a marketed community by recorded boundary",
-            "value": 96679,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "parcels",
-            "display_format": "count",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/parcel_community_pd_summary_v?label=Lee+parcels+inside+recorded+Planned+Development+boundaries&source=Lee+County+DCD+Planned+Developments+%28geometry%29+x+LeePA+parcel+points+%E2%80%94+unincorporated+Lee+only&brain=communities-swfl&date_col=assigned_at",
-              "fetched_at": "2026-12-25T04:27:04Z",
-              "tier": 2,
-              "citation": "96,679 Lee parcels carry a servable community identity from a recorded Planned Development boundary, across 401 named communities (point-in-polygon on Lee County DCD geometry; ambiguous and hand-drawn-boundary assignments excluded; unincorporated Lee only, not a complete county map) as of 2026-10-02"
-            },
-            "suggestions": [
-              "What's driving parcels with pd community identity lee?",
-              "How does parcels with pd community identity lee here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "marketed_communities_count_swfl",
-            "label": "SWFL marketed golf/gated communities catalogued",
-            "value": 81,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "communities",
-            "display_format": "count",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/community_profiles?label=SWFL+marketed+communities+%E2%80%94+golf%2C+fees%2C+amenities%2C+access&source=SWFL+Data+Gulf+community+profiles+%28parcel+%2B+named-web+%2B+Mapbox%29&brain=communities-swfl&date_col=as_of",
-              "fetched_at": "2026-12-25T04:27:04Z",
-              "tier": 2,
-              "citation": "81 marketed SWFL communities profiled (golf/fee/amenity) as of 2026-12-24"
-            },
-            "suggestions": [
-              "What's driving marketed communities count swfl?",
-              "How does marketed communities count swfl here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "homes_in_gated_communities_swfl",
-            "label": "SWFL homes inside gated communities",
-            "value": 24267,
-            "direction": "stable",
-            "variable_type": "extensive",
-            "units": "homes",
-            "display_format": "count",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/community_profiles?label=SWFL+marketed+communities+%E2%80%94+golf%2C+fees%2C+amenities%2C+access&source=SWFL+Data+Gulf+community+profiles+%28parcel+%2B+named-web+%2B+Mapbox%29&brain=communities-swfl&date_col=as_of",
-              "fetched_at": "2026-12-25T04:27:04Z",
-              "tier": 2,
-              "citation": "24,267 SWFL homes fall inside a gated marketed community (count of homes whose community carries the gated flag) as of 2026-12-24"
-            },
-            "suggestions": [
-              "What's driving homes in gated communities swfl?",
-              "How does homes in gated communities swfl here compare to other SWFL areas?"
-            ]
-          },
-          {
-            "metric": "golf_bundled_community_share_swfl",
-            "label": "SWFL communities where golf is bundled (share of golf communities)",
-            "value": 63.8,
-            "direction": "stable",
-            "variable_type": "intensive",
-            "units": "percent",
-            "display_format": "percent",
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/community_profiles?label=SWFL+marketed+communities+%E2%80%94+golf%2C+fees%2C+amenities%2C+access&source=SWFL+Data+Gulf+community+profiles+%28parcel+%2B+named-web+%2B+Mapbox%29&brain=communities-swfl&date_col=as_of",
-              "fetched_at": "2026-12-25T04:27:04Z",
-              "tier": 2,
-              "citation": "30 of 47 SWFL golf communities bundle golf into membership (63.8%) as of 2026-12-24"
-            },
-            "suggestions": [
-              "What's driving golf bundled community share swfl?",
-              "How does golf bundled community share swfl here compare to other SWFL areas?"
-            ]
-          }
-        ],
-        "detail_tables": [
-          {
-            "id": "marketed_communities",
-            "title": "SWFL marketed golf/gated communities",
-            "grain": "community",
-            "columns": [
-              {
-                "id": "county",
-                "label": "County"
-              },
-              {
-                "id": "gated",
-                "label": "Gated"
-              },
-              {
-                "id": "golf_structure",
-                "label": "Golf"
-              },
-              {
-                "id": "golf_holes",
-                "label": "Golf holes",
-                "display_format": "count",
-                "units": "holes"
-              },
-              {
-                "id": "home_count",
-                "label": "Homes",
-                "display_format": "count",
-                "units": "homes"
-              },
-              {
-                "id": "hoa_fee_min",
-                "label": "HOA fee (low)",
-                "display_format": "currency",
-                "units": "USD"
-              },
-              {
-                "id": "hoa_fee_max",
-                "label": "HOA fee (high)",
-                "display_format": "currency",
-                "units": "USD"
-              },
-              {
-                "id": "cdd_flag",
-                "label": "CDD"
-              },
-              {
-                "id": "pool",
-                "label": "Pool"
-              },
-              {
-                "id": "tennis",
-                "label": "Tennis"
-              },
-              {
-                "id": "pickleball",
-                "label": "Pickleball"
-              },
-              {
-                "id": "fitness",
-                "label": "Fitness"
-              },
-              {
-                "id": "clubhouse",
-                "label": "Clubhouse"
-              },
-              {
-                "id": "on_site_dining",
-                "label": "On-site dining"
-              },
-              {
-                "id": "boating",
-                "label": "Boating/marina"
-              },
-              {
-                "id": "drive_min_rsw",
-                "label": "Drive to RSW",
-                "display_format": "count",
-                "units": "minutes"
-              },
-              {
-                "id": "drive_min_beach",
-                "label": "Drive to Gulf beach",
-                "display_format": "count",
-                "units": "minutes"
-              },
-              {
-                "id": "drive_min_downtown",
-                "label": "Drive downtown",
-                "display_format": "count",
-                "units": "minutes"
-              },
-              {
-                "id": "drive_min_hospital",
-                "label": "Drive to hospital",
-                "display_format": "count",
-                "units": "minutes"
-              },
-              {
-                "id": "nearby_dining_count",
-                "label": "Nearby dining",
-                "display_format": "count",
-                "units": "places"
-              }
-            ],
-            "rows": [
-              {
-                "key": "audubon-country-club",
-                "label": "Audubon Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "bay-colony-golf-club",
-                "label": "Bay Colony Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": false,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "bears-paw-country-club",
-                "label": "Bears Paw Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "bonita-fairways-golf-club",
-                "label": "Bonita Fairways Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": null,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "bonita-national-golf-country-club",
-                "label": "Bonita National Golf Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": true,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": 1489,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "copperleaf-at-the-brooks",
-                "label": "Copperleaf At The Brooks",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "country-creek",
-                "label": "Country Creek",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "cross-creek-country-club",
-                "label": "Cross Creek Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": false,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": 905,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "crown-colony-golf-and-country-club",
-                "label": "Crown Colony Golf And Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "cypress-lake-golf-club",
-                "label": "Cypress Lake Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "equity",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "eagle-creek",
-                "label": "Eagle Creek",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "equity",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "eagle-ridge-golf-club",
-                "label": "Eagle Ridge Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "estero-country-club",
-                "label": "Estero Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "fiddlers-creek",
-                "label": "Fiddlers Creek",
-                "cells": {
-                  "county": "Collier",
-                  "gated": true,
-                  "golf_structure": "equity",
-                  "golf_holes": 18,
-                  "home_count": 6000,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": true,
-                  "pool": true,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "fiddlesticks-country-club",
-                "label": "Fiddlesticks Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 36,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "forest-country-club",
-                "label": "Forest Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 36,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "forest-glen-golf-country-club",
-                "label": "Forest Glen Golf Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "fort-myers-country-club",
-                "label": "Fort Myers Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "foxfire-country-club",
-                "label": "Foxfire Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": null,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "glades-country-club",
-                "label": "Glades Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 36,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "glen-eagle-golf-and-country-club",
-                "label": "Glen Eagle Golf And Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "golf-club-of-the-everglades",
-                "label": "Golf Club Of The Everglades",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "equity",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "grandezza-country-club",
-                "label": "Grandezza Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": true,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": 979,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "grey-oaks-country-club",
-                "label": "Grey Oaks Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 54,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": false,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "hammock-bay",
-                "label": "Hammock Bay",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "heritage-bay",
-                "label": "Heritage Bay",
-                "cells": {
-                  "county": "Collier",
-                  "gated": true,
-                  "golf_structure": "bundled",
-                  "golf_holes": null,
-                  "home_count": 1400,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": true,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "heritage-palms-golf-club",
-                "label": "Heritage Palms Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": true,
-                  "golf_structure": "bundled",
-                  "golf_holes": 36,
-                  "home_count": 1662,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "hibiscus-golf-club",
-                "label": "Hibiscus Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "hideout-golf-club",
-                "label": "Hideout Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "equity",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "highland-woods",
-                "label": "Highland Woods",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "hunters-ridge-country-club",
-                "label": "Hunters Ridge Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "imperial-golf-estates",
-                "label": "Imperial Golf Estates",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 36,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "kelly-greens-golf-and-country-club",
-                "label": "Kelly Greens Golf And Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "kensington-golf-country-club",
-                "label": "Kensington Golf Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "lakewood-country-club",
-                "label": "Lakewood Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "legends-golf",
-                "label": "Legends Golf",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "lely-resort",
-                "label": "Lely Resort",
-                "cells": {
-                  "county": "Collier",
-                  "gated": true,
-                  "golf_structure": "equity",
-                  "golf_holes": 54,
-                  "home_count": 4506,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": true,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "lexington-country-club",
-                "label": "Lexington Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "mediterra-golf-club",
-                "label": "Mediterra Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 36,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": false,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "miromar-lakes-golf-club",
-                "label": "Miromar Lakes Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": true,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "moorings-golf-and-country-club",
-                "label": "Moorings Golf And Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": false,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": 4000,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "myerlee-country-club",
-                "label": "Myerlee Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "naples-heritage-golf-club",
-                "label": "Naples Heritage Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "naples-lakes-country-club",
-                "label": "Naples Lakes Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "olde-cypress",
-                "label": "Olde Cypress",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "olde-hickory",
-                "label": "Olde Hickory",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "palmira-golf-club",
-                "label": "Palmira Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": null,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "pelican-bay",
-                "label": "Pelican Bay",
-                "cells": {
-                  "county": "Collier",
-                  "gated": false,
-                  "golf_structure": "none",
-                  "golf_holes": null,
-                  "home_count": 6500,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": false,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": false,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "pelican-marsh-golf-club",
-                "label": "Pelican Marsh Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "pelican-preserve",
-                "label": "Pelican Preserve",
-                "cells": {
-                  "county": "Lee",
-                  "gated": true,
-                  "golf_structure": null,
-                  "golf_holes": null,
-                  "home_count": 2498,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "pelican-sound",
-                "label": "Pelican Sound",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": null,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "plantation-golf-club",
-                "label": "Plantation Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": null,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "river-hall-country-club",
-                "label": "River Hall Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "rookery-golf-club",
-                "label": "Rookery Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "royal-palm-golf-club",
-                "label": "Royal Palm Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "royal-poinciana-golf-club",
-                "label": "Royal Poinciana Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "equity",
-                  "golf_holes": 36,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "royal-wood-golf-country-club",
-                "label": "Royal Wood Golf Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "san-carlos-golf-club",
-                "label": "San Carlos Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "shadow-wood-country-club",
-                "label": "Shadow Wood Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 54,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": false,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "shadow-wood-preserve",
-                "label": "Shadow Wood Preserve",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 54,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "spanish-wells-country-club",
-                "label": "Spanish Wells Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": null,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "spring-run",
-                "label": "Spring Run",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "stonebridge-country-club",
-                "label": "Stonebridge Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "stoneybrook-golf-country-club",
-                "label": "Stoneybrook Golf Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "talis-park",
-                "label": "Talis Park",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": true,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "the-national-golf-country-club",
-                "label": "The National Golf Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "the-quarry",
-                "label": "The Quarry",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": true,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "tiburon-golf-club",
-                "label": "Tiburon Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 36,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": false,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "treviso-bay",
-                "label": "Treviso Bay",
-                "cells": {
-                  "county": "Collier",
-                  "gated": true,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": 1300,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "valencia-golf-and-country-club",
-                "label": "Valencia Golf And Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "vanderbilt-country-club",
-                "label": "Vanderbilt Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "vasari-country-club",
-                "label": "Vasari Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "verandah-golf-club",
-                "label": "Verandah Golf Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": true,
-                  "golf_structure": "bundled",
-                  "golf_holes": 36,
-                  "home_count": 1700,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": true,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "vineyards-country-club",
-                "label": "Vineyards Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": true,
-                  "golf_structure": null,
-                  "golf_holes": 36,
-                  "home_count": 2733,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": false,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "west-bay-club",
-                "label": "West Bay Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "optional",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": false,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "whiskey-creek-country-club",
-                "label": "Whiskey Creek Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "equity",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": false,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "wildcat-run",
-                "label": "Wildcat Run",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "wilderness-country-club",
-                "label": "Wilderness Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": false,
-                  "clubhouse": true,
-                  "on_site_dining": false,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "windstar-golf-club",
-                "label": "Windstar Golf Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": false,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "worthington-country-club",
-                "label": "Worthington Country Club",
-                "cells": {
-                  "county": "Lee",
-                  "gated": null,
-                  "golf_structure": "bundled",
-                  "golf_holes": 18,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": false,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              },
-              {
-                "key": "wyndemere-country-club",
-                "label": "Wyndemere Country Club",
-                "cells": {
-                  "county": "Collier",
-                  "gated": null,
-                  "golf_structure": null,
-                  "golf_holes": null,
-                  "home_count": null,
-                  "hoa_fee_min": null,
-                  "hoa_fee_max": null,
-                  "cdd_flag": null,
-                  "pool": true,
-                  "tennis": true,
-                  "pickleball": true,
-                  "fitness": true,
-                  "clubhouse": true,
-                  "on_site_dining": true,
-                  "boating": null,
-                  "drive_min_rsw": null,
-                  "drive_min_beach": null,
-                  "drive_min_downtown": null,
-                  "drive_min_hospital": null,
-                  "nearby_dining_count": null
-                }
-              }
-            ],
-            "source": {
-              "url": "https://www.swfldatagulf.com/r/source/community_profiles?label=SWFL+marketed+communities+%E2%80%94+golf%2C+fees%2C+amenities%2C+access&source=SWFL+Data+Gulf+community+profiles+%28parcel+%2B+named-web+%2B+Mapbox%29&brain=communities-swfl&date_col=as_of",
-              "fetched_at": "2026-12-25T04:27:04Z",
-              "tier": 2,
-              "citation": "SWFL marketed communities — golf structure, fees, amenities, home count and drive-times per community, as of 2026-12-24"
-            },
-            "note": "One row per marketed community. Golf/fee/amenity from named-web sources; drive-times and nearby counts from Mapbox — each cell carries provenance in community_profiles."
-          }
-        ],
-        "caveats": [
-          "Neighborhood home counts are authoritative from our parcel name-join (Lee + Collier tax rolls); a built-out single-name community can differ ~7% from a marketed-community source because a marketed community spans several platted subdivisions.",
-          "Golf structure, HOA fee ranges and amenities are cited to named real-estate sources (naplesgolfguy / 55places / realtyofnaples); drive-times and nearby counts are computed by Mapbox. Each carries its own source and as-of.",
-          "Marketed-community coverage is the ~300 branded golf/gated communities, not every neighborhood — a non-branded neighborhood still resolves to its parcel-derived stats."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-25T04:27:04Z"
-        },
-        "exogenous_signals": [],
-        "grain_boundary": {
-          "not_available": [
-            "Per-home HOA dues or golf membership pricing for a specific address — community-level fee ranges only.",
-            "Communities outside Lee + Collier — the other four SWFL counties are not catalogued in v1."
-          ],
-          "finest_grain": "community-annual",
-          "routes": [
-            "Golf structure, fees, amenities, home count and drive-times are tracked per community — want the full profile for a specific community?",
-            "Every home in Lee + Collier rolls up to a neighborhood with real counts and median value — want the stats for a specific neighborhood or address?"
-          ]
-        }
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "tier-divergence-swfl",
