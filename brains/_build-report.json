@@ -1,8 +1,8 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-12-28T13:26:02.133Z",
-    "finished": "2026-12-28T13:27:37.072Z"
+    "started": "2026-12-29T12:50:37.309Z",
+    "finished": "2026-12-29T12:52:39.049Z"
   },
   "source": "live",
   "outcomes": [
@@ -38,7 +38,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUCZFVgydDSEDCwY8isU\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiW3fYsavsy4rSF4bK7Gv\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -120,16 +120,18 @@
     },
     {
       "packId": "econ-dev-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "deterministic",
+      "reason": "swfl-inc-source: swfl_inc_announcements query failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-12-22T04:26:43Z",
       "written": false
     },
     {
       "packId": "city-pulse-swfl",
-      "status": "degraded",
+      "status": "missing",
       "failureClass": "transient",
       "reason": "city-pulse-source: data_lake.city_pulse fetch failed — Error: Unable to connect. Is the computer able to access the url?",
       "lastGoodRefinedAt": "2026-12-27T11:18:40Z",
-      "version": 259,
       "written": false
     },
     {
@@ -139,44 +141,16 @@
     },
     {
       "packId": "news-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "deterministic",
+      "reason": "dbpr-press-releases-source: dbpr_press_releases query failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-12-22T04:26:44Z",
       "written": false
     },
     {
       "packId": "freshness-pulse",
-      "status": "built",
-      "version": 147,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "freshness-pulse",
-        "version": 147,
-        "refined_at": "2026-12-28T13:27:17Z",
-        "expires": "2026-12-29T13:27:17Z",
-        "ttl_seconds": 86400,
-        "direction": "neutral",
-        "magnitude": 0,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "No fresh sourced snapshot available yet — the daily freshness engine has not landed a verified, in-band number carrying a real source.",
-        "key_metrics": [],
-        "detail_tables": [],
-        "caveats": [
-          "The sourced freshness layer is live but holds no verified rows yet (or every candidate was a held anomaly / unsourced number, both excluded by design)."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-28T13:27:17Z"
-        },
-        "exogenous_signals": []
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "seller-stress-swfl",
@@ -235,7 +209,10 @@
     },
     {
       "packId": "active-listings-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "transient",
+      "reason": "active-listings-residential-source: listing_active_stats fetch failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-12-27T11:18:45Z",
       "written": false
     },
     {
