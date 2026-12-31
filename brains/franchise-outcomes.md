@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v38 | Token: SWFL-7421-v38-20261002-4c0c131e -->
+<!-- FRESHNESS: v39 | Token: SWFL-7421-v39-20261231-31a11be1 -->
 ---
 brain_id: franchise-outcomes
-version: 38
-refined_at: 2026-10-02T04:26:23Z
-freshness_token: SWFL-7421-v38-20261002-4c0c131e
+version: 39
+refined_at: 2026-12-31T12:31:59Z
+freshness_token: SWFL-7421-v39-20261231-31a11be1
 ttl_seconds: 7776000
 pack_hash: b5bac988895c
 context_type: user_saved_reference
@@ -29,19 +29,19 @@ SCOPE: SBA 7(a) FOIA named-brand franchise loan outcomes — Lee & Collier count
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                | verified   | expires
-s01 | SBA 7(a)/504 franchise loan outcomes — Lee & Collier counties, FL (fixture; awaiting first live SBA FOIA load — no figures published) | 2026-10-02 | 2026-12-31
+s01 | SBA 7(a)/504 franchise loan outcomes — Lee & Collier counties, FL (fixture; awaiting first live SBA FOIA load — no figures published) | 2026-12-31 | 2027-03-31
 
 --- SAVED FACTS ---
 [
-  {"id":"f001","topic":"corpus_overview","fact":"SBA FOIA franchise outcomes corpus (Lee + Collier)","value":"Awaiting first live SBA FOIA data load — no figures published. The committed development sample is synthetic and is suppressed.","src":"s01","date":"2026-10-02"}
+  {"id":"f001","topic":"corpus_overview","fact":"SBA FOIA franchise outcomes corpus (Lee + Collier)","value":"Awaiting first live SBA FOIA data load — no figures published. The committed development sample is synthetic and is suppressed.","src":"s01","date":"2026-12-31"}
 ]
 
 --- OUTPUT ---
 {
   "brain_id": "franchise-outcomes",
-  "version": 38,
-  "refined_at": "2026-10-02T04:26:23Z",
-  "expires": "2026-12-31T04:26:23Z",
+  "version": 39,
+  "refined_at": "2026-12-31T12:31:59Z",
+  "expires": "2027-03-31T12:31:59Z",
   "ttl_seconds": 7776000,
   "direction": "neutral",
   "magnitude": 0,
@@ -62,7 +62,7 @@ s01 | SBA 7(a)/504 franchise loan outcomes — Lee & Collier counties, FL (fixtu
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-10-02T04:26:23Z"
+    "computed_at": "2026-12-31T12:31:59Z"
   },
   "exogenous_signals": []
 }
@@ -71,5 +71,5 @@ s01 | SBA 7(a)/504 franchise loan outcomes — Lee & Collier counties, FL (fixtu
 - swfl-intelligence-lake: SBA FOIA franchise credit outcomes reporter for Lee & Collier FL.
 
 --- RECENT NOTES ---
-- 2026-10-02: pack refined by the Refinery — 1 fact(s) from 1 source(s).
+- 2026-12-31: pack refined by the Refinery — 1 fact(s) from 1 source(s).
 ```

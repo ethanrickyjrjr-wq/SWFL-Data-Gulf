@@ -1,9 +1,9 @@
-<!-- FRESHNESS: v148 | Token: SWFL-7421-v148-20261230-d805247e -->
+<!-- FRESHNESS: v149 | Token: SWFL-7421-v149-20261231-f08e568a -->
 ---
 brain_id: freshness-pulse
-version: 148
-refined_at: 2026-12-30T12:03:44Z
-freshness_token: SWFL-7421-v148-20261230-d805247e
+version: 149
+refined_at: 2026-12-31T12:33:51Z
+freshness_token: SWFL-7421-v149-20261231-f08e568a
 ttl_seconds: 86400
 pack_hash: 588cf8ec5cf3
 context_type: user_saved_reference
@@ -30,7 +30,7 @@ SCOPE: SWFL daily sourced freshness snapshot — today's cited median asking pri
 
 --- CITATION TABLE ---
 id  | source                                                                                                                                                                                                                                                                                                                                                           | verified   | expires
-s01 | SWFL daily freshness layer — one cited current number per (metric, area) from a grounded live search (Gemini grounded → Firecrawl failsafe), provenance-gated to a real source URL, via Supabase data_lake.daily_truth (metric_key, area, period, value, unit, source_url, source_title, source_tag, verified_on_page, agreement_n, anomaly_flag, retrieved_at). | 2026-12-30 | 2026-12-31
+s01 | SWFL daily freshness layer — one cited current number per (metric, area) from a grounded live search (Gemini grounded → Firecrawl failsafe), provenance-gated to a real source URL, via Supabase data_lake.daily_truth (metric_key, area, period, value, unit, source_url, source_title, source_tag, verified_on_page, agreement_n, anomaly_flag, retrieved_at). | 2026-12-31 | 2027-01-01
 
 --- SAVED FACTS ---
 []
@@ -38,9 +38,9 @@ s01 | SWFL daily freshness layer — one cited current number per (metric, area)
 --- OUTPUT ---
 {
   "brain_id": "freshness-pulse",
-  "version": 148,
-  "refined_at": "2026-12-30T12:03:44Z",
-  "expires": "2026-12-31T12:03:44Z",
+  "version": 149,
+  "refined_at": "2026-12-31T12:33:51Z",
+  "expires": "2027-01-01T12:33:51Z",
   "ttl_seconds": 86400,
   "direction": "neutral",
   "magnitude": 0,
@@ -62,7 +62,7 @@ s01 | SWFL daily freshness layer — one cited current number per (metric, area)
   "relevance": {
     "decay_curve": "weeks",
     "half_life_hours": 720,
-    "computed_at": "2026-12-30T12:03:44Z"
+    "computed_at": "2026-12-31T12:33:51Z"
   },
   "exogenous_signals": []
 }
@@ -71,5 +71,5 @@ s01 | SWFL daily freshness layer — one cited current number per (metric, area)
 - freshness-pulse: daily SWFL sourced-freshness reporter over data_lake.daily_truth (cited, provenance-gated, anomaly-screened), feeding master a fresh county-grain snapshot.
 
 --- RECENT NOTES ---
-- 2026-12-30: pack refined by the Refinery — 0 fact(s) from 1 source(s).
+- 2026-12-31: pack refined by the Refinery — 0 fact(s) from 1 source(s).
 ```

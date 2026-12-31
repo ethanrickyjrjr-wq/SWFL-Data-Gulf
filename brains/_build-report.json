@@ -1,15 +1,45 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-12-30T12:02:13.822Z",
-    "finished": "2026-12-30T12:04:22.841Z"
+    "started": "2026-12-31T12:31:59.434Z",
+    "finished": "2026-12-31T12:35:08.484Z"
   },
   "source": "live",
   "outcomes": [
     {
       "packId": "franchise-outcomes",
-      "status": "skipped-fresh",
-      "written": false
+      "status": "built",
+      "version": 39,
+      "written": true,
+      "brainOutput": {
+        "brain_id": "franchise-outcomes",
+        "version": 39,
+        "refined_at": "2026-12-31T12:31:59Z",
+        "expires": "2027-03-31T12:31:59Z",
+        "ttl_seconds": 7776000,
+        "direction": "neutral",
+        "magnitude": 0,
+        "drivers": [],
+        "overrides": [],
+        "conclusion": "Franchise loan outcomes: awaiting the first live SBA FOIA data load (quarterly pipeline). No survival figures are published from this brain until real loan-level data lands.",
+        "key_metrics": [],
+        "caveats": [
+          "No figures published: this source has not yet received its first real SBA FOIA load. A synthetic development sample exists for offline testing only and is never shipped."
+        ],
+        "contradicts": [],
+        "confidence": 1,
+        "joint_integrity": 1,
+        "confidence_dispersion": 0,
+        "chain_depth": 0,
+        "trust_tier": 1,
+        "upstream_count": 0,
+        "relevance": {
+          "decay_curve": "weeks",
+          "half_life_hours": 720,
+          "computed_at": "2026-12-31T12:31:59Z"
+        },
+        "exogenous_signals": []
+      }
     },
     {
       "packId": "storm-history-swfl",
@@ -18,7 +48,10 @@
     },
     {
       "packId": "permits-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "deterministic",
+      "reason": "selectAllPaged: query failed (rows 0-999) — Error: Was there a typo in the url or port?",
+      "lastGoodRefinedAt": "2026-12-24T04:26:10Z",
       "written": false
     },
     {
@@ -38,7 +71,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiXsnThpekVwUoZLuQ2Tw\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiZosWHnKnshKG1vKK8as\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -57,7 +90,10 @@
     },
     {
       "packId": "sector-credit-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "deterministic",
+      "reason": "sector-credit-source: sba_loans_by_naics_county query failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-12-24T04:26:20Z",
       "written": false
     },
     {
@@ -110,7 +146,10 @@
     },
     {
       "packId": "safety-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "deterministic",
+      "reason": "fdle-crime-source: fdle_crime_swfl query failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-10-02T04:26:33Z",
       "written": false
     },
     {
@@ -150,13 +189,13 @@
     {
       "packId": "freshness-pulse",
       "status": "built",
-      "version": 148,
+      "version": 149,
       "written": true,
       "brainOutput": {
         "brain_id": "freshness-pulse",
-        "version": 148,
-        "refined_at": "2026-12-30T12:03:44Z",
-        "expires": "2026-12-31T12:03:44Z",
+        "version": 149,
+        "refined_at": "2026-12-31T12:33:51Z",
+        "expires": "2027-01-01T12:33:51Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
@@ -178,7 +217,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-12-30T12:03:44Z"
+          "computed_at": "2026-12-31T12:33:51Z"
         },
         "exogenous_signals": []
       }
@@ -215,12 +254,18 @@
     },
     {
       "packId": "price-distribution-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "transient",
+      "reason": "price-distribution-source: listing_price_histogram_swfl_latest fetch failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-12-23T04:26:20Z",
       "written": false
     },
     {
       "packId": "listing-momentum-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "transient",
+      "reason": "listing-momentum-source: listing_momentum_stats fetch failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-12-23T04:26:20Z",
       "written": false
     },
     {
