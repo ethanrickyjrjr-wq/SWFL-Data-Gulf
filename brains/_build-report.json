@@ -1,45 +1,15 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2026-12-31T12:31:59.434Z",
-    "finished": "2026-12-31T12:35:08.484Z"
+    "started": "2027-01-01T12:59:08.833Z",
+    "finished": "2027-01-01T13:03:01.814Z"
   },
   "source": "live",
   "outcomes": [
     {
       "packId": "franchise-outcomes",
-      "status": "built",
-      "version": 39,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "franchise-outcomes",
-        "version": 39,
-        "refined_at": "2026-12-31T12:31:59Z",
-        "expires": "2027-03-31T12:31:59Z",
-        "ttl_seconds": 7776000,
-        "direction": "neutral",
-        "magnitude": 0,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "Franchise loan outcomes: awaiting the first live SBA FOIA data load (quarterly pipeline). No survival figures are published from this brain until real loan-level data lands.",
-        "key_metrics": [],
-        "caveats": [
-          "No figures published: this source has not yet received its first real SBA FOIA load. A synthetic development sample exists for offline testing only and is never shipped."
-        ],
-        "contradicts": [],
-        "confidence": 1,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 1,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2026-12-31T12:31:59Z"
-        },
-        "exogenous_signals": []
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "storm-history-swfl",
@@ -56,7 +26,10 @@
     },
     {
       "packId": "corridor-pulse-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "transient",
+      "reason": "corridor-pulse-source: data_lake.city_pulse_corridors fetch failed — Error: Was there a typo in the url or port?",
+      "lastGoodRefinedAt": "2026-12-25T11:41:21Z",
       "written": false
     },
     {
@@ -71,7 +44,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiZosWHnKnshKG1vKK8as\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cibjmvvz44uoVfTRrQNzm\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -189,13 +162,13 @@
     {
       "packId": "freshness-pulse",
       "status": "built",
-      "version": 149,
+      "version": 150,
       "written": true,
       "brainOutput": {
         "brain_id": "freshness-pulse",
-        "version": 149,
-        "refined_at": "2026-12-31T12:33:51Z",
-        "expires": "2027-01-01T12:33:51Z",
+        "version": 150,
+        "refined_at": "2027-01-01T13:01:18Z",
+        "expires": "2027-01-02T13:01:18Z",
         "ttl_seconds": 86400,
         "direction": "neutral",
         "magnitude": 0,
@@ -217,7 +190,7 @@
         "relevance": {
           "decay_curve": "weeks",
           "half_life_hours": 720,
-          "computed_at": "2026-12-31T12:33:51Z"
+          "computed_at": "2027-01-01T13:01:18Z"
         },
         "exogenous_signals": []
       }
@@ -244,7 +217,10 @@
     },
     {
       "packId": "condo-sirs-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "deterministic",
+      "reason": "dbpr-sirs-source: swflTotal — Error: Was there a typo in the url or port?",
+      "lastGoodRefinedAt": "2026-12-01T22:52:35Z",
       "written": false
     },
     {
@@ -270,7 +246,10 @@
     },
     {
       "packId": "market-temperature-swfl",
-      "status": "skipped-fresh",
+      "status": "missing",
+      "failureClass": "transient",
+      "reason": "market-temperature-source: market_details_swfl_latest fetch failed — Error: Unable to connect. Is the computer able to access the url?",
+      "lastGoodRefinedAt": "2026-11-26T14:03:49Z",
       "written": false
     },
     {
