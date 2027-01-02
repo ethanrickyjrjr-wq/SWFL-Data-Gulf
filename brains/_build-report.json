@@ -1,8 +1,8 @@
 {
   "target": "master",
   "timestamps": {
-    "started": "2027-01-01T12:59:08.833Z",
-    "finished": "2027-01-01T13:03:01.814Z"
+    "started": "2027-01-02T11:39:20.164Z",
+    "finished": "2027-01-02T11:43:07.082Z"
   },
   "source": "live",
   "outcomes": [
@@ -44,7 +44,7 @@
       "packId": "macro-us",
       "status": "missing",
       "failureClass": "deterministic",
-      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cibjmvvz44uoVfTRrQNzm\"}",
+      "reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CidXVsmeSzUrnM88NaRiL\"}",
       "lastGoodRefinedAt": "2026-10-22T09:32:26Z",
       "written": false
     },
@@ -161,39 +161,8 @@
     },
     {
       "packId": "freshness-pulse",
-      "status": "built",
-      "version": 150,
-      "written": true,
-      "brainOutput": {
-        "brain_id": "freshness-pulse",
-        "version": 150,
-        "refined_at": "2027-01-01T13:01:18Z",
-        "expires": "2027-01-02T13:01:18Z",
-        "ttl_seconds": 86400,
-        "direction": "neutral",
-        "magnitude": 0,
-        "drivers": [],
-        "overrides": [],
-        "conclusion": "No fresh sourced snapshot available yet — the daily freshness engine has not landed a verified, in-band number carrying a real source.",
-        "key_metrics": [],
-        "detail_tables": [],
-        "caveats": [
-          "The sourced freshness layer is live but holds no verified rows yet (or every candidate was a held anomaly / unsourced number, both excluded by design)."
-        ],
-        "contradicts": [],
-        "confidence": 0.8,
-        "joint_integrity": 1,
-        "confidence_dispersion": 0,
-        "chain_depth": 0,
-        "trust_tier": 2,
-        "upstream_count": 0,
-        "relevance": {
-          "decay_curve": "weeks",
-          "half_life_hours": 720,
-          "computed_at": "2027-01-01T13:01:18Z"
-        },
-        "exogenous_signals": []
-      }
+      "status": "skipped-fresh",
+      "written": false
     },
     {
       "packId": "seller-stress-swfl",
